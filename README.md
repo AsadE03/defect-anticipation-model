@@ -24,8 +24,8 @@ technical report gives the method and its results on MVTec AD and VisA.
 ## Install
 
 ```bash
-git clone https://github.com/AsadE03/defect-anticipation.git
-cd defect-anticipation
+git clone https://github.com/AsadE03/defect-anticipation-model.git
+cd defect-anticipation-model
 python -m venv .venv
 .venv\Scripts\activate                 # Linux / macOS: source .venv/bin/activate
 pip install -e ".[dev]"                # CPU stages and the tests
