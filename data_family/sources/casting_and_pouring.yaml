@@ -1,0 +1,35 @@
+dynacast_defects:
+  cite: "Dynacast. 8 Die Casting Defects & How to Overcome Them (knowledge-center article), last updated 20 December 2023."
+  locator: "Defect list with descriptions and causes: heat check, soldering, cracks, dimensional concerns, flash, shrink porosity, flow marks (cold flow, non-fill)"
+  url: "https://www.dynacast.com/en/knowledge-center/blog/8-die-casting-defects-and-how-to-overcome-them"
+  quality: manufacturer
+nourian_2020_hpdc:
+  cite: "Nourian-Avval, A., Fatemi, A. Characterization and Analysis of Porosities in High Pressure Die Cast Aluminum by Using Metallography, X-Ray Radiography, and Micro-Computed Tomography. Materials 2020, 13(14), 3068. doi:10.3390/ma13143068"
+  locator: "Section 1 Introduction (gas porosity, shrinkage porosity, oxide films formed by surface turbulence); Sections 3.1-3.2 (metallography and X-ray micro-CT defect evaluation); Section 4 / Figure 6 (shrinkage vs gas pore appearance)"
+  url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7412358/fullTextXML"
+  quality: peer_reviewed
+wiki_casting_defect:
+  cite: "Wikipedia contributors. Casting defect. Wikipedia, accessed 2026-12-04 (citing Rao 1999; Degarmo, Black & Kohser 2003; Campbell 2003; Stefanescu 2008)."
+  locator: "Sections 'Shrinkage defects', 'Gas porosity', 'Pouring metal defects' (misrun, cold shut, inclusions), 'Metallurgical defects' (hot tears)"
+  url: "https://en.wikipedia.org/wiki/Casting_defect"
+  quality: secondary
+golden_wax_guide:
+  cite: "AAK (Golden Wax). Making Better Candles with Golden Wax: troubleshooting guide (2-page PDF). AAK USA, Edison NJ."
+  locator: "Headings with causes and recommended steps: pull-away or wet spots, cracking, rough candle surface, frosting, syneresis, sink holes, rough surface after burning, tunneling, mushrooming"
+  url: "https://cdn.shopify.com/s/files/1/2163/6633/files/Golden_Wax_Troubleshooting_Guide.pdf"
+  quality: manufacturer
+candlescience_soy:
+  cite: "CandleScience. Soy Wax Troubleshooting Guide (web page), accessed 2026-12-04."
+  locator: "Numbered problems: frosting, pull away (wet spots), rough uneven surface, hole by the wick (sinkhole), cracks on the surface, off-center wick, discoloration"
+  url: "https://candlescience.com/soy-wax-trouble-shooting-guide"
+  quality: manufacturer
+west_system_faq:
+  cite: "WEST SYSTEM (Gougeon Brothers). Epoxy Problem Solver (FAQ), web page, accessed 2026-12-04."
+  locator: "Items: 1 epoxy didn't cure; 3 clear coating turned cloudy; 4 waxy film (amine blush); 9 epoxy got hot, cured too quickly; 10 bubbles (outgassing); 11 pinholes; 12 fish-eyeing"
+  url: "https://www.westsystem.com/problem-solver-faq/"
+  quality: manufacturer
+artresin_troubleshooting:
+  cite: "ArtResin. Epoxy Resin Problems: Troubleshoot Your Epoxy Resin Issues with Ease! (web page), accessed 2026-12-04."
+  locator: "Items: uncured sticky resin (mixing, ratio); resin bubbles (from mixing); surface imperfections (debris); yellowed resin (UV)"
+  url: "https://artresin.com/blogs/artresin/18597325-artresin-troubleshooting"
+  quality: manufacturer

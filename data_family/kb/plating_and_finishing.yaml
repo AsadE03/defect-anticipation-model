@@ -1,0 +1,245 @@
+- id: fam.plate.adhesion
+  process: [electroplating, conversion coating, painting, powder coating]
+  mode: poor adhesion (latent)
+  synonyms: [loss of adhesion, peeling, flaking, poor bond]
+  feature_type: [surface]
+  mechanism: Oils, oxides, die-release agents, smut or spent pretreatment left on the substrate stop the coating from bonding, so it lifts later under heat or stress.
+  visual_descriptors: usually looks normal as coated; fails as peeling or lifting only after bending, impact or heating
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "qualitative adhesion tests (bend, file, heat-quench, tape)", measures: "coating separation from the substrate", source: {key: astm_b571, locator: "Scope: qualitative adhesion tests for metallic coatings"}}
+  examples: [plated fasteners, plated hardware, painted panels, powder-coated frames]
+  source: {key: sharretts_2024, locator: "After Plating: Loss of Adhesion - residues such as die-release agents, oxides, oils, or expired pretreatment"}
+- id: fam.plate.blister
+  process: [electroplating, painting, powder coating]
+  mode: blistering
+  synonyms: [blisters, bubbling, lifted coating]
+  feature_type: [surface]
+  mechanism: Gas, moisture or soil trapped under the coating expands on heating and lifts the film.
+  visual_descriptors: raised rounded bumps of varying size on the coated surface, sometimes broken open
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [plated die castings, painted steel, powder-coated parts]
+  source: {key: sharretts_2024, locator: "After Plating: Blistering - trapped hydrogen or nitrogen gas expanding under heat"}
+- id: fam.plate.pitting
+  process: [electroplating]
+  mode: pitting
+  synonyms: [pits, gas pitting, pinholes in plating]
+  feature_type: [surface]
+  mechanism: Hydrogen or air bubbles cling to the surface during plating, often because of inadequate cleaning or residues, and block deposition at those points.
+  visual_descriptors: small round holes or craters scattered in the plated surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [nickel- and chrome-plated parts, plated hardware]
+  source: {key: sharretts_2024, locator: "Prior to Coating: Pitting - air or hydrogen bubbles adhering to the part"}
+- id: fam.plate.dull
+  process: [electroplating]
+  mode: dull or hazy deposit
+  synonyms: [haze, cloudy plating, off colour, dark deposit]
+  feature_type: [surface]
+  mechanism: Bath chemistry imbalance, wrong temperature or current density, poor current distribution, interrupted current or organic contamination change the deposit structure.
+  visual_descriptors: dull, cloudy or darker patches on what should be a bright, uniform plated surface
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [decorative nickel-chrome parts, bright zinc parts]
+  source: {key: sharretts_2024, locator: "After Plating: Dull and Hazy Deposits"}
+- id: fam.plate.edgebuild
+  process: [electroplating]
+  mode: edge build-up and burning
+  synonyms: [burnt deposit, dog-boning, treeing at edges, excess edge plating]
+  feature_type: [edge, protrusion]
+  mechanism: Current density concentrates at sharp edges and points, depositing too much, rough or brittle metal there.
+  visual_descriptors: thick, rough, dark or powdery deposit along edges and corners, sometimes with brittle nodules
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [plated brackets, plated rods, stamped plated parts]
+  source: {key: sharretts_2024, locator: "Prior to Coating: Sharp Edges - current density rises at sharp edges, giving brittle excess plating"}
+- id: fam.plate.hydrogen
+  process: [electroplating]
+  materials: [metal]
+  mode: hydrogen embrittlement
+  synonyms: [hydrogen cracking, delayed fracture]
+  feature_type: [whole, thread, protrusion]
+  mechanism: Hydrogen absorbed during cleaning and plating embrittles high-strength steel, which later cracks under load if not baked.
+  visual_descriptors: no visible mark before failure; later brittle cracks or broken heads under load
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "verify post-plating bake and sustained-load embrittlement test", measures: "relief treatment and absence of delayed fracture", source: {key: astm_b850, locator: "Scope 1.1: post-coating heat treatment to reduce susceptibility to hydrogen embrittlement"}}
+  examples: [high-strength plated fasteners, plated springs, clips]
+  source: {key: sharretts_2024, locator: "After Plating: Cracking After Plating: Hydrogen Embrittlement"}
+- id: fam.plate.barespot
+  process: [hot-dip galvanising, electroplating]
+  mode: bare spots and flux inclusions
+  synonyms: [uncoated areas, holidays, flux spots, skips]
+  feature_type: [surface, edge]
+  mechanism: Weld slag, sand, rust, residual flux or contact points block metal deposition so the steel is left uncoated.
+  visual_descriptors: patches of exposed dark or rusty steel within the zinc or plated coating
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [galvanized structural steel, galvanized fasteners, plated parts]
+  source: {key: aga_appearance, locator: "Bare spots; Flux inclusions"}
+- id: fam.plate.dross
+  process: [hot-dip galvanising]
+  mode: dross and skimmings inclusions
+  synonyms: [dross pimples, zinc skimmings, ash inclusions, lumps]
+  feature_type: [surface]
+  mechanism: Zinc-iron intermetallic particles or bath skimmings stick to the part on withdrawal, often because of lifting orientation or poor drainage.
+  visual_descriptors: raised grey lumps, pimples or crusty deposits embedded in the zinc surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [galvanized handrails, structural steel, galvanized fittings]
+  source: {key: aga_appearance, locator: "Dross inclusions; Skimmings inclusions"}
+- id: fam.plate.mottle
+  process: [hot-dip galvanising]
+  mode: matte gray or mottled coating
+  synonyms: [dull gray coating, mottling, reactive-steel appearance]
+  feature_type: [surface]
+  mechanism: Silicon and phosphorus in the steel promote thicker zinc-iron alloy growth, and uneven cooling gives mixed bright and dull areas.
+  visual_descriptors: uniform dull gray or blotchy mix of shiny and matte areas instead of a bright spangled zinc finish
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [galvanized beams, galvanized poles, galvanized fasteners]
+  source: {key: aga_appearance, locator: "Matte gray / mottled coating - steel chemistry and uneven cooling; acceptable"}
+- id: fam.plate.galvflake
+  process: [hot-dip galvanising]
+  mode: delamination and flaking of zinc coating
+  synonyms: [peeling zinc, flaking, coating delamination]
+  feature_type: [surface, edge]
+  mechanism: Slow cooling lets zinc-iron layers keep growing and leave voids, and very heavy coatings carry high interface stress, so the outer layer separates.
+  visual_descriptors: rough patches where zinc has flaked off, exposing a duller layer below
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [heavy galvanized sections, galvanized castings]
+  source: {key: aga_appearance, locator: "Delamination; Flaking (coatings about 8-10 mils or more)"}
+- id: fam.plate.wetstorage
+  process: [hot-dip galvanising, electroplating]
+  mode: wet storage stain (white rust)
+  synonyms: [white rust, storage stain, zinc corrosion product]
+  feature_type: [surface]
+  mechanism: Moisture trapped between nested or stacked freshly zinc-coated items, without airflow, forms zinc oxide and hydroxide.
+  visual_descriptors: white or gray powdery deposit, often in patches where parts touched or were stacked
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [bundled galvanized sheet, stacked galvanized parts, zinc-plated hardware]
+  source: {key: aga_wetstorage, locator: "p.3, What is Wet Storage Stain?"}
+- id: fam.plate.conversion
+  process: [conversion coating]
+  mode: uneven, spotty or powdery conversion coating
+  synonyms: [spotty phosphate, patchy chromate, dusty film, smut]
+  feature_type: [surface]
+  mechanism: Inadequate degreasing or pickling, drying between baths, contaminated rinses or wrong bath composition and time give a discontinuous, too thin or too thick film.
+  visual_descriptors: blotchy, streaked or uneven colour of the conversion film, bare-looking patches, or a loose dusty layer that wipes off
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [phosphated steel parts, chromated aluminium, pretreated parts before painting]
+  source: {key: tiger_2019, locator: "Section 1.1 Chromating (uneven or spotty conversion film); Section 1.3 Phosphate-coating (not continuous, uneven or spotty; too thick, dusty film)"}
+- id: fam.plate.crater
+  process: [painting, powder coating]
+  mode: craters and fish eyes
+  synonyms: [fish eyes, cratering, dewetting]
+  feature_type: [surface]
+  mechanism: Low-surface-tension contaminants such as oil, grease, silicone or corrosion residues, or outgassing from the substrate, push the wet or molten coating away.
+  visual_descriptors: small round depressions in the film, some reaching bare substrate, with a raised rim
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [painted panels, powder-coated housings, coated castings]
+  source: {key: tiger_2019, locator: "Section 3.2 Craters - crater-shaped depressions (fish eye), some down to the substrate"}
+- id: fam.plate.pinhole
+  process: [painting, powder coating]
+  mode: pinholes and solvent popping
+  synonyms: [pinholing, popping, outgassing holes, solvent boil]
+  feature_type: [surface]
+  mechanism: Gas from a porous substrate, trapped solvent or water vapour from too thick a film escapes as the coating cures and leaves holes or small blisters.
+  visual_descriptors: tiny pin-sized holes or many small burst blisters spread over the coated surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [powder-coated castings, painted steel parts]
+  source: {key: tiger_2019, locator: "Section 3.3 Pinholes - pores up to 1 mm, from thick films, high object temperature, porous castings"}
+- id: fam.plate.orangepeel
+  process: [painting, powder coating]
+  mode: orange peel
+  synonyms: [poor flow, uneven surface, texture]
+  feature_type: [surface]
+  mechanism: Poor flow during cure, from slow heat-up, highly reactive powder, over-charging or film thickness outside range, freezes a wavy surface.
+  visual_descriptors: dimpled, wavy surface resembling orange skin, blurring reflections
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [powder-coated panels, painted cabinets, appliance housings]
+  source: {key: tiger_2019, locator: "Section 3.8 Orange peel, poor flow"}
+- id: fam.plate.run
+  process: [painting]
+  mode: runs and sags
+  synonyms: [running, curtains, drips]
+  feature_type: [surface, edge]
+  mechanism: Too much wet paint applied, or incompatibility with the layer below, lets the film flow downward before it sets.
+  visual_descriptors: thickened drips, tear-drop or curtain-shaped ridges running downward on vertical surfaces and edges
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [painted panels, painted frames, enclosures]
+  source: {key: caltrans_defects, locator: "Running - excessive topcoat application or incompatibility"}
+- id: fam.plate.inclusion
+  process: [painting, powder coating]
+  mode: inclusions and dirt in film
+  synonyms: [bits, seeds, contamination, bumps, lint]
+  feature_type: [surface]
+  mechanism: Dust, fibres, weld spatter, metal shavings, gel particles or other-colour powder land on the part or in the coating before cure.
+  visual_descriptors: small raised specks or bumps, sometimes of another colour, embedded in the coating
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [powder-coated panels, painted housings]
+  source: {key: tiger_2019, locator: "Section 3.5 Bumps, inclusions (other colors), contamination"}
+- id: fam.plate.yellowing
+  process: [powder coating, painting]
+  mode: yellowing and discoloration from over-cure
+  synonyms: [overbake, discoloration, colour shift]
+  feature_type: [surface]
+  mechanism: Too high a cure temperature, direct-gas ovens or contaminants in the oven change the colour of the film.
+  visual_descriptors: yellowed or shifted colour compared with the reference, often uneven across the part
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [white powder-coated appliances, coated panels]
+  source: {key: tiger_2019, locator: "Section 4.5 Yellowing, discoloration - incorrect curing condition, mostly too high temperature"}
+- id: fam.plate.thickness
+  process: [painting, powder coating, electroplating, hot-dip galvanising]
+  mode: coating thickness out of specification
+  synonyms: [thin coating, thick coating, uneven film build, low coverage]
+  feature_type: [surface, edge]
+  mechanism: Application settings, Faraday-cage recesses, current distribution or part geometry deposit too little or too much coating.
+  visual_descriptors: often invisible; very thin areas may show substrate show-through or poor hiding
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "magnetic or eddy-current dry film thickness gauge", measures: "coating thickness at specified points", source: {key: astm_d7091, locator: "Scope: nondestructive dry film thickness measurement with magnetic and eddy-current gauges"}}
+  examples: [powder-coated frames, painted steel, plated and galvanized parts]
+  source: {key: tiger_2019, locator: "Sections 4.6 Film thickness too high, 4.7 too low, 4.8 uneven film thickness"}
+- id: fam.plate.chipping
+  process: [powder coating, painting]
+  mode: poor cure (chipping and low resistance)
+  synonyms: [under-cure, chipping, poor mechanical properties]
+  feature_type: [surface, edge]
+  mechanism: Under-curing or gross over-curing, or unsuitable pretreatment, leaves a film that chips off under impact or deformation and fails chemical resistance.
+  visual_descriptors: looks normal as delivered; chips at edges or impact points in use
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "impact, bend and solvent-rub tests; oven temperature profiling", measures: "cure state and mechanical resistance", source: {key: tiger_2019, locator: "Section 5.1: determine temperature curves on the individual work pieces"}}
+  examples: [powder-coated furniture, coated brackets, appliance panels]
+  source: {key: tiger_2019, locator: "Section 5.2 Powder chipping off substrate"}

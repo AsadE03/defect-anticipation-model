@@ -1,0 +1,230 @@
+- id: fam.mform.burr
+  process: [stamping, blanking, fine blanking]
+  mode: burr on sheared or blanked edge
+  synonyms: [blanking burr, punching burr, edge burr, burr zone]
+  feature_type: [edge, opening]
+  mechanism: Excessive or uneven punch-die clearance and wear of the cutting edges let the material tear rather than shear cleanly, leaving a ragged lip that grows as tools wear.
+  visual_descriptors: thin raised sharp lip or ragged ridge along a cut edge or around a punched hole, on the die side, often bright
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [stamped brackets, washers, punched sheet parts, electrical laminations]
+  source: {key: mucha_tutak_2019, locator: "Introduction: 'The intensity of the burr height increase depends on the speed of wear of blanking tool edges'"}
+- id: fam.mform.rollover
+  process: [stamping, blanking]
+  mode: excessive edge rollover and fracture zone
+  synonyms: [die roll, edge rollover, rough fracture band, poor burnish]
+  feature_type: [edge]
+  mechanism: Large shearing clearance bends the sheet edge before cutting, enlarging the rounded rollover and leaving a short burnished band above a rough fractured band.
+  visual_descriptors: rounded, pulled-down corner on the punch side of a cut edge and a dull, rough band across the edge thickness instead of a smooth shiny band
+  render_class: local_surface
+  detectability: other_imaging
+  shape: edge
+  check_with: {method: "side-view or cross-section optical microscopy of the cut edge", measures: "depths of rollover, burnish, fracture and burr zones", source: {key: han_2022_shear, locator: "Section 3.1.1 Shearing Deformation: four zones measured on optical micrographs of the cross section"}}
+  examples: [blanked steel sheet parts, punched holes in sheet]
+  source: {key: han_2022_shear, locator: "Section 3.1.1: depth of rollover, burnish and burr zones increases with shearing clearance"}
+- id: fam.mform.seam
+  process: [wire drawing, cold heading, hot forging, thread rolling]
+  mode: seam
+  synonyms: [rolling seam, wire seam, split head]
+  feature_type: [shank, protrusion, thread]
+  mechanism: A subsurface inclusion or void in the billet is elongated by rod rolling into a longitudinal line that is carried through drawing and may split open where heading flow is greatest.
+  visual_descriptors: straight or gently curved fine dark line running lengthwise along the body, sometimes opening into a split on the head periphery
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "eddy current, magnetic particle or rotating-part vision inspection", measures: "presence and length of longitudinal seams", source: {key: brahimi_2006, locator: "Prevention & Detection, After Fastener Manufacturing: eddy current, vision and ultrasonic resonant methods; parts must be rotated"}}
+  examples: [bolts, screws, rivets, cold-headed pins]
+  source: {key: brahimi_2006, locator: "Definitions and Root Causes, Seams"}
+- id: fam.mform.headburst
+  process: [cold heading, hot forging]
+  mode: head burst and shear burst
+  synonyms: [burst, shear burst, split head, head crack]
+  feature_type: [protrusion]
+  mechanism: Material without enough ductility for the upset ratio, or with inclusions, breaks open during heading, often at about 45 degrees to the axis.
+  visual_descriptors: open jagged break on the flats, corners or rim of a formed head, often a short diagonal gash around the periphery
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [hex bolts, flanged screws, round-head rivets]
+  source: {key: brahimi_2006, locator: "Definitions and Root Causes, Bursts and Shear Bursts"}
+- id: fam.mform.fold
+  process: [hot forging, cold heading]
+  mode: fold, lap or cold shut
+  synonyms: [lap, forging lap, cold shut, fold at fillet]
+  feature_type: [joint, surface]
+  mechanism: Metal flows over itself where fillet or corner radii are too tight or flow is poorly directed, trapping a flap that does not weld.
+  visual_descriptors: thin curved line or small crack where a fold of metal overlaps the surface, typically at an inside corner or fillet
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "magnetic particle testing", measures: "presence of laps and folds open to the surface", source: {key: astm_e1444, locator: "Scope: detection of cracks, laps, seams on or near the surface"}}
+  examples: [forged shafts, forged levers, cold-headed fasteners]
+  source: {key: nptel_forging, locator: "Defects in Forging: Cold Shut - small cracks at corners from very tight fillet radii"}
+- id: fam.mform.underfill
+  process: [hot forging, cold heading]
+  mode: underfill
+  synonyms: [unfilled section, void, incomplete fill, unfilled head]
+  feature_type: [protrusion, edge, whole]
+  mechanism: Too little stock, poor die design or low temperature leaves part of the die cavity unfilled.
+  visual_descriptors: rounded or shallow missing region where a sharp corner, rib or head edge should be fully formed
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [forged brackets, connecting rods, fastener heads]
+  source: {key: nptel_forging, locator: "Defects in Forging: Unfilled Section"}
+- id: fam.mform.dieshift
+  process: [hot forging]
+  mode: die shift (mismatch)
+  synonyms: [mismatch, offset at parting line, die misalignment]
+  feature_type: [whole, edge]
+  mechanism: Upper and lower dies are misaligned so the two halves of the part are offset across the parting line.
+  visual_descriptors: step or offset between the upper and lower halves of the part along the flash line
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: position
+  examples: [closed-die forgings, forged hand tools]
+  source: {key: nptel_forging, locator: "Defects in Forging: Die Shift - misalignment between top and bottom dies"}
+- id: fam.mform.scalepit
+  process: [hot forging]
+  mode: scale pits
+  synonyms: [forged-in scale, scale pockets]
+  feature_type: [surface]
+  mechanism: Oxide scale not cleaned from the stock or dies is pressed into the hot surface and later falls out.
+  visual_descriptors: irregular shallow depressions scattered over the surface, most obvious after pickling or blasting
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [hot forgings, forged flanges]
+  source: {key: nptel_forging, locator: "Defects in Forging: Scale Pits - irregular depressions, visible after pickling"}
+- id: fam.mform.threadflake
+  process: [thread rolling]
+  mode: slivers, flakes or laps in rolled threads
+  synonyms: [thread lap, crest seam, flaking, slivers]
+  feature_type: [thread]
+  mechanism: Overfilled, mismatched or misaligned rolls, rough blanks or slow feed fold and peel metal on the thread flanks and crests.
+  visual_descriptors: thin flaps, slivers or a fine seam along thread crests or flanks
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [bolts, studs, threaded rods]
+  source: {key: cjwinter_thread, locator: "Problem 1: Slivers/Flakes in Threads"}
+- id: fam.mform.crestfill
+  process: [thread rolling]
+  mode: crests not filled out
+  synonyms: [incomplete thread, concave crest, underfilled thread]
+  feature_type: [thread]
+  mechanism: An undersize blank or too deep a thread leaves too little material to fill the roll profile.
+  visual_descriptors: flat or slightly concave split-looking thread crests, or threads full in the middle but not at the ends
+  render_class: geometric
+  detectability: other_imaging
+  shape: geometric
+  dimension: outline
+  check_with: {method: "thread gauge or optical profile projector", measures: "major diameter and crest form", source: {key: cjwinter_thread, locator: "Problem 9: Crests Not Filled Out; Problem 6: Thread Filled Out in Center But Not End"}}
+  examples: [screws, bolts, threaded shafts]
+  source: {key: cjwinter_thread, locator: "Problem 9: Crests Not Filled Out - blanks too small or thread too deep"}
+- id: fam.mform.toolmark
+  process: [wire drawing, cold heading, thread rolling, deep drawing, stamping]
+  mode: tool marks and die scratches
+  synonyms: [die marks, draw marks, scoring, gouge, nick]
+  feature_type: [surface, shank]
+  mechanism: Worn, chipped or dirty tools and handling equipment groove or dent the surface as the part moves past them.
+  visual_descriptors: shallow straight grooves running lengthwise or around the part, or small dents and nicks
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [fasteners, drawn wire, drawn cups]
+  source: {key: astm_f788, locator: "Abstract: discontinuity types tool marks, gouge and nick"}
+- id: fam.mform.wrinkle
+  process: [deep drawing, stamping]
+  mode: wrinkling
+  synonyms: [flange wrinkles, buckling, puckering]
+  feature_type: [protrusion, surface]
+  mechanism: Compressive hoop stress in the flange or unsupported wall exceeds the buckling limit, for example with insufficient blank-holder force.
+  visual_descriptors: regular waves or ripples in the flange or wall, running radially or around the part
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [drawn cups, cans, sinks, automotive panels]
+  source: {key: ma_2025_wrinkle, locator: "Introduction: wrinkling occurs when transverse compressive stress exceeds the critical buckling stress"}
+- id: fam.mform.split
+  process: [deep drawing, stamping, bending]
+  mode: split, tear or excessive thinning
+  synonyms: [tearing, fracture, neck, crack in wall]
+  feature_type: [surface, joint]
+  mechanism: Local tensile strain beyond the sheet's forming limit, from tight radii, high blank-holder force or poor lubrication, thins and then fractures the wall.
+  visual_descriptors: open crack or narrow necked band in the wall, typically near the punch radius at the bottom of a drawn part or at a bend
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [drawn cups, pressed panels, bent brackets]
+  source: {key: trieu_2024_dd, locator: "Introduction: stamping processes encounter wrinkles, cracks and thinning"}
+- id: fam.mform.earing
+  process: [deep drawing]
+  mode: earing
+  synonyms: [ears, earrings, uneven rim height]
+  feature_type: [edge]
+  mechanism: Planar anisotropy of the rolled sheet makes the cup wall grow taller in some directions than others.
+  visual_descriptors: wavy rim with regularly spaced high points, usually four, around the top of a drawn cup
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [beverage cans, drawn cups, cartridge cases]
+  source: {key: bouchaala_2021, locator: "Section 2.2 Planar anisotropy: ears formed at the flange; direction set by sign of delta-R"}
+- id: fam.mform.springback
+  process: [bending, roll forming, stamping]
+  mode: springback
+  synonyms: [angle deviation, elastic recovery, open bend]
+  feature_type: [joint, whole]
+  mechanism: Elastic recovery after unloading opens the formed angle or radius away from the tool shape.
+  visual_descriptors: bend angle or flange opened beyond the intended angle; otherwise smooth surface
+  render_class: geometric
+  detectability: not_visual
+  shape: geometric
+  dimension: angle
+  check_with: {method: "protractor, angle gauge or CMM against drawing", measures: "bend angle and radius deviation", source: {key: cinar_2021, locator: "Abstract: springback as shape change upon unloading; depends on thickness and bend angle"}}
+  examples: [bent brackets, channels, sheet metal enclosures]
+  source: {key: cinar_2021, locator: "Abstract: springback is undesirable shape change after forming upon unloading due to elastic recovery"}
+- id: fam.mform.bowtwist
+  process: [roll forming]
+  mode: bow, sweep, twist and end flare
+  synonyms: [camber, longitudinal bow, twist, flare, cross bow]
+  feature_type: [whole, edge]
+  mechanism: An unsuitable roll flower or misaligned rolls stretch the strip edges unevenly, leaving residual strain that curves, twists or flares the profile.
+  visual_descriptors: profile curved along its length, rotated about its axis, or flared open at the cut ends
+  render_class: geometric
+  detectability: not_visual
+  shape: geometric
+  dimension: outline
+  check_with: {method: "straightedge, flat table or profile gauge along the length", measures: "bow, sweep, twist and end-flare deviation"}
+  examples: [roll-formed channels, studs, rails, tubes]
+  source: {key: kang_2024_rf, locator: "Section 1 Introduction: bowing, sweeping, twisting, flaring and cross bowing occur if the roll flower is not designed suitably"}
+- id: fam.mform.stretcher
+  process: [deep drawing, stamping, bending]
+  mode: stretcher-strain marks (Luders lines)
+  synonyms: [Luders bands, stretcher strains, worms]
+  feature_type: [surface]
+  mechanism: Low-carbon steel with a yield-point elongation yields in localised bands, leaving a pattern on lightly strained areas.
+  visual_descriptors: faint parallel or flame-like bands crossing the surface at an angle, most visible after painting
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [pressed steel panels, drawn steel housings]
+  source: {key: wiki_luders, locator: "Lead: Luders bands as stretcher-strain marks; deep-drawing sheets cold rolled in advance to prevent them"}
+- id: fam.mform.chevron
+  process: [wire drawing]
+  mode: central burst (chevron cracking)
+  synonyms: [chevron crack, centre burst, cuppy core]
+  feature_type: [whole, shank]
+  mechanism: An unsuitable drawing die schedule or poor lubrication creates tensile stress on the centreline that opens arrow-shaped internal cracks.
+  visual_descriptors: no surface mark in most cases; internal arrow-shaped cracks only seen on a sectioned or broken wire
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "eddy current, ultrasonic testing or x-ray radiography", measures: "internal chevron cracks along the wire length", source: {key: lu_2023_chevron, locator: "Abstract: chevron cracks found by all three NDT techniques (ECT, UT, x-ray)"}}
+  examples: [drawn wire, drawn bar, conductors]
+  source: {key: lu_2023_chevron, locator: "Abstract: internal chevron crack due to unsuitable drawing die schedule or inadequate lubrication"}

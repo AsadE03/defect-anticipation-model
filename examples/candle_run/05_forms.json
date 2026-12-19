@@ -1,0 +1,1025 @@
+[
+ {
+  "entry": "d.candle.missing_wick",
+  "source": "own",
+  "name": "missing wick",
+  "look": "The cream wax top of one candle is plain and unbroken, with no white wick strand lying from the centre and no hole at the middle.",
+  "lane": "measure",
+  "entry_data": {
+   "id": "d.candle.missing_wick",
+   "process": [
+    "wick insertion"
+   ],
+   "mode": "missing wick",
+   "synonyms": [
+    "no wick",
+    "unwicked candle",
+    "wick not inserted"
+   ],
+   "feature_type": [
+    "wick",
+    "wick hole"
+   ],
+   "mechanism": "A misfeed in the wicking machine's wick cutting, clamping or sustainer placement leaves a candle with no wick, or only an empty hole at the centre.",
+   "visual_descriptors": "A plain wax top with no wick at the centre, sometimes with an empty hole where the wick should be.",
+   "render_class": "structural",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "tealight_line_indiamart",
+    "locator": "Tealight production line description: assembly machine performs wick cutting, wick clamping and putting wick tab into the tealight block (to be checked)"
+   },
+   "shape": "structural",
+   "dimension": "count"
+  }
+ },
+ {
+  "entry": "fam.cast.wax_frosting",
+  "source": "family",
+  "name": "white bloom",
+  "look": "Whitish, chalky patches or a fine crystalline film on the cream wax top, paler and more powdery than the smooth wax around it.",
+  "lane": "render",
+  "entry_data": {
+   "id": "fam.cast.wax_frosting",
+   "process": [
+    "wax pouring"
+   ],
+   "mode": "frosting (surface crystal bloom)",
+   "synonyms": [
+    "frosting",
+    "bloom",
+    "white coating"
+   ],
+   "feature_type": [
+    "surface"
+   ],
+   "mechanism": "Wax crystals grow on the surface of plant-based wax, faster after over-agitation, too hot a pour or too quick cooling.",
+   "visual_descriptors": "whitish, chalky film or crystalline patches on top and sides",
+   "render_class": "photometric",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "candlescience_soy",
+    "locator": "1 'White, chalky coating (frosting)'"
+   },
+   "shape": "area",
+   "materials": [
+    "wax"
+   ],
+   "examples": [
+    "soy and plant-wax candles",
+    "wax melts"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.wick_off_centre",
+  "source": "own",
+  "name": "off-centre wick",
+  "look": "The small wick hole and its white wick strand sit clearly away from the middle of the round wax top, roughly a third to halfway out towards the metal rim.",
+  "lane": "measure",
+  "entry_data": {
+   "id": "d.candle.wick_off_centre",
+   "process": [
+    "wick insertion"
+   ],
+   "mode": "wick off-centre",
+   "synonyms": [
+    "misaligned wick",
+    "eccentric wick",
+    "wick drift"
+   ],
+   "feature_type": [
+    "wick",
+    "candle top"
+   ],
+   "mechanism": "A wick and sustainer not set firmly at the centre drifts sideways while the poured wax cools and shrinks.",
+   "visual_descriptors": "Seen from above, the wick sits noticeably closer to one side of the rim instead of at the centre of the round top.",
+   "render_class": "structural",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "candlescience_soy_ts",
+    "locator": "Wick off-center: 'The wick can move off-center in the container if it is not tightly set when the poured wax cools'"
+   },
+   "shape": "structural",
+   "dimension": "position"
+  }
+ },
+ {
+  "entry": "fam.cast.wax_wet_spots",
+  "source": "family",
+  "name": "wax pulled from rim",
+  "look": "Mostly not visible from above; at most a thin dark gap appears between the wax edge and the metal rim where the wax has shrunk away from the cup.",
+  "lane": "other imaging",
+  "entry_data": {
+   "id": "fam.cast.wax_wet_spots",
+   "process": [
+    "wax pouring"
+   ],
+   "mode": "pull-away / wet spots",
+   "synonyms": [
+    "wet spots",
+    "pull away",
+    "adhesion loss"
+   ],
+   "feature_type": [
+    "surface"
+   ],
+   "mechanism": "Wax contracts as it cools, especially when pour or cooling temperature drops too fast, and separates from the container wall.",
+   "visual_descriptors": "patches on the container side that look wet where wax has pulled away from the glass; not seen from above",
+   "render_class": "photometric",
+   "detectability": "other_imaging",
+   "source": {
+    "key": "golden_wax_guide",
+    "locator": "'Pull-away or wet spots': wax contracts as it cools; air bubble voids; temperatures drop too quickly"
+   },
+   "shape": "area",
+   "check_with": {
+    "method": "side view through the container wall",
+    "measures": "areas where wax has separated from the container",
+    "source": {
+     "key": "candlescience_soy",
+     "locator": "'Pull away (wet spots)': areas on the jar sides that look wet"
+    }
+   },
+   "materials": [
+    "wax"
+   ],
+   "examples": [
+    "container candles in glass"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.sinkhole_at_wick",
+  "source": "own",
+  "name": "sinkhole at wick",
+  "look": "A shadowed round dip, about 5 to 10 mm across, sinks into the cream wax around the central wick hole, darker than the flat top around it.",
+  "lane": "render",
+  "entry_data": {
+   "id": "d.candle.sinkhole_at_wick",
+   "process": [
+    "candle moulding"
+   ],
+   "mode": "sinkhole around the wick",
+   "synonyms": [
+    "dip",
+    "shrinkage cavity",
+    "centre crater",
+    "cave-in"
+   ],
+   "feature_type": [
+    "candle top",
+    "wick"
+   ],
+   "mechanism": "Paraffin contracts as it solidifies and the candle cools from the outside in, so the last liquid at the centre draws down and leaves a dip or hole around the wick unless topped up.",
+   "visual_descriptors": "A dark rounded depression or hole in the wax top centred on or beside the wick, breaking the flat smooth surface.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "candleshack_paraffin",
+    "locator": "Working with paraffin wax: 'shrinks as it cools, leaving dips to fill'; cools from the outside in, leaving a dip in the middle; double pour at 80-85% then top-up"
+   },
+   "shape": "spot"
+  }
+ },
+ {
+  "entry": "fam.hand.scuffing",
+  "source": "family",
+  "name": "scuff mark",
+  "look": "A dull whitish rubbed patch on the cream wax top, often near the rim where candles touch, a few millimetres across.",
+  "lane": "render",
+  "entry_data": {
+   "id": "fam.hand.scuffing",
+   "process": [
+    "conveying",
+    "packaging",
+    "bulk handling"
+   ],
+   "mode": "scuffing and abrasion marks",
+   "synonyms": [
+    "scuff rings",
+    "rub marks",
+    "abrasion",
+    "scratches",
+    "wear marks"
+   ],
+   "feature_type": [
+    "surface"
+   ],
+   "mechanism": "Repeated rubbing and knocking of parts against each other, guide rails and conveyor surfaces wears the surface at contact points.",
+   "visual_descriptors": "Whitish or dull bands and clusters of fine scratches at the same height or contact points around each part.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "inv_scuffing_2000",
+    "locator": "Abstract: whitish surface marks at friction points where bottles knock against each other, e.g. on conveyor belts"
+   },
+   "shape": "area",
+   "examples": [
+    "glass bottles",
+    "metal cans",
+    "plastic containers",
+    "polished metal parts"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.heat_deformed_top",
+  "source": "own",
+  "name": "slumped wax top",
+  "look": "Part of the cream wax top sags or bulges unevenly instead of lying flat, with soft rounded ridges and a wavy edge against the metal rim.",
+  "lane": "render",
+  "entry_data": {
+   "id": "d.candle.heat_deformed_top",
+   "process": [
+    "candle handling"
+   ],
+   "mode": "softened or misshapen wax from heat",
+   "synonyms": [
+    "warping",
+    "sweating",
+    "slumped wax"
+   ],
+   "feature_type": [
+    "candle top",
+    "wax surface"
+   ],
+   "mechanism": "Candles packed before fully set, or held above the wax softening point in storage or transport, soften and deform.",
+   "visual_descriptors": "The wax top loses its flat smooth shape, showing slumped, glossy-wet or impressed areas.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "racklify_shipping",
+    "locator": "How to ship candles: summer heat causes 'softened or misshapen wax'; thermal soak test shows if wax softens or deforms"
+   },
+   "shape": "area"
+  }
+ },
+ {
+  "entry": "fam.hand.static_contamination",
+  "source": "family",
+  "name": "dust speck",
+  "look": "Small dark or grey dots, under a millimetre to a couple of millimetres, sitting on the surface of the cream wax top.",
+  "lane": "render",
+  "entry_data": {
+   "id": "fam.hand.static_contamination",
+   "process": [
+    "vibratory bowl feeding",
+    "conveying",
+    "packaging",
+    "bulk handling"
+   ],
+   "mode": "dust and particle contamination",
+   "synonyms": [
+    "dust pick-up",
+    "foreign particles",
+    "surface contamination",
+    "specks",
+    "fibres"
+   ],
+   "feature_type": [
+    "surface"
+   ],
+   "mechanism": "Charged parts attract dust, fibres and abraded particles from equipment and the environment while being fed, conveyed and packed.",
+   "visual_descriptors": "Small dark or light specks, fibres or dust film adhering to the surface, removable by wiping.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "keyence_static",
+    "locator": "Static causes parts to cling and cluster; steadier movement reduces foreign particles attaching to the product"
+   },
+   "shape": "spot",
+   "examples": [
+    "plastic parts",
+    "glass vials",
+    "tablets",
+    "film packaging"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.wick_leaning",
+  "source": "own",
+  "name": "wick sticking up",
+  "look": "The white wick strand stands up at an angle from the centre hole, casting a short thin shadow across the cream wax top, instead of lying neatly in line.",
+  "lane": "measure",
+  "entry_data": {
+   "id": "d.candle.wick_leaning",
+   "process": [
+    "wick insertion",
+    "candle handling"
+   ],
+   "mode": "wick bent or leaning",
+   "synonyms": [
+    "crooked wick",
+    "wick curvature",
+    "tilted wick"
+   ],
+   "feature_type": [
+    "wick"
+   ],
+   "mechanism": "A slack wick distorts as the wax sets, or the free wick end is bent over when candles are knocked together during tray packing.",
+   "visual_descriptors": "The wick projects at an angle or lies over onto the wax top rather than standing upright as a small dot at the centre.",
+   "render_class": "geometric",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "terre_de_bougies_wick",
+    "locator": "Candle wick problems: when too slack 'the wick may bend and drift off-centre as the candle sets'; a wick that leans over burns on one side"
+   },
+   "shape": "geometric",
+   "dimension": "angle"
+  }
+ },
+ {
+  "entry": "fam.cast.wax_rough_surface",
+  "source": "family",
+  "name": "mottled top",
+  "look": "The cream wax top shows uneven blotchy light and dark areas instead of an even smooth tone.",
+  "lane": "render",
+  "entry_data": {
+   "id": "fam.cast.wax_rough_surface",
+   "process": [
+    "wax pouring"
+   ],
+   "mode": "rough or mottled surface",
+   "synonyms": [
+    "rough candle surface",
+    "mottling",
+    "bumpy top",
+    "pitted top"
+   ],
+   "feature_type": [
+    "surface"
+   ],
+   "mechanism": "Pour or cooling temperatures that drop too quickly, or too much fragrance, give an uneven solidified surface.",
+   "visual_descriptors": "mottled, bumpy or pitted top surface instead of a smooth one",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "golden_wax_guide",
+    "locator": "'Rough candle surface': mottled or bumpy surface; temperatures drop too quickly, too much fragrance"
+   },
+   "shape": "area",
+   "materials": [
+    "wax"
+   ],
+   "examples": [
+    "container candles",
+    "wax melts"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.surface_scratch",
+  "source": "own",
+  "name": "scratch",
+  "look": "A thin straight or curved line, a few millimetres to a centimetre long, cut into the smooth cream wax top, slightly darker or brighter than the wax.",
+  "lane": "render",
+  "entry_data": {
+   "id": "d.candle.surface_scratch",
+   "process": [
+    "candle handling"
+   ],
+   "mode": "scratch or scuff on the wax top",
+   "synonyms": [
+    "abrasion",
+    "scuff mark",
+    "rub mark",
+    "pressure mark"
+   ],
+   "feature_type": [
+    "candle top"
+   ],
+   "mechanism": "Soft wax tops rub against tray parts, dividers or other candles during packing and transit, leaving scratch or scuff marks.",
+   "visual_descriptors": "Thin straight or curved lines or dull rubbed patches on the otherwise smooth wax top.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "racklify_shipping",
+    "locator": "How to ship candles: cover lids with corrugated card 'to prevent scratching'; soft non-abrasive layer for fragile finishes"
+   },
+   "shape": "line"
+  }
+ },
+ {
+  "entry": "fam.cast.misrun",
+  "source": "family",
+  "name": "underfilled cup",
+  "look": "The wax sits low in the metal cup with a visible band of bare silver cup wall inside the rim, or part of the top is missing so the cup base shows through.",
+  "lane": "measure",
+  "entry_data": {
+   "id": "fam.cast.misrun",
+   "process": [
+    "die casting",
+    "wax pouring",
+    "resin casting"
+   ],
+   "mode": "misrun / non-fill",
+   "synonyms": [
+    "misrun",
+    "non-fill",
+    "short pour",
+    "incomplete casting"
+   ],
+   "feature_type": [
+    "edge",
+    "protrusion",
+    "whole"
+   ],
+   "mechanism": "Material freezes or runs out before it fills the whole mould cavity, leaving part of the shape missing.",
+   "visual_descriptors": "part incomplete, with rounded or missing edges, thin sections or features at the far end of the cavity",
+   "render_class": "geometric",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "wiki_casting_defect",
+    "locator": "'Pouring metal defects': a misrun occurs when the liquid metal does not completely fill the mould cavity"
+   },
+   "shape": "geometric",
+   "dimension": "outline",
+   "examples": [
+    "die-cast parts",
+    "moulded candles",
+    "resin castings"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.dye_speck",
+  "source": "own",
+  "name": "colour speck",
+  "look": "One or a few tiny dots, under a millimetre to a couple of millimetres, of darker or more saturated colour embedded in the cream wax top.",
+  "lane": "render",
+  "entry_data": {
+   "id": "d.candle.dye_speck",
+   "process": [
+    "candle moulding"
+   ],
+   "mode": "undissolved dye speck in the wax",
+   "synonyms": [
+    "colour speck",
+    "pigment particle",
+    "inclusion"
+   ],
+   "feature_type": [
+    "candle top"
+   ],
+   "mechanism": "Dye chips or blocks not fully melted and dispersed in the melter are poured with the wax and stay as discrete coloured particles.",
+   "visual_descriptors": "Small darker or more saturated dots of colour embedded in or on the wax top.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "wsp_dye_specks",
+    "locator": "Why do I have specks of dye: 'dye chips or dye blocks that did not get fully melted and dispersed in the wax'"
+   },
+   "shape": "spot"
+  }
+ },
+ {
+  "entry": "fam.hand.pack_puncture",
+  "source": "family",
+  "name": "gouge in wax",
+  "look": "Not seen as packaging here since the candles are imaged unwrapped; at most a sharp object leaves a small deep gouge or puncture hole in the wax top.",
+  "lane": "render",
+  "entry_data": {
+   "id": "fam.hand.pack_puncture",
+   "process": [
+    "packaging",
+    "conveying"
+   ],
+   "mode": "punctured or torn packaging",
+   "synonyms": [
+    "puncture",
+    "tear",
+    "gouge",
+    "pinhole in film",
+    "ripped bag"
+   ],
+   "feature_type": [
+    "surface"
+   ],
+   "mechanism": "Sharp parts, over-evacuation and rough handling pierce or tear barrier films and bags, breaking the protective barrier.",
+   "visual_descriptors": "Holes, slits, gouges or tears in film, bag or pouch walls, sometimes with product visible through the opening.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "jstd_033b",
+    "locator": "3.3.4 excessive evacuation may lead to MBB punctures; 5.1.1 inspect for holes, gouges, tears, punctures"
+   },
+   "shape": "spot",
+   "examples": [
+    "moisture barrier bags",
+    "pouches",
+    "shrink film",
+    "blister lidding"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.surface_crack",
+  "source": "own",
+  "name": "crack",
+  "look": "A thin dark hairline running across the cream wax top, often from the wick hole out towards the metal rim, a few millimetres to most of the diameter long.",
+  "lane": "render",
+  "entry_data": {
+   "id": "d.candle.surface_crack",
+   "process": [
+    "candle moulding",
+    "candle handling"
+   ],
+   "mode": "crack in the wax top",
+   "synonyms": [
+    "fracture line",
+    "stress crack",
+    "surface split"
+   ],
+   "feature_type": [
+    "candle top"
+   ],
+   "mechanism": "Cooling too quickly (for example in the cooling tunnel) or air trapped under a set skin builds shrinkage stress that relieves itself as a crack across the top.",
+   "visual_descriptors": "A thin dark or bright line running across the smooth wax top, often radiating from the wick or towards the rim.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "hansawax_ts",
+    "locator": "Troubleshooting, Cracks: cause 'The candle was cooled too quickly'"
+   },
+   "shape": "line"
+  }
+ },
+ {
+  "entry": "fam.hand.scuffing",
+  "source": "family",
+  "name": "fine scratches",
+  "look": "A cluster of short, thin parallel scratch lines on the wax top, each a few millimetres long.",
+  "lane": "render",
+  "entry_data": {
+   "id": "fam.hand.scuffing",
+   "process": [
+    "conveying",
+    "packaging",
+    "bulk handling"
+   ],
+   "mode": "scuffing and abrasion marks",
+   "synonyms": [
+    "scuff rings",
+    "rub marks",
+    "abrasion",
+    "scratches",
+    "wear marks"
+   ],
+   "feature_type": [
+    "surface"
+   ],
+   "mechanism": "Repeated rubbing and knocking of parts against each other, guide rails and conveyor surfaces wears the surface at contact points.",
+   "visual_descriptors": "Whitish or dull bands and clusters of fine scratches at the same height or contact points around each part.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "inv_scuffing_2000",
+    "locator": "Abstract: whitish surface marks at friction points where bottles knock against each other, e.g. on conveyor belts"
+   },
+   "shape": "area",
+   "examples": [
+    "glass bottles",
+    "metal cans",
+    "plastic containers",
+    "polished metal parts"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.loose_wick_sustainer",
+  "source": "own",
+  "name": "loose wick",
+  "look": "Not visible from above: the wick and wax top look normal in this top view, so a loose wick or unseated sustainer cannot be seen by this camera.",
+  "lane": "other test",
+  "entry_data": {
+   "id": "d.candle.loose_wick_sustainer",
+   "process": [
+    "wick insertion"
+   ],
+   "mode": "wick loose in sustainer or sustainer not seated",
+   "synonyms": [
+    "wick pull-out",
+    "loose wick tab",
+    "unbonded wick"
+   ],
+   "feature_type": [
+    "wick"
+   ],
+   "mechanism": "An insufficient crimp or bond between wick and sustainer, or a sustainer not pressed down into the cup, leaves a wick that pulls out or tips over in use.",
+   "visual_descriptors": "Usually looks normal from above; only a pull or burn test reveals it.",
+   "render_class": "none",
+   "detectability": "not_visual",
+   "source": {
+    "key": "us6604940",
+    "locator": "Assembling candle wick in sustainer: sealant injected into the sustainer bottom holds the wick in place (to be checked)"
+   },
+   "shape": "none",
+   "check_with": {
+    "method": "wick pull (tug) test and burn test",
+    "measures": "whether the wick stays fixed in its sustainer under a light pull and while burning",
+    "source": {
+     "key": "astm_f2417",
+     "locator": "Scope 1.1: minimum safety requirements for candles; burn performance test methods (details to be checked)"
+    }
+   }
+  }
+ },
+ {
+  "entry": "fam.hand.static_contamination",
+  "source": "family",
+  "name": "fibre",
+  "look": "A thin dark or light hair-like thread, a few millimetres to a centimetre long, lying on the wax top.",
+  "lane": "render",
+  "entry_data": {
+   "id": "fam.hand.static_contamination",
+   "process": [
+    "vibratory bowl feeding",
+    "conveying",
+    "packaging",
+    "bulk handling"
+   ],
+   "mode": "dust and particle contamination",
+   "synonyms": [
+    "dust pick-up",
+    "foreign particles",
+    "surface contamination",
+    "specks",
+    "fibres"
+   ],
+   "feature_type": [
+    "surface"
+   ],
+   "mechanism": "Charged parts attract dust, fibres and abraded particles from equipment and the environment while being fed, conveyed and packed.",
+   "visual_descriptors": "Small dark or light specks, fibres or dust film adhering to the surface, removable by wiping.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "keyence_static",
+    "locator": "Static causes parts to cling and cluster; steadier movement reduces foreign particles attaching to the product"
+   },
+   "shape": "spot",
+   "examples": [
+    "plastic parts",
+    "glass vials",
+    "tablets",
+    "film packaging"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.wick_length_wrong",
+  "source": "own",
+  "name": "short wick stub",
+  "look": "Only a tiny white stub or dot of wick shows at the centre hole, much shorter than the usual wick strand lying across the wax top.",
+  "lane": "other imaging",
+  "entry_data": {
+   "id": "d.candle.wick_length_wrong",
+   "process": [
+    "wick insertion"
+   ],
+   "mode": "wick too short, buried or too long",
+   "synonyms": [
+    "drowned wick",
+    "short wick",
+    "untrimmed wick"
+   ],
+   "feature_type": [
+    "wick"
+   ],
+   "mechanism": "Wrong wick cut length or sustainer seating depth leaves too little or too much wick standing above the wax.",
+   "visual_descriptors": "From above the wick shows as only a tiny stub or nothing at all, or as an over-long strand; its height cannot be read from a top view.",
+   "render_class": "geometric",
+   "detectability": "other_imaging",
+   "source": {
+    "key": "terre_de_bougies_wick",
+    "locator": "Candle wick problems, wick too short: 'The flame shrinks, the melt pool fills with liquid wax'"
+   },
+   "shape": "geometric",
+   "dimension": "length",
+   "check_with": {
+    "method": "side-view imaging or gauge measurement of wick height above the wax",
+    "measures": "free wick length above the wax top",
+    "source": {
+     "key": "eurofins_candle_qc",
+     "locator": "Candle quality control: inspectors measure height, diameter and wick length against specified requirements (to be checked)"
+    }
+   }
+  }
+ },
+ {
+  "entry": "fam.cast.wax_rough_surface",
+  "source": "family",
+  "name": "pitted top",
+  "look": "Many tiny pits or pinholes, under a millimetre each, scattered over the wax top, giving it a bumpy texture.",
+  "lane": "render",
+  "entry_data": {
+   "id": "fam.cast.wax_rough_surface",
+   "process": [
+    "wax pouring"
+   ],
+   "mode": "rough or mottled surface",
+   "synonyms": [
+    "rough candle surface",
+    "mottling",
+    "bumpy top",
+    "pitted top"
+   ],
+   "feature_type": [
+    "surface"
+   ],
+   "mechanism": "Pour or cooling temperatures that drop too quickly, or too much fragrance, give an uneven solidified surface.",
+   "visual_descriptors": "mottled, bumpy or pitted top surface instead of a smooth one",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "golden_wax_guide",
+    "locator": "'Rough candle surface': mottled or bumpy surface; temperatures drop too quickly, too much fragrance"
+   },
+   "shape": "area",
+   "materials": [
+    "wax"
+   ],
+   "examples": [
+    "container candles",
+    "wax melts"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.missing_wick",
+  "source": "own",
+  "name": "empty wick hole",
+  "look": "A small dark round hole, about 2 to 3 mm across, sits at the centre of the cream wax top with no white wick strand coming out of it.",
+  "lane": "measure",
+  "entry_data": {
+   "id": "d.candle.missing_wick",
+   "process": [
+    "wick insertion"
+   ],
+   "mode": "missing wick",
+   "synonyms": [
+    "no wick",
+    "unwicked candle",
+    "wick not inserted"
+   ],
+   "feature_type": [
+    "wick",
+    "wick hole"
+   ],
+   "mechanism": "A misfeed in the wicking machine's wick cutting, clamping or sustainer placement leaves a candle with no wick, or only an empty hole at the centre.",
+   "visual_descriptors": "A plain wax top with no wick at the centre, sometimes with an empty hole where the wick should be.",
+   "render_class": "structural",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "tealight_line_indiamart",
+    "locator": "Tealight production line description: assembly machine performs wick cutting, wick clamping and putting wick tab into the tealight block (to be checked)"
+   },
+   "shape": "structural",
+   "dimension": "count"
+  }
+ },
+ {
+  "entry": "fam.hand.scuffing",
+  "source": "family",
+  "name": "dented rim",
+  "look": "The thin silver metal cup rim is pushed in or flattened at one point, breaking the round outline of the candle.",
+  "lane": "render",
+  "entry_data": {
+   "id": "fam.hand.scuffing",
+   "process": [
+    "conveying",
+    "packaging",
+    "bulk handling"
+   ],
+   "mode": "scuffing and abrasion marks",
+   "synonyms": [
+    "scuff rings",
+    "rub marks",
+    "abrasion",
+    "scratches",
+    "wear marks"
+   ],
+   "feature_type": [
+    "surface"
+   ],
+   "mechanism": "Repeated rubbing and knocking of parts against each other, guide rails and conveyor surfaces wears the surface at contact points.",
+   "visual_descriptors": "Whitish or dull bands and clusters of fine scratches at the same height or contact points around each part.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "inv_scuffing_2000",
+    "locator": "Abstract: whitish surface marks at friction points where bottles knock against each other, e.g. on conveyor belts"
+   },
+   "shape": "area",
+   "examples": [
+    "glass bottles",
+    "metal cans",
+    "plastic containers",
+    "polished metal parts"
+   ]
+  }
+ },
+ {
+  "entry": "d.candle.sinkhole_at_wick",
+  "source": "own",
+  "name": "hole beside wick",
+  "look": "A small dark open hole or crater, a few millimetres wide, sits in the wax right next to the wick at the centre of the top.",
+  "lane": "render",
+  "entry_data": {
+   "id": "d.candle.sinkhole_at_wick",
+   "process": [
+    "candle moulding"
+   ],
+   "mode": "sinkhole around the wick",
+   "synonyms": [
+    "dip",
+    "shrinkage cavity",
+    "centre crater",
+    "cave-in"
+   ],
+   "feature_type": [
+    "candle top",
+    "wick"
+   ],
+   "mechanism": "Paraffin contracts as it solidifies and the candle cools from the outside in, so the last liquid at the centre draws down and leaves a dip or hole around the wick unless topped up.",
+   "visual_descriptors": "A dark rounded depression or hole in the wax top centred on or beside the wick, breaking the flat smooth surface.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "candleshack_paraffin",
+    "locator": "Working with paraffin wax: 'shrinks as it cools, leaving dips to fill'; cools from the outside in, leaving a dip in the middle; double pour at 80-85% then top-up"
+   },
+   "shape": "spot"
+  }
+ },
+ {
+  "entry": "d.candle.heat_deformed_top",
+  "source": "own",
+  "name": "glossy wet patch",
+  "look": "A shiny, wet-looking patch of wax several millimetres to a centimetre wide stands out against the matte cream top.",
+  "lane": "render",
+  "entry_data": {
+   "id": "d.candle.heat_deformed_top",
+   "process": [
+    "candle handling"
+   ],
+   "mode": "softened or misshapen wax from heat",
+   "synonyms": [
+    "warping",
+    "sweating",
+    "slumped wax"
+   ],
+   "feature_type": [
+    "candle top",
+    "wax surface"
+   ],
+   "mechanism": "Candles packed before fully set, or held above the wax softening point in storage or transport, soften and deform.",
+   "visual_descriptors": "The wax top loses its flat smooth shape, showing slumped, glossy-wet or impressed areas.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "racklify_shipping",
+    "locator": "How to ship candles: summer heat causes 'softened or misshapen wax'; thermal soak test shows if wax softens or deforms"
+   },
+   "shape": "area"
+  }
+ },
+ {
+  "entry": "d.candle.wick_leaning",
+  "source": "own",
+  "name": "bent wick",
+  "look": "The white wick strand lying on the wax top is kinked or curled to one side, pointing towards the rim at an odd angle instead of straight.",
+  "lane": "measure",
+  "entry_data": {
+   "id": "d.candle.wick_leaning",
+   "process": [
+    "wick insertion",
+    "candle handling"
+   ],
+   "mode": "wick bent or leaning",
+   "synonyms": [
+    "crooked wick",
+    "wick curvature",
+    "tilted wick"
+   ],
+   "feature_type": [
+    "wick"
+   ],
+   "mechanism": "A slack wick distorts as the wax sets, or the free wick end is bent over when candles are knocked together during tray packing.",
+   "visual_descriptors": "The wick projects at an angle or lies over onto the wax top rather than standing upright as a small dot at the centre.",
+   "render_class": "geometric",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "terre_de_bougies_wick",
+    "locator": "Candle wick problems: when too slack 'the wick may bend and drift off-centre as the candle sets'; a wick that leans over burns on one side"
+   },
+   "shape": "geometric",
+   "dimension": "angle"
+  }
+ },
+ {
+  "entry": "d.candle.surface_scratch",
+  "source": "own",
+  "name": "scuff mark",
+  "look": "A dull, rubbed patch on the wax top, a few millimetres across, less smooth and slightly whiter than the surrounding cream wax.",
+  "lane": "render",
+  "entry_data": {
+   "id": "d.candle.surface_scratch",
+   "process": [
+    "candle handling"
+   ],
+   "mode": "scratch or scuff on the wax top",
+   "synonyms": [
+    "abrasion",
+    "scuff mark",
+    "rub mark",
+    "pressure mark"
+   ],
+   "feature_type": [
+    "candle top"
+   ],
+   "mechanism": "Soft wax tops rub against tray parts, dividers or other candles during packing and transit, leaving scratch or scuff marks.",
+   "visual_descriptors": "Thin straight or curved lines or dull rubbed patches on the otherwise smooth wax top.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "racklify_shipping",
+    "locator": "How to ship candles: cover lids with corrugated card 'to prevent scratching'; soft non-abrasive layer for fragile finishes"
+   },
+   "shape": "line"
+  }
+ },
+ {
+  "entry": "d.candle.wick_length_wrong",
+  "source": "own",
+  "name": "overlong wick",
+  "look": "The white wick strand is clearly longer than normal, running from the centre hole most of the way to the metal rim or beyond it.",
+  "lane": "other imaging",
+  "entry_data": {
+   "id": "d.candle.wick_length_wrong",
+   "process": [
+    "wick insertion"
+   ],
+   "mode": "wick too short, buried or too long",
+   "synonyms": [
+    "drowned wick",
+    "short wick",
+    "untrimmed wick"
+   ],
+   "feature_type": [
+    "wick"
+   ],
+   "mechanism": "Wrong wick cut length or sustainer seating depth leaves too little or too much wick standing above the wax.",
+   "visual_descriptors": "From above the wick shows as only a tiny stub or nothing at all, or as an over-long strand; its height cannot be read from a top view.",
+   "render_class": "geometric",
+   "detectability": "other_imaging",
+   "source": {
+    "key": "terre_de_bougies_wick",
+    "locator": "Candle wick problems, wick too short: 'The flame shrinks, the melt pool fills with liquid wax'"
+   },
+   "shape": "geometric",
+   "dimension": "length",
+   "check_with": {
+    "method": "side-view imaging or gauge measurement of wick height above the wax",
+    "measures": "free wick length above the wax top",
+    "source": {
+     "key": "eurofins_candle_qc",
+     "locator": "Candle quality control: inspectors measure height, diameter and wick length against specified requirements (to be checked)"
+    }
+   }
+  }
+ },
+ {
+  "entry": "d.candle.heat_deformed_top",
+  "source": "own",
+  "name": "pressed-in mark",
+  "look": "A shallow impressed shape, such as a curved line or a round dent from another cup or the tray, is pushed into the soft wax top.",
+  "lane": "render",
+  "entry_data": {
+   "id": "d.candle.heat_deformed_top",
+   "process": [
+    "candle handling"
+   ],
+   "mode": "softened or misshapen wax from heat",
+   "synonyms": [
+    "warping",
+    "sweating",
+    "slumped wax"
+   ],
+   "feature_type": [
+    "candle top",
+    "wax surface"
+   ],
+   "mechanism": "Candles packed before fully set, or held above the wax softening point in storage or transport, soften and deform.",
+   "visual_descriptors": "The wax top loses its flat smooth shape, showing slumped, glossy-wet or impressed areas.",
+   "render_class": "local_surface",
+   "detectability": "visible_as_configured",
+   "source": {
+    "key": "racklify_shipping",
+    "locator": "How to ship candles: summer heat causes 'softened or misshapen wax'; thermal soak test shows if wax softens or deforms"
+   },
+   "shape": "area"
+  }
+ }
+]

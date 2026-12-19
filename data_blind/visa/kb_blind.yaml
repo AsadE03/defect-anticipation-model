@@ -1,0 +1,893 @@
+# ---------------- candle ----------------
+- id: b.candle.sinkhole
+  process: [candle moulding]
+  mode: sink hole / centre shrinkage
+  synonyms: [sinkhole, sink, cavity, centre dip]
+  feature_type: [candle top, wick]
+  mechanism: "Wax contracts as it cools from the outside in; if the top sets before trapped air escapes, the centre around the wick sinks or caves."
+  visual_descriptors: "dished or cratered depression in the top, usually around the wick"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: candlescience_soy, locator: "Heading 'Sink Holes': surface sets before air releases, air trapped"}
+- id: b.candle.surface_crack
+  process: [candle moulding, candle handling]
+  mode: surface crack
+  synonyms: [cracking, fissure, radial crack]
+  feature_type: [candle top]
+  mechanism: "Shrinkage on cooling combined with trapped air bubbles, worsened by fast cooling in a cooling tunnel, cracks the set wax."
+  visual_descriptors: "thin dark line or radial crack across the wax top"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: candlescience_soy, locator: "Heading 'Cracks on the surface': wax shrinking as it cools plus tiny air bubbles"}
+- id: b.candle.rough_mottled_top
+  process: [candle moulding]
+  mode: rough or mottled top
+  synonyms: [uneven surface, mottling, orange peel, pitted top]
+  feature_type: [candle top, wax surface]
+  mechanism: "Wax cooling too quickly or too slowly, or containing small air bubbles, crystallises unevenly at the surface."
+  visual_descriptors: "grainy, mottled or pitted patch on an otherwise smooth top"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: candlescience_soy, locator: "Heading 'Rough, uneven surface': cools too quickly, too slowly, or contains small air bubbles"}
+- id: b.candle.air_bubble_pit
+  process: [candle moulding]
+  mode: air bubble / pit
+  synonyms: [pinhole, void, blow hole]
+  feature_type: [candle top]
+  mechanism: "Air trapped in the wax during melting and pouring rises and is frozen at or just under the top surface."
+  visual_descriptors: "small round hole or bubble on the wax top"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: candlescience_soy, locator: "Heading 'Air bubbles in melted wax': air trapped in the wax"}
+- id: b.candle.pull_away
+  process: [candle moulding, candle handling]
+  mode: wax pull-away from cup (wet spot)
+  synonyms: [wet spot, adhesion loss, gap at wall]
+  feature_type: [candle rim, edge]
+  mechanism: "Uneven cooling makes the wax shrink and separate from the cup wall in some areas."
+  visual_descriptors: "dark gap or crescent between wax and rim along the edge"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: candlescience_soy, locator: "Heading 'Pull away or wet spots': wax cooling faster in some areas than others"}
+- id: b.candle.jump_lines
+  process: [candle moulding]
+  mode: jump lines
+  synonyms: [pour lines, rings, set lines]
+  feature_type: [wax surface, candle rim]
+  mechanism: "Hot wax poured into a cold cup sets on contact, leaving rings at the cup wall."
+  visual_descriptors: "horizontal rings on the side of the wax body"
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "side-view visual inspection of the wax body (cup removed or transparent cup)", measures: "presence of rings on the side wall", source: {key: candleshack_paraffin, locator: "Jump lines section: caused by pouring hot wax into cold vessels"}}
+  source: {key: candleshack_paraffin, locator: "Jump lines section"}
+- id: b.candle.discolouration
+  process: [candle moulding]
+  mode: colour deviation / discolouration
+  synonyms: [yellowing, uneven colour, off-shade]
+  feature_type: [candle top, wax surface]
+  mechanism: "Dye dosing and fragrance ingredients such as vanillin change or yellow the wax colour, unevenly between candles or over time."
+  visual_descriptors: "candle top darker, yellower or different shade from its neighbours"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: candlescience_soy, locator: "Headings 'Candle turns yellow over time' and 'Wax Discoloring'"}
+- id: b.candle.wick_off_centre
+  process: [wick insertion, candle moulding]
+  mode: off-centre wick
+  synonyms: [wick shift, eccentric wick]
+  feature_type: [wick]
+  mechanism: "A wick not held tight and centred while the poured wax cools drifts away from the centre."
+  visual_descriptors: "wick sits away from the centre of the round top"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  source: {key: candlescience_soy, locator: "Heading 'Off-center wick': not tightly set when the poured wax cools"}
+- id: b.candle.wick_tilted
+  process: [wick insertion]
+  mode: tilted or bent wick
+  synonyms: [leaning wick, curved wick]
+  feature_type: [wick]
+  mechanism: "Wicks tend to curve in one direction and lean if not centred at both bottom and top during insertion."
+  visual_descriptors: "wick lies over or leans to one side instead of standing upright"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: angle
+  source: {key: terre_wick, locator: "Wick placed too far to the side or leaning causes one-sided burn (to be checked)"}
+- id: b.candle.wick_missing_loose
+  process: [wick insertion]
+  mode: missing or fallen wick
+  synonyms: [no wick, loose wick, toppled wick]
+  feature_type: [wick, wick hole]
+  mechanism: "A wick inserted too loosely, or missed by the wicking machine, topples or is absent."
+  visual_descriptors: "no wick visible at the centre, or wick lying flat on the top"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: terre_wick, locator: "Wick inserted too loosely in poured candles topples (to be checked)"}
+- id: b.candle.uneven_top
+  process: [candle handling]
+  mode: sloped or uneven top
+  synonyms: [tilted fill, wavy top]
+  feature_type: [candle top, candle rim]
+  mechanism: "Candles moved or cooled on a non-level tray before the wax sets leave a sloped or wavy top."
+  visual_descriptors: "fill line closer to the rim on one side; wavy or smeared top"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: position
+  source: {key: candleshack_paraffin, locator: "Single pour method step 3: let cool on a flat surface for a smooth top"}
+
+# ---------------- capsules (softgels) ----------------
+- id: b.softgel.leaker
+  process: [soft gelatin encapsulation, softgel drying, capsule handling]
+  mode: leaker / seam leak
+  synonyms: [leaking softgel, seam failure, collapsed capsule]
+  feature_type: [sealing edge, capsule shell]
+  mechanism: "Seams not properly sealed at the rotary dies (speed, temperature, shell and fill) open during drying, storage or handling and release fill."
+  visual_descriptors: "flattened or wrinkled capsule with oily film or wet patch around it"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: gelita_leakers, locator: "Leakers depend on fill system and seam thickness; found during or after drying in tumblers and on trays"}
+- id: b.softgel.weak_seal
+  process: [soft gelatin encapsulation]
+  mode: weak or thin seal
+  synonyms: [thin seam, low seal strength]
+  feature_type: [sealing edge]
+  mechanism: "Low seam thickness from ribbon temperature, die pressure or speed gives a seal that has not yet leaked but will under stress."
+  visual_descriptors: "no visible mark until it fails"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "seal strength compression test with wide flat probe (texture analyser)", measures: "force to break the seal", source: {key: pharmtech_softgel_testing, locator: "Seal strength measured with wide compression probe"}}
+  source: {key: gelita_leakers, locator: "Seam thickness linked to robust capsules at high speed; speed adjustment the most frequent leaker fix"}
+- id: b.softgel.fill_bubble
+  process: [soft gelatin encapsulation]
+  mode: air bubble in fill
+  synonyms: [bubble, entrapped air]
+  feature_type: [capsule shell]
+  mechanism: "Air entrained in the fill or at injection is sealed into the capsule."
+  visual_descriptors: "round bright bubble seen through the translucent shell"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: banner_us5200191, locator: "Background: common at inspection to find bubbles in the fill"}
+- id: b.softgel.dimple
+  process: [soft gelatin encapsulation, softgel drying]
+  mode: dimple in shell
+  synonyms: [dent, sunken shell, flat spot]
+  feature_type: [capsule shell]
+  mechanism: "Uneven shrinkage of the shell during drying, or underfill, leaves a sunken area."
+  visual_descriptors: "small dent or flat dull area on the glossy shell"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: banner_us5200191, locator: "Background: dimples in the shell found at inspection; must be rejected"}
+- id: b.softgel.sticking_doubles
+  process: [softgel drying, capsule handling]
+  mode: capsules stuck together
+  synonyms: [twins, clumping, agglomerates]
+  feature_type: [pieces in contact]
+  mechanism: "Residual surface moisture from inadequate drying and cooling acts as glue between neighbouring capsules on trays and in bulk."
+  visual_descriptors: "two or more capsules fused at their surfaces"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: ruida_softgel, locator: "Sticking from residual moisture on capsule surface acting as weak glue (to be checked)"}
+- id: b.softgel.deformed
+  process: [softgel drying, soft gelatin encapsulation]
+  mode: deformed or misshapen capsule
+  synonyms: [flattened, out of shape, soft capsule]
+  feature_type: [capsule shell, sealing edge]
+  mechanism: "Excess moisture leaves the shell soft so capsules deform under load in trays; die misalignment gives off-centre seams."
+  visual_descriptors: "outline not the regular oval; flattened or asymmetric capsule"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: linkedin_capsule_defects, locator: "Excess moisture makes capsules soft, sticky and deformed (to be checked)"}
+- id: b.softgel.brittle_overdried
+  process: [softgel drying]
+  mode: brittle or over-hard shell
+  synonyms: [over-drying, hard shell]
+  feature_type: [capsule shell]
+  mechanism: "Drying below the target humidity removes too much water from the gelatin so the shell loses elasticity."
+  visual_descriptors: "no reliable visual sign"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "penetration (rupture) and hardness test with 2 mm probe", measures: "peak rupture force and deformation distance (elastic vs brittle)", source: {key: pharmtech_softgel_testing, locator: "2 mm cylindrical probe rupture point; elastic samples deform further than brittle"}}
+  source: {key: banner_us5200191, locator: "Drying at about 21-24 C and 20-40% relative humidity"}
+- id: b.softgel.burst
+  process: [capsule handling]
+  mode: burst or ruptured capsule
+  synonyms: [crushed capsule, broken shell]
+  feature_type: [capsule shell]
+  mechanism: "Mechanical load in bulk handling, counting and bottling ruptures weak shells."
+  visual_descriptors: "torn shell, emptied or collapsed capsule with fill spread on the background"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: pharmtech_softgel_testing, locator: "Tests simulate conditions under which softgels burst during packaging or transport"}
+
+# ---------------- cashew ----------------
+- id: b.cashew.scorched
+  process: [cashew roasting, cashew shelling, drying]
+  mode: scorched kernel
+  synonyms: [burnt, overheated, roasted discolouration]
+  feature_type: [kernel surface]
+  mechanism: "Excessive heat in roasting, shelling or kernel drying browns the kernel."
+  visual_descriptors: "brown or dark patch or overall darker than ivory"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: kimmyfarm_afi, locator: "Definition 'Scorched': discoloration caused by excessive heat during drying or roasting"}
+- id: b.cashew.broken
+  process: [cashew shelling, cashew peeling, packaging of food]
+  mode: broken or split kernel
+  synonyms: [butts, splits, pieces, chipped kernel]
+  feature_type: [kernel outline]
+  mechanism: "Shelling knives, brittle dry kernels during peeling and impacts during grading and packing break off part of the kernel."
+  visual_descriptors: "kernel outline missing a piece, half kernel or fragment instead of whole curved shape"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: kimmyfarm_afi, locator: "Definition 'Whole': natural shape, no more than 1/8 broken off; pieces"}
+- id: b.cashew.adhering_testa
+  process: [cashew peeling]
+  mode: adhering testa
+  synonyms: [skin remaining, unpeeled patch]
+  feature_type: [kernel surface]
+  mechanism: "Incomplete removal of the brown inner skin by the peeling machine."
+  visual_descriptors: "reddish-brown skin patch on the ivory kernel"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: kimmyfarm_afi, locator: "Definition 'Adhering testa': skin area exceeding 2 mm in total diameter"}
+- id: b.cashew.speckled_spotted
+  process: [cashew peeling, cashew roasting]
+  mode: spotted or speckled kernel
+  synonyms: [specks, brown spots]
+  feature_type: [kernel surface]
+  mechanism: "Brown speckles remain after testa removal, and brown spots appear after roasting."
+  visual_descriptors: "small brown or black dots on the kernel surface"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: kimmyfarm_afi, locator: "Definitions 'Spotted' and 'Speckled'"}
+- id: b.cashew.blemish
+  process: [drying, storage of nuts]
+  mode: blemish / discoloured patch
+  synonyms: [discolouration, stain]
+  feature_type: [kernel surface]
+  mechanism: "Spots larger than 3 mm not caused by roasting or shelling, from drying and storage deterioration."
+  visual_descriptors: "dark or grey stain larger than a speck"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: kimmyfarm_afi, locator: "Definition 'Blemish or discoloration': spots larger than 3 mm"}
+- id: b.cashew.insect_damage
+  process: [storage of nuts]
+  mode: insect damage
+  synonyms: [infestation, wormhole, frass]
+  feature_type: [kernel surface, kernel outline]
+  mechanism: "Stored-product insects attack kernels kept without insect control."
+  visual_descriptors: "holes, tunnels, webbing, discoloured curved lines or swirls on the kernel"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: kimmyfarm_afi, locator: "Definition 'Insect damage': live or dead insects, waste, webbing, wormholes"}
+- id: b.cashew.mould
+  process: [storage of nuts, drying]
+  mode: mould
+  synonyms: [mold, fungal growth]
+  feature_type: [kernel surface]
+  mechanism: "Insufficiently dried or moisture-regaining kernels support fungal growth in storage."
+  visual_descriptors: "fuzzy white, green or black growth or spots on the kernel"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: kimmyfarm_afi, locator: "Definition 'Mould': visible fungal growth detectable by naked eye"}
+- id: b.cashew.foreign_material
+  process: [cashew shelling, packaging of food]
+  mode: foreign material / shell fragment
+  synonyms: [shell piece, extraneous matter]
+  feature_type: [pieces in contact, kernel surface]
+  mechanism: "Shell pieces not separated after cutting, and grit or debris picked up in handling, remain with kernels."
+  visual_descriptors: "dark shell fragment or particle on or beside the kernel"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: kimmyfarm_afi, locator: "Definition 'Foreign material': shell, shell fragments, stones, soil, glass, metal"}
+- id: b.cashew.rancidity
+  process: [storage of nuts]
+  mode: rancidity
+  synonyms: [oxidation, off-flavour]
+  feature_type: [kernel surface]
+  mechanism: "Lipid oxidation of the oily kernel in warm, humid or long storage."
+  visual_descriptors: "not visible; may show oily sheen at advanced stage"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "peroxide value and free fatty acid analysis", measures: "PV (meq/kg) against limit 5; FFA as oleic acid against 1.5%", source: {key: agri_institute_cashew, locator: "Peroxide value export limit 5 meq/kg; FFA 1.5% (to be checked)"}}
+  source: {key: kimmyfarm_afi, locator: "Definition 'Rancidity': oil leakage or off-flavour from oxidation"}
+- id: b.cashew.excess_moisture
+  process: [drying, storage of nuts]
+  mode: excess moisture
+  synonyms: [under-dried, high moisture]
+  feature_type: [kernel surface]
+  mechanism: "Kernels dried above target or regaining moisture in storage are hygroscopic and later mould."
+  visual_descriptors: "not visible"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "moisture content determination", measures: "kernel moisture against 3-5% target", source: {key: agri_institute_cashew, locator: "Dehydrating cashew kernels to 3-5% moisture is key (to be checked)"}}
+  source: {key: agri_institute_cashew, locator: "Moisture management critical; higher levels favour mould (to be checked)"}
+- id: b.cashew.aflatoxin
+  process: [storage of nuts, drying]
+  mode: aflatoxin contamination
+  synonyms: [mycotoxin]
+  feature_type: [kernel surface]
+  mechanism: "Aspergillus growth on damp kernels in storage produces aflatoxins."
+  visual_descriptors: "not visible"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "aflatoxin laboratory assay", measures: "aflatoxin B1 and total aflatoxin against 5 and 10 ppb", source: {key: tanzania_wto_cashew, locator: "Aflatoxin B1 5 ppb, total 10 ppb (to be checked)"}}
+  source: {key: tanzania_wto_cashew, locator: "Aflatoxin limits and warehouse insect control requirements (to be checked)"}
+
+# ---------------- chewing gum ----------------
+- id: b.gum.agglomerate
+  process: [gum mixing, gum extrusion]
+  mode: lumps / undispersed agglomerates
+  synonyms: [sugar lumps, gum base lumps, agglomerations]
+  feature_type: [gum surface]
+  mechanism: "Incomplete mixing leaves agglomerations of powdered gum base or sugar that show as bumps through the coating."
+  visual_descriptors: "local bump or lump distorting the smooth coated surface"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: warner_us5135760, locator: "Background: incomplete mixing results in visible agglomerations of gum base and/or sugar"}
+- id: b.gum.thickness_variation
+  process: [gum sheeting and cutting, gum extrusion]
+  mode: sheet thickness variation
+  synonyms: [thick/thin pieces, gauge variation]
+  feature_type: [whole part, gum edge]
+  mechanism: "Roller gap and sheet temperature variation give pieces of uneven thickness."
+  visual_descriptors: "not visible in top view; pieces differ in height"
+  render_class: geometric
+  detectability: other_imaging
+  shape: geometric
+  dimension: width
+  check_with: {method: "thickness gauge or side-view measurement", measures: "piece thickness against roller-set target and variance", source: {key: gum_forming_patent, locator: "Roller-formed gum thickness variance less than 20%, typically less than 10% (to be checked)"}}
+  source: {key: gum_forming_patent, locator: "Gum rolled to uniform reduced thickness then scored (to be checked)"}
+- id: b.gum.irregular_size
+  process: [gum sheeting and cutting]
+  mode: irregular piece size or shape
+  synonyms: [off-size piece, skewed cut, mis-score]
+  feature_type: [gum edge, corner, outline]
+  mechanism: "Misaligned scoring knives or breaking off the score lines produce pieces out of rectangle or size."
+  visual_descriptors: "piece longer, shorter, skewed or non-rectangular"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: sheeted_gum_patent, locator: "Sheet scored along length and width; pieces produced by breaking along score lines (to be checked)"}
+- id: b.gum.ragged_edge
+  process: [gum sheeting and cutting]
+  mode: ragged edge / broken corner from scoring
+  synonyms: [torn edge, chipped corner]
+  feature_type: [gum edge, corner]
+  mechanism: "Breaking the sheet along shallow or worn score lines tears the edge or corner."
+  visual_descriptors: "uneven, torn or missing corner on the piece outline"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: sheeted_gum_patent, locator: "Pieces formed by breaking along score lines (to be checked)"}
+- id: b.gum.doubles
+  process: [sugar coating]
+  mode: doubles (pieces stuck together)
+  synonyms: [twins, clusters]
+  feature_type: [pieces in contact]
+  mechanism: "Slow-drying syrup charge makes flat-sided centres stick and be coated together."
+  visual_descriptors: "two pieces joined face to face inside one coating"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: gomc_panning, locator: "Slower drying charge, more pieces stick as doubles; flat-sided centres tend to double (to be checked)"}
+- id: b.gum.rough_coating
+  process: [sugar coating]
+  mode: rough coating surface
+  synonyms: [orange peel, sandy coating]
+  feature_type: [gum surface]
+  mechanism: "Syrup dried too quickly by drying air crystallises unevenly into a rough shell."
+  visual_descriptors: "grainy, uneven texture instead of smooth white"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: gomc_panning, locator: "If syrup dries too quickly the surface can turn rough (to be checked)"}
+- id: b.gum.mottled_coating
+  process: [sugar coating]
+  mode: mottled or uneven colour coating
+  synonyms: [blotchy coating, uneven shell]
+  feature_type: [gum surface]
+  mechanism: "Uncontrolled syrup concentration and uneven drying crystallise the shell unevenly."
+  visual_descriptors: "blotchy shading or patches across the coating"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: cornell_crystal_coating, locator: "Uncontrolled syrup gives uneven or mottled colour (to be checked)"}
+- id: b.gum.shell_crack
+  process: [sugar coating]
+  mode: cracked shell
+  synonyms: [crazing, split coating]
+  feature_type: [gum surface, gum edge]
+  mechanism: "The hard crystalline shell is brittle; uneven drying stresses crack it."
+  visual_descriptors: "fine line or network of cracks in the white coating"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: hartel_panning, locator: "Hard-panned shell highly crystalline, hard and brittle (to be checked)"}
+- id: b.gum.chipped_shell
+  process: [sugar coating, packaging of food]
+  mode: chipped coating
+  synonyms: [chip, shell loss, exposed centre]
+  feature_type: [gum edge, corner]
+  mechanism: "Brittle or dust-weakened shell chips off at edges and corners in tumbling and packing."
+  visual_descriptors: "notch at edge or corner exposing darker gum centre"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: coated_confection_patent, locator: "Hard shells brittle, may chip off or break during packaging (to be checked)"}
+
+# ---------------- fried snacks (fryum, pipe_fryum) ----------------
+- id: b.snack.poor_expansion
+  process: [pellet drying, frying]
+  mode: poor or uneven expansion
+  synonyms: [unpuffed, hard piece, under-expanded]
+  feature_type: [fryum surface, fryum outline, whole part]
+  mechanism: "Pellets dried mainly at the surface or at wrong moisture do not puff properly in the fryer."
+  visual_descriptors: "smaller, denser, glassy piece or part of a piece left unexpanded"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: area
+  source: {key: fritolay_us7931928, locator: "Surface-only moisture loss: pellets will not puff or expand properly"}
+- id: b.snack.blister
+  process: [frying, pellet drying]
+  mode: blister
+  synonyms: [bubble, puffed blister]
+  feature_type: [fryum surface]
+  mechanism: "Hydration or drying deviations make local steam pockets expand into blisters on frying."
+  visual_descriptors: "raised bubble on the surface"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: potatopro_pellets, locator: "Small deviations in hydration, extrusion temperature or drying cause poor expansion, blistering (to be checked)"}
+- id: b.snack.stress_crack
+  process: [pellet drying]
+  mode: stress crack / checking
+  synonyms: [checking, crack]
+  feature_type: [fryum surface, spokes]
+  mechanism: "Case-hardened pellets build internal vapour pressure that cracks the skin."
+  visual_descriptors: "thin crack line across the piece"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: fritolay_us7931928, locator: "Steam escapes through weak points creating a stress crack"}
+- id: b.snack.dark_burnt
+  process: [frying]
+  mode: dark or burnt piece / spots
+  synonyms: [over-fried, scorched, carbon specks]
+  feature_type: [fryum surface]
+  mechanism: "Too-hot or long frying browns the piece; carbonised fines in the oil stick as dark specks."
+  visual_descriptors: "brown patch, dark edge or black specks on a pale piece"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: ufs_safoi_frying, locator: "Fines carbonise in the fryer and give burnt product (to be checked)"}
+- id: b.snack.acrylamide
+  process: [frying]
+  mode: high acrylamide
+  synonyms: [process contaminant]
+  feature_type: [fryum surface]
+  mechanism: "High oil temperature at the end of frying increases acrylamide formation, correlated with browning."
+  visual_descriptors: "not directly visible; correlates with darker colour"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "laboratory acrylamide analysis", measures: "acrylamide content", source: {key: jafc_acrylamide_frying, locator: "Abstract: acrylamide measured under frying temperature programmes (to be checked)"}}
+  source: {key: jafc_acrylamide_frying, locator: "Abstract: lower oil temperature at final stage roughly halves acrylamide (to be checked)"}
+- id: b.snack.greasy
+  process: [frying]
+  mode: excess oil / greasy patch
+  synonyms: [oily spot, oil soaked]
+  feature_type: [fryum surface]
+  mechanism: "Degraded oil or poor draining leaves surface oil and high oil uptake."
+  visual_descriptors: "glossy, darker translucent oil patch on a matt surface"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: ufs_safoi_frying, locator: "Poor quality oil as cause of greasy food (to be checked)"}
+- id: b.snack.missing_spoke
+  process: [dough extrusion]
+  mode: missing or broken spoke
+  synonyms: [incomplete wheel, open spoke]
+  feature_type: [spokes]
+  mechanism: "Blocked or frozen die openings starve one channel of the wheel die, so a spoke is thin or absent."
+  visual_descriptors: "wheel with a gap where a spoke should be, or a thinner spoke"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: davis_standard_pellet, locator: "Issues 6/13: frozen die holes, die plate segments not evenly heated (by analogy, to be checked for snack dies)"}
+- id: b.extrudate.misshapen_profile
+  process: [dough extrusion, pasta extrusion]
+  mode: misshapen extruded profile
+  synonyms: [deformed cross-section, closed tube, collapsed opening]
+  feature_type: [fryum outline, pasta outline, tube opening, spokes]
+  mechanism: "Partially blocked die holes and uneven die temperature give uneven flow across the die, distorting the profile."
+  visual_descriptors: "outline or opening not the nominal shape; flattened or closed tube"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: davis_standard_pellet, locator: "Issue 13: temperature or viscosity change, die segments unevenly heated; Issue 2: partially blocked die holes (by analogy)"}
+- id: b.extrudate.irregular_cut
+  process: [cutting of dough]
+  mode: irregular cut length / tails
+  synonyms: [long piece, short piece, tail, ragged cut]
+  feature_type: [fryum outline, pasta outline, tube opening]
+  mechanism: "Knife speed mismatched to extrusion rate, worn or nicked knives and a large knife-to-die gap give wrong length and tails."
+  visual_descriptors: "piece longer or shorter than neighbours, or with a dragged tail at the cut end"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: length
+  source: {key: davis_standard_pellet, locator: "Issue 6: knife speed too slow, extrusion rate too high; Issue 5 tails: knife-to-die gap too large (by analogy)"}
+- id: b.extrudate.twins
+  process: [cutting of dough, frying]
+  mode: twins / pieces stuck together
+  synonyms: [doubles, chains, clusters]
+  feature_type: [pieces in contact]
+  mechanism: "Hot, tacky extrudate or too-fast knife leaves pieces joined; they stay stuck through drying and frying."
+  visual_descriptors: "two pieces joined into one object"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: davis_standard_pellet, locator: "Issues 1/3 twins, triplets, chains: product too hot, knife speed too high, product tacky (by analogy)"}
+- id: b.dough.mixing_spots
+  process: [dough mixing]
+  mode: spots from poor mixing or impure raw material
+  synonyms: [specks, discoloured spots, unmixed flour]
+  feature_type: [fryum surface, pasta surface]
+  mechanism: "Poorly mixed dough or impure flour/semolina leaves dry lumps or particles that show as spots."
+  visual_descriptors: "white, red, brown or black spots on the surface"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: caprotti_pasta, locator: "Poor mixing gives discoloration or spots; black, red or white spots from impure semolina (to be checked)"}
+- id: b.food.broken_piece
+  process: [packaging of food]
+  mode: broken piece from handling
+  synonyms: [breakage, fragment, chipped piece]
+  feature_type: [fryum outline, pasta outline, kernel outline, gum edge, spokes]
+  mechanism: "Impacts at drops and transfers on conveyors and into packers break fragile pieces."
+  visual_descriptors: "piece with a missing part, fracture edge, or fragments"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: chainvey_breakage, locator: "Breakage results from impact, vibration and uncontrolled movement (to be checked)"}
+
+# ---------------- pasta (macaroni1, macaroni2) ----------------
+- id: b.pasta.checking
+  process: [drying of pasta]
+  mode: checking / drying cracks
+  synonyms: [cracks, crazing, micro-fracture]
+  feature_type: [pasta surface]
+  mechanism: "Drying too fast sets up moisture gradients that crack the pasta during or after drying."
+  visual_descriptors: "fine crack lines on the pasta surface"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: wiki_pasta_processing, locator: "Drying: if pasta dries too fast it may crack during or after drying"}
+- id: b.pasta.white_spots
+  process: [dough mixing, pasta extrusion]
+  mode: white spots / chalky flares
+  synonyms: [flare spots, air bubbles, chalkiness]
+  feature_type: [pasta surface]
+  mechanism: "Air not removed by the vacuum forms bubbles and oxidises pigments, giving white chalky spots and weak points."
+  visual_descriptors: "white or light chalky spots or hazy patches"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: wiki_pasta_processing, locator: "Extrusion: vacuum chamber removes air; oxidised pigments give white chalky appearance"}
+- id: b.pasta.black_specks
+  process: [dough mixing]
+  mode: black or brown specks
+  synonyms: [specks, bran specks]
+  feature_type: [pasta surface]
+  mechanism: "Bran or foreign particles in the semolina are extruded into the pasta."
+  visual_descriptors: "small dark dots on the pasta"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: usda_cid_pasta, locator: "Defects: black specks (to be checked)"}
+- id: b.pasta.rough_surface
+  process: [pasta extrusion]
+  mode: rough surface / pock marks
+  synonyms: [pitted surface, die marks]
+  feature_type: [pasta surface]
+  mechanism: "Worn or uncoated die surfaces and dough faults roughen or pit the extruded surface."
+  visual_descriptors: "rough, pitted or streaked area on the pasta"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: usda_cid_pasta, locator: "Defects: rough surface, pock marks (to be checked)"}
+- id: b.pasta.distorted
+  process: [pasta extrusion, drying of pasta]
+  mode: distorted unit
+  synonyms: [warped, misshapen, straightened elbow]
+  feature_type: [pasta outline]
+  mechanism: "Uneven extrusion flow and shrinkage during drying distort the elbow shape."
+  visual_descriptors: "elbow too open, too closed, twisted or flattened"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: angle
+  source: {key: usda_cid_pasta, locator: "Defects: distorted units (to be checked)"}
+- id: b.pasta.mould
+  process: [drying of pasta]
+  mode: mould / spoilage from slow drying
+  synonyms: [mold, sour spots]
+  feature_type: [pasta surface]
+  mechanism: "Pasta dried too slowly stays moist long enough to spoil and grow mould."
+  visual_descriptors: "dark or fuzzy discoloured patches"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: wiki_pasta_processing, locator: "Drying: if pasta dries too slowly it may spoil and become mouldy"}
+- id: b.pasta.delayed_breakage
+  process: [pasta extrusion, drying of pasta, packaging of food]
+  mode: breakage of weakened pieces
+  synonyms: [broken pasta, regrind]
+  feature_type: [pasta outline, tube opening]
+  mechanism: "Entrapped air bubbles and drying stresses weaken pieces that break hours to days after drying or in packing."
+  visual_descriptors: "half elbow or fragment with a fracture face"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: wiki_pasta_processing, locator: "Extrusion: bubbles decrease mechanical strength; breakage from hours to days after drying"}
+
+# ---------------- PCB modules (pcb1-pcb4) ----------------
+- id: b.pcb.mask_peel
+  process: [bare board fabrication, reflow soldering]
+  mode: solder mask peeling or blistering
+  synonyms: [mask lift, delamination, bubbles]
+  feature_type: [board surface]
+  mechanism: "Contamination, poor surface preparation or undercure lets the mask blister or peel in reflow heat."
+  visual_descriptors: "raised bubble or flaking patch in the blue mask"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: bestpcbs_mask, locator: "Peeling: weak or undercured mask may blister, crack or peel during reflow"}
+- id: b.pcb.mask_on_pads
+  process: [bare board fabrication]
+  mode: mask misregistration / mask on pads
+  synonyms: [registration shift, encroachment]
+  feature_type: [board surface, solder joint]
+  mechanism: "Registration error offsets the mask so it covers pads or exposes conductors."
+  visual_descriptors: "mask openings offset from pads; pads partly covered"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: position
+  source: {key: bestpcbs_mask, locator: "Misregistration: repeatable registration shift; mask on pads reduces solderable area"}
+- id: b.pcb.scratch_exposed_copper
+  process: [bare board fabrication, component handling]
+  mode: scratch / exposed copper
+  synonyms: [mask scratch, abrasion]
+  feature_type: [board surface]
+  mechanism: "Fixtures, stacking of unprotected boards and rework scratch the mask down to copper."
+  visual_descriptors: "thin bright or copper-coloured line through the mask"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: jlcpcb_receiving, locator: "Stacking boards may scratch the solder mask"}
+- id: b.pcb.silkscreen_defect
+  process: [bare board fabrication]
+  mode: silkscreen legend defect
+  synonyms: [smudged legend, missing marking, misprinted designator]
+  feature_type: [printed text, component marking]
+  mechanism: "Legend printing errors give smeared, missing, illegible or shifted designators and polarity marks."
+  visual_descriptors: "white legend text blurred, broken, missing or offset"
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  source: {key: allpcb_ipc600_checklist, locator: "Silkscreen: reference designators and polarity marks clear, legible, correctly positioned (to be checked)"}
+- id: b.pcb.insufficient_solder
+  process: [solder paste printing, reflow soldering]
+  mode: insufficient solder / open joint
+  synonyms: [starved joint, open, skip]
+  feature_type: [solder joint]
+  mechanism: "Clogged apertures or poor paste transfer leave too little paste, giving weak or open joints."
+  visual_descriptors: "small or missing fillet, bare pad or lead end"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: bme_stencil, locator: "Insufficient paste: incomplete paste transfer can lead to open joints"}
+- id: b.pcb.solder_bridge
+  process: [solder paste printing, reflow soldering, through-hole soldering]
+  mode: solder bridge
+  synonyms: [short, bridging]
+  feature_type: [solder joint, IC package, pin header]
+  mechanism: "Excess or smeared paste, or wave drag, joins adjacent pads or pins with solder."
+  visual_descriptors: "shiny solder strip connecting neighbouring leads"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: bme_stencil, locator: "Paste bleeding under the stencil can lead to solder bridging"}
+- id: b.pcb.solder_ball
+  process: [reflow soldering, through-hole soldering]
+  mode: solder balls
+  synonyms: [solder beads, splatter]
+  feature_type: [board surface, solder joint]
+  mechanism: "Incomplete paste coalescence in reflow, or wave/preheat settings, leave loose solder spheres."
+  visual_descriptors: "small shiny spheres on the mask near joints"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: altium_assembly_defects, locator: "Solder Balls: incomplete melting and flow of solder paste during reflow"}
+- id: b.pcb.tombstone
+  process: [surface mount placement, reflow soldering]
+  mode: tombstoning
+  synonyms: [Manhattan effect, drawbridging]
+  feature_type: [component body, component placement]
+  mechanism: "Imbalanced wetting forces in reflow lift one end of a small passive."
+  visual_descriptors: "chip component standing on one end"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  source: {key: altium_assembly_defects, locator: "Tombstoning: imbalanced reflow, temperature differences"}
+- id: b.pcb.misalignment
+  process: [surface mount placement, component insertion, reflow soldering]
+  mode: component misalignment / skew / tilt
+  synonyms: [shift, skew, not seated, tilted part]
+  feature_type: [component placement, component body, IC package, ultrasonic transducer, crystal oscillator, LED, pin header, micro USB connector, potentiometer]
+  mechanism: "Placement offset or manual insertion leaves parts shifted, rotated or tilted off their footprint."
+  visual_descriptors: "part rotated or offset from pads or silkscreen outline"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  source: {key: altium_assembly_defects, locator: "Component Misalignment: misaligned or skewed during placement"}
+- id: b.pcb.missing_component
+  process: [surface mount placement, component insertion, component handling]
+  mode: missing component
+  synonyms: [absent part, knocked-off part]
+  feature_type: [component placement, component body]
+  mechanism: "Pick-up or operator errors, or knocks in tray handling, leave an empty footprint."
+  visual_descriptors: "bare pads where a component should be"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: altium_assembly_defects, locator: "Missing Components: equipment or operator errors during placement"}
+- id: b.pcb.wrong_part_polarity
+  process: [surface mount placement, component insertion]
+  mode: wrong component or reversed polarity
+  synonyms: [wrong value, reversed LED, rotated IC]
+  feature_type: [component placement, component marking, IC package, LED]
+  mechanism: "Feeder or operator error places the wrong part or rotates a polarised part."
+  visual_descriptors: "pin-1 or polarity mark not matching the silkscreen; different marking or body"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  source: {key: altium_assembly_defects, locator: "Wrong Components / Polarity: errors in placement or orientation"}
+- id: b.pcb.cold_joint
+  process: [reflow soldering, through-hole soldering]
+  mode: cold or poorly wetted joint
+  synonyms: [cold solder, non-wetting, dull joint]
+  feature_type: [solder joint]
+  mechanism: "Insufficient heat or flux activation lets solder solidify without wetting."
+  visual_descriptors: "dull, grainy, lumpy joint; too small to resolve in a whole-module view"
+  render_class: local_surface
+  detectability: other_imaging
+  shape: spot
+  check_with: {method: "3D AOI or magnified inspection", measures: "fillet shape, solder volume and wetting angle", source: {key: jlcpcb_joint_inspection, locator: "How 3D AOI works: measures solder volume, fillet shape and wetting angles"}}
+  source: {key: jlcpcb_joint_inspection, locator: "Types of defects: cold joint, grainy appearance and weak joint"}
+- id: b.pcb.hidden_voids
+  process: [reflow soldering]
+  mode: voids or head-in-pillow under package
+  synonyms: [voiding, HiP]
+  feature_type: [IC package, solder joint]
+  mechanism: "Outgassing and poor coalescence under bottom-terminated packages leave voids or unmerged joints."
+  visual_descriptors: "not visible from above"
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "2D/3D X-ray inspection", measures: "void area per joint, ball-to-paste merge", source: {key: jlcpcb_joint_inspection, locator: "X-ray inspection section; void area not more than 25% of ball cross-section; head-in-pillow by X-ray"}}
+  source: {key: jlcpcb_joint_inspection, locator: "Hidden defects: head-in-pillow, internal voiding, non-wet opens need X-ray"}
+- id: b.pcb.insufficient_hole_fill
+  process: [through-hole soldering]
+  mode: insufficient hole fill
+  synonyms: [poor barrel fill, incomplete through-hole joint]
+  feature_type: [solder joint, pin header]
+  mechanism: "Low preheat, poor flux penetration or a missed wave leave the plated hole partly filled."
+  visual_descriptors: "solder does not reach the component side of the hole; often hidden by the part"
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "X-ray (or cross-section)", measures: "vertical barrel fill percentage", source: {key: jlcpcb_joint_inspection, locator: "X-ray needed where optical access to barrel fill is unknown"}}
+  source: {key: epectec_hole_fill, locator: "Causes: pre-heat too low, poor flux penetration, missed solder wave"}
+- id: b.pcb.icicle
+  process: [through-hole soldering]
+  mode: icicles / solder spikes
+  synonyms: [flags, spikes]
+  feature_type: [solder joint, pin header]
+  mechanism: "Low solder temperature, dross, poor fluxing or long leads leave pointed solder spikes on drainage."
+  visual_descriptors: "sharp solder point projecting from a through-hole joint"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: bme_wave, locator: "Icicles/bridging: same causes as insufficient hole fill plus fluxer, long leads, excess solder"}
+- id: b.pcb.flux_residue
+  process: [reflow soldering, through-hole soldering]
+  mode: flux residue / contamination
+  synonyms: [residue, sticky film, white residue]
+  feature_type: [board surface, solder joint]
+  mechanism: "Excess flux, low preheat and ineffective cleaning leave residue around joints."
+  visual_descriptors: "brownish, sticky or whitish film around joints"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: allpcb_visual, locator: "Section 4: flux residue appears as a brownish or sticky film near solder joints"}
+- id: b.pcb.lifted_pad
+  process: [reflow soldering, through-hole soldering]
+  mode: lifted or missing pad
+  synonyms: [pad lift, torn pad]
+  feature_type: [solder joint, board surface]
+  mechanism: "Heat and mechanical stress during soldering or rework detach pads from the laminate."
+  visual_descriptors: "pad raised from the board or missing copper at a joint"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: altium_assembly_defects, locator: "Lifted or Missing Pads: pads detach during assembly"}
+- id: b.pcb.handling_damage
+  process: [component handling]
+  mode: mechanical damage from handling
+  synonyms: [cracked component, bent pin, deformed part]
+  feature_type: [component body, pin header, ultrasonic transducer, crystal oscillator, LED, micro USB connector, potentiometer]
+  mechanism: "Gripping parts, stacking boards and knocks in trays crack bodies, bend pins and deform tall parts."
+  visual_descriptors: "chipped body, bent header pin, dented can or connector"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: jlcpcb_receiving, locator: "Do not grip ICs, large inductors or through-hole parts; stacking may knock off SMD components"}
+- id: b.pcb.esd_damage
+  process: [component handling]
+  mode: electrostatic discharge damage
+  synonyms: [ESD, latent damage]
+  feature_type: [IC package, component body]
+  mechanism: "Handling without ESD protection damages sensitive ICs internally."
+  visual_descriptors: "not visible"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "in-circuit or flying-probe test and functional test", measures: "electrical function of the module", source: {key: jlcpcb_joint_inspection, locator: "Layered inspection strategy: ICT or flying probe electrical verification"}}
+  source: {key: jlcpcb_receiving, locator: "Recommend ESD shielding bag for sensitive packages"}

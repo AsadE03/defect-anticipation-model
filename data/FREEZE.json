@@ -1,0 +1,14 @@
+{
+ "sha256": "a711419b360c9535a0918f33c6939687079b5b1e44c10a9ff49e02abcce6a203",
+ "files": {
+  "cards\\cards.yaml": "106c01fd97e0df11485b08b05b746b6f9e200b5526d97d4b344c5679b6f54e92",
+  "cards\\visa.yaml": "36482f9a51fcb9dc1e37094308bb5db2d3e662322396b9c1d2cedc47c0154b3d",
+  "kb\\fasteners.yaml": "8f8197d107612864b3b66792453416ef8087e682d33475e5d5af66e5fb00784b",
+  "kb\\glass_container.yaml": "92409d2fce36a05f68494bfff480061f09a679172e20b259fbd5473e453154b6",
+  "kb\\other_products.yaml": "691c12903be597515288bc9ed2c083b2e400efeba482ecbc5915d3504f578261",
+  "kb\\sources.yaml": "a5bb94767ceefcf05c4be9b2c60d5ab912086269f83e31769dc86270bf79bc55",
+  "kb\\visa_products.yaml": "560cb7c245407dc40292e33c2cdff28b6a7a8a0e6562228d74f6c988e3f7e710",
+  "marks\\mvtec_ad.yaml": "82ef7079cb942b34a66db6e67e952a3266d2fe4ddec6b5b24790a434c18558ae",
+  "ontology.yaml": "6990ffb633906c7c81f0b69f613933cabdfa7bf3ce529edab5cda50ef9a1a194"
+ }
+}

@@ -1,0 +1,10 @@
+emhart_defects:
+  cite: "Bucher Emhart Glass. Glass container defects: Causes and remedies (brochure BR0060 Rev A). Bucher Emhart Glass, 2024."
+  locator: "Sections 1-6 (finish, neck, shoulder, sidewall/body, base/bottom, other defects): definition, causes and remedies per defect, plus forming-process overview"
+  url: "https://emhartglass.com/sites/default/files/publications/2024-07/BEG_BR0060RevA-Defect_Guide-WEB.pdf"
+  quality: manufacturer
+schott_perfexion:
+  cite: "SCHOTT AG. perfeXion - a zero defect approach (pharmaceutical glass tubing inspection), product web page, accessed 2026-12-04."
+  locator: "Statements that in-line cameras inspect each tube over its full length for ID/OD, wall thickness, siding, open and closed airlines, contamination and circularity"
+  url: "https://www.schott.com/products/pharmaceutical-tubing/perfexion"
+  quality: manufacturer

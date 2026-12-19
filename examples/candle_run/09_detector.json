@@ -1,0 +1,50 @@
+{
+ "results": {
+  "patchcore": {
+   "image_auroc": 0.9692857142857143,
+   "pixel_auroc": 0.9877125051061848,
+   "per_label": {
+    "chunk of wax missing": 0.99,
+    "damaged corner of packaging": 1.0,
+    "different colour spot": 1.0,
+    "extra wax in candle": 1.0,
+    "foreign particals on candle": 1.0,
+    "wax melded out of the candle": 1.0,
+    "weird candle wick": 0.7722222222222223
+   }
+  },
+  "named": {
+   "image_auroc": 0.898095238095238,
+   "image_auroc_sd": 0.012013786487183662,
+   "pixel_auroc": 0.990095008624411,
+   "per_label": {
+    "chunk of wax missing": 0.9433333333333334,
+    "damaged corner of packaging": 0.9513888888888888,
+    "different colour spot": 0.75,
+    "extra wax in candle": 1.0,
+    "foreign particals on candle": 0.9916666666666666,
+    "wax melded out of the candle": 1.0,
+    "weird candle wick": 0.6222222222222222
+   },
+   "n_synthetic": 12
+  },
+  "patchcore+named": {
+   "image_auroc": 0.9045238095238095,
+   "image_auroc_sd": 0.010916088939378734,
+   "pixel_auroc": 0.9930487228510018,
+   "per_label": {
+    "chunk of wax missing": 0.9400000000000001,
+    "damaged corner of packaging": 0.9555555555555556,
+    "different colour spot": 0.7683333333333334,
+    "extra wax in candle": 1.0,
+    "foreign particals on candle": 0.9933333333333333,
+    "wax melded out of the candle": 1.0,
+    "weird candle wick": 0.6481481481481483
+   },
+   "n_synthetic": 12
+  }
+ },
+ "n_good_test": 20,
+ "n_defect_test": 70,
+ "n_drawings": 12
+}

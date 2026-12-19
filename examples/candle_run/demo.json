@@ -1,0 +1,6 @@
+{
+ "as_new": "visa/candle",
+ "train_on": [
+  "mvtec_ad"
+ ]
+}

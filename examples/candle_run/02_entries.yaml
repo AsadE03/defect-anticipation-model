@@ -1,0 +1,213 @@
+- id: d.candle.sinkhole_at_wick
+  process: [candle moulding]
+  mode: sinkhole around the wick
+  synonyms: [dip, shrinkage cavity, centre crater, cave-in]
+  feature_type: [candle top, wick]
+  mechanism: Paraffin contracts as it solidifies and the candle cools from the outside in, so the last liquid at the centre draws down and leaves a dip or hole around the wick unless topped up.
+  visual_descriptors: A dark rounded depression or hole in the wax top centred on or beside the wick, breaking the flat smooth surface.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: candleshack_paraffin, locator: "Working with paraffin wax: 'shrinks as it cools, leaving dips to fill'; cools from the outside in, leaving a dip in the middle; double pour at 80-85% then top-up"}
+
+- id: d.candle.surface_crack
+  process: [candle moulding, candle handling]
+  mode: crack in the wax top
+  synonyms: [fracture line, stress crack, surface split]
+  feature_type: [candle top]
+  mechanism: Cooling too quickly (for example in the cooling tunnel) or air trapped under a set skin builds shrinkage stress that relieves itself as a crack across the top.
+  visual_descriptors: A thin dark or bright line running across the smooth wax top, often radiating from the wick or towards the rim.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: hansawax_ts, locator: "Troubleshooting, Cracks: cause 'The candle was cooled too quickly'"}
+
+- id: d.candle.air_bubble_pit
+  process: [candle moulding]
+  mode: air bubble or pinhole pit in the top
+  synonyms: [blow hole, pinhole, pitting, void at surface]
+  feature_type: [candle top]
+  mechanism: Wax poured too hot, over-stirred or agitated while cooling traps air that rises and bursts or is caught under the setting surface, leaving pits.
+  visual_descriptors: Small round holes or bubbles dotted over the wax top, giving a spotty look.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: hansawax_ts, locator: "Troubleshooting, Bubbles: wax poured too hot, agitated while cooling or over-stirred; 'Bubbles form in the wax, giving the candles a spotty appearance'"}
+
+- id: d.candle.rough_uneven_top
+  process: [candle moulding]
+  mode: rough, mottled or uneven top surface
+  synonyms: [orange peel, mottling, jump lines, poor surface finish]
+  feature_type: [candle top]
+  mechanism: Wax that cools too quickly or too slowly, or that holds fine air bubbles, sets with a pitted, mottled or rippled skin instead of a smooth flat top.
+  visual_descriptors: A patch of the top looks matt, rippled or blotchy instead of a uniform smooth sheen.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: candlescience_soy_ts, locator: "Rough/uneven tops: if the wax cools too quickly, too slowly, or contains small air bubbles, a mottled or pitted surface results"}
+
+- id: d.candle.dye_speck
+  process: [candle moulding]
+  mode: undissolved dye speck in the wax
+  synonyms: [colour speck, pigment particle, inclusion]
+  feature_type: [candle top]
+  mechanism: Dye chips or blocks not fully melted and dispersed in the melter are poured with the wax and stay as discrete coloured particles.
+  visual_descriptors: Small darker or more saturated dots of colour embedded in or on the wax top.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: wsp_dye_specks, locator: "Why do I have specks of dye: 'dye chips or dye blocks that did not get fully melted and dispersed in the wax'"}
+
+- id: d.candle.uneven_colour
+  process: [candle moulding]
+  mode: uneven colour, stain or streak
+  synonyms: [colour variation, blotch, haze, discolouration]
+  feature_type: [candle top]
+  mechanism: Pigment dosed wrongly or not fully dissolved during colouring leaves a haze, stains or streaks of different shade in the poured wax.
+  visual_descriptors: A region of the top with a different shade or a cloudy streak against the otherwise uniform wax colour.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: hansawax_ts, locator: "Troubleshooting, colour: undissolved pigment 'cause an unsightly haze when pouring'; too few pigments 'cause unsightly stains'"}
+
+- id: d.candle.wick_off_centre
+  process: [wick insertion]
+  mode: wick off-centre
+  synonyms: [misaligned wick, eccentric wick, wick drift]
+  feature_type: [wick, candle top]
+  mechanism: A wick and sustainer not set firmly at the centre drifts sideways while the poured wax cools and shrinks.
+  visual_descriptors: Seen from above, the wick sits noticeably closer to one side of the rim instead of at the centre of the round top.
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  source: {key: candlescience_soy_ts, locator: "Wick off-center: 'The wick can move off-center in the container if it is not tightly set when the poured wax cools'"}
+
+- id: d.candle.wick_leaning
+  process: [wick insertion, candle handling]
+  mode: wick bent or leaning
+  synonyms: [crooked wick, wick curvature, tilted wick]
+  feature_type: [wick]
+  mechanism: A slack wick distorts as the wax sets, or the free wick end is bent over when candles are knocked together during tray packing.
+  visual_descriptors: The wick projects at an angle or lies over onto the wax top rather than standing upright as a small dot at the centre.
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: angle
+  source: {key: terre_de_bougies_wick, locator: "Candle wick problems: when too slack 'the wick may bend and drift off-centre as the candle sets'; a wick that leans over burns on one side"}
+
+- id: d.candle.missing_wick
+  process: [wick insertion]
+  mode: missing wick
+  synonyms: [no wick, unwicked candle, wick not inserted]
+  feature_type: [wick, wick hole]
+  mechanism: A misfeed in the wicking machine's wick cutting, clamping or sustainer placement leaves a candle with no wick, or only an empty hole at the centre.
+  visual_descriptors: A plain wax top with no wick at the centre, sometimes with an empty hole where the wick should be.
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: tealight_line_indiamart, locator: "Tealight production line description: assembly machine performs wick cutting, wick clamping and putting wick tab into the tealight block (to be checked)"}
+
+- id: d.candle.wick_length_wrong
+  process: [wick insertion]
+  mode: wick too short, buried or too long
+  synonyms: [drowned wick, short wick, untrimmed wick]
+  feature_type: [wick]
+  mechanism: Wrong wick cut length or sustainer seating depth leaves too little or too much wick standing above the wax.
+  visual_descriptors: From above the wick shows as only a tiny stub or nothing at all, or as an over-long strand; its height cannot be read from a top view.
+  render_class: geometric
+  detectability: other_imaging
+  shape: geometric
+  dimension: length
+  check_with:
+    method: side-view imaging or gauge measurement of wick height above the wax
+    measures: free wick length above the wax top
+    source: {key: eurofins_candle_qc, locator: "Candle quality control: inspectors measure height, diameter and wick length against specified requirements (to be checked)"}
+  source: {key: terre_de_bougies_wick, locator: "Candle wick problems, wick too short: 'The flame shrinks, the melt pool fills with liquid wax'"}
+
+- id: d.candle.short_fill
+  process: [candle moulding]
+  mode: short fill or overfill
+  synonyms: [low fill level, underfill, wax spill over rim]
+  feature_type: [candle top, candle rim]
+  mechanism: Pouring line dose errors, or shrinkage without a top-up pour, leave the wax level too low in the cup, or an overdose spills wax over the rim.
+  visual_descriptors: A wide band of exposed inner cup wall between rim and wax, or wax running over the rim edge.
+  render_class: geometric
+  detectability: other_imaging
+  shape: geometric
+  dimension: length
+  check_with:
+    method: candle height / fill level measurement (side view or gauge) or check weighing
+    measures: wax fill height relative to the rim and candle height
+    source: {key: eurofins_candle_qc, locator: "Candle quality control: inspectors measure height, diameter and wick length against specified requirements (to be checked)"}
+  source: {key: candleshack_paraffin, locator: "Working with paraffin wax: double pour, first 80-85% of the wax then a top-up to fill cavities left by shrinkage"}
+
+- id: d.candle.rim_dent
+  process: [candle handling]
+  mode: dented or deformed cup rim
+  synonyms: [crushed rim, out-of-round cup, bent edge]
+  feature_type: [candle rim]
+  mechanism: Compression and knocks in the tray packer or in stacked cartons press the thin cup rim inwards or flatten it.
+  visual_descriptors: The normally round bright rim outline shows a flat, kinked or pushed-in section.
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: edge
+  dimension: outline
+  source: {key: racklify_shipping, locator: "How to ship candles: stiff corrugated layer 'for compression protection'; stack test under static weight 24-72 h to simulate compression"}
+
+- id: d.candle.surface_scratch
+  process: [candle handling]
+  mode: scratch or scuff on the wax top
+  synonyms: [abrasion, scuff mark, rub mark, pressure mark]
+  feature_type: [candle top]
+  mechanism: Soft wax tops rub against tray parts, dividers or other candles during packing and transit, leaving scratch or scuff marks.
+  visual_descriptors: Thin straight or curved lines or dull rubbed patches on the otherwise smooth wax top.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: racklify_shipping, locator: "How to ship candles: cover lids with corrugated card 'to prevent scratching'; soft non-abrasive layer for fragile finishes"}
+
+- id: d.candle.heat_deformed_top
+  process: [candle handling]
+  mode: softened or misshapen wax from heat
+  synonyms: [warping, sweating, slumped wax]
+  feature_type: [candle top, wax surface]
+  mechanism: Candles packed before fully set, or held above the wax softening point in storage or transport, soften and deform.
+  visual_descriptors: The wax top loses its flat smooth shape, showing slumped, glossy-wet or impressed areas.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: racklify_shipping, locator: "How to ship candles: summer heat causes 'softened or misshapen wax'; thermal soak test shows if wax softens or deforms"}
+
+- id: d.candle.excess_soot_flame
+  process: [wick insertion, candle moulding]
+  mode: excessive sooting or flame height when burned
+  synonyms: [smoking candle, high flame, poor burn performance]
+  feature_type: [wick]
+  mechanism: Wrong wick size or a wick clogged by too much dye gives incomplete combustion and an oversized or sooting flame.
+  visual_descriptors: No visible mark on the unlit candle; shows only when burned.
+  render_class: none
+  detectability: not_visual
+  shape: none
+  check_with:
+    method: EN 15426 sooting test (soot index); ASTM F2417 burn tests (flame height, secondary ignition)
+    measures: soot emitted while burning, flame height
+    source: {key: bsi_en15426, locator: "Scope: requirements and test method for evaluating the sooting behaviour of burning indoor candles; single wick up to 100 mm diameter"}
+  source: {key: hansawax_ts, locator: "Troubleshooting, colour: too much pigment clogs the wick and can cause sooting"}
+
+- id: d.candle.loose_wick_sustainer
+  process: [wick insertion]
+  mode: wick loose in sustainer or sustainer not seated
+  synonyms: [wick pull-out, loose wick tab, unbonded wick]
+  feature_type: [wick]
+  mechanism: An insufficient crimp or bond between wick and sustainer, or a sustainer not pressed down into the cup, leaves a wick that pulls out or tips over in use.
+  visual_descriptors: Usually looks normal from above; only a pull or burn test reveals it.
+  render_class: none
+  detectability: not_visual
+  shape: none
+  check_with:
+    method: wick pull (tug) test and burn test
+    measures: whether the wick stays fixed in its sustainer under a light pull and while burning
+    source: {key: astm_f2417, locator: "Scope 1.1: minimum safety requirements for candles; burn performance test methods (details to be checked)"}
+  source: {key: us6604940, locator: "Assembling candle wick in sustainer: sealant injected into the sustainer bottom holds the wick in place (to be checked)"}

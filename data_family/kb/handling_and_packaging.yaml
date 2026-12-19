@@ -1,0 +1,228 @@
+- id: fam.hand.chip_break
+  process: [bulk handling, vibratory bowl feeding, conveying, packaging]
+  mode: impact chipping and breakage
+  synonyms: [chips, edge chips, broken parts, cracked parts, fragments, handling damage]
+  feature_type: [edge, whole]
+  mechanism: Drops, part-on-part impacts and tumbling during transfer, feeding and packing knock pieces off edges and corners or crack and break brittle parts.
+  visual_descriptors: Small pieces missing from edges or corners with fresh, rough fracture faces, or a part cracked through or split into fragments.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [tablets, glass containers, ceramic parts, moulded plastic parts, biscuits and confectionery]
+  source: {key: usp_1216, locator: "Tablets must withstand handling stresses; obviously cracked, cleaved or broken tablets after tumbling fail the test"}
+- id: fam.hand.scuffing
+  process: [conveying, packaging, bulk handling]
+  mode: scuffing and abrasion marks
+  synonyms: [scuff rings, rub marks, abrasion, scratches, wear marks]
+  feature_type: [surface]
+  mechanism: Repeated rubbing and knocking of parts against each other, guide rails and conveyor surfaces wears the surface at contact points.
+  visual_descriptors: Whitish or dull bands and clusters of fine scratches at the same height or contact points around each part.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [glass bottles, metal cans, plastic containers, polished metal parts]
+  source: {key: inv_scuffing_2000, locator: "Abstract: whitish surface marks at friction points where bottles knock against each other, e.g. on conveyor belts"}
+- id: fam.hand.feeder_damage
+  process: [vibratory bowl feeding]
+  mode: feeder-induced surface damage
+  synonyms: [feeder scratches, bowl marks, nicks from tooling, dings]
+  feature_type: [surface, edge, thread]
+  mechanism: Parts vibrated against bare metal bowl tracks, tooling and each other for long dwell times pick up scratches, nicks and dents.
+  visual_descriptors: Fine scratches, small dents or nicks and burnished spots on faces, edges or threads, often at repeatable contact zones.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [fasteners, small machined parts, moulded plastic parts, electronic components]
+  source: {key: wiki_bowl, locator: "Accessories: coatings such as polyurethane or flocking minimise wear and tear, noise and damage to parts"}
+- id: fam.hand.misorientation
+  process: [vibratory bowl feeding, conveying]
+  mode: misoriented part
+  synonyms: [wrong orientation, upside-down part, flipped part, reversed part]
+  feature_type: [whole, arrangement]
+  mechanism: Worn reject features, part variation (flash, burrs) or contamination let parts pass the orienting tooling in the wrong attitude.
+  visual_descriptors: Part presented upside down, reversed or rotated relative to its neighbours or the expected pose.
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: angle
+  examples: [caps and closures, fasteners, electronic components, moulded parts]
+  source: {key: rna_orient, locator: "Worn reject features may also allow incorrectly oriented parts through; track wear, part variation, contamination"}
+- id: fam.hand.static_contamination
+  process: [vibratory bowl feeding, conveying, packaging, bulk handling]
+  mode: dust and particle contamination
+  synonyms: [dust pick-up, foreign particles, surface contamination, specks, fibres]
+  feature_type: [surface]
+  mechanism: Charged parts attract dust, fibres and abraded particles from equipment and the environment while being fed, conveyed and packed.
+  visual_descriptors: Small dark or light specks, fibres or dust film adhering to the surface, removable by wiping.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [plastic parts, glass vials, tablets, film packaging]
+  source: {key: keyence_static, locator: "Static causes parts to cling and cluster; steadier movement reduces foreign particles attaching to the product"}
+- id: fam.hand.mixup
+  process: [packaging, bulk handling, conveying]
+  mode: product mix-up
+  synonyms: [foreign product, mixed parts, wrong part, line clearance failure, cross-contamination]
+  feature_type: [arrangement, whole]
+  mechanism: Leftover products from a previous run or a neighbouring line enter the current lot when lines are not separated or cleared.
+  visual_descriptors: One or more units differing in colour, size, shape or marking from the rest of the lot or pack.
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [tablets in blisters or bottles, fasteners, electronic components, confectionery]
+  source: {key: cfr_211_130, locator: "(a) prevention of mixups by physical or spatial separation; (e) inspection of facilities to remove previous products"}
+- id: fam.hand.missing_unit
+  process: [packaging]
+  mode: missing or broken unit in pack
+  synonyms: [empty pocket, empty cavity, short count, crushed unit in pack]
+  feature_type: [arrangement]
+  mechanism: Feeding gaps or unit breakage at the pack former leave pockets empty or hold crushed and broken pieces.
+  visual_descriptors: Pocket, cavity or slot with no unit, a fragment or a crushed unit where a whole part should be.
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [blister packs, trays of components, cartons of bottles]
+  source: {key: pfizer_us5363968, locator: "Defects: missing tablets/capsules, crushed or broken tablets/capsules, foreign products"}
+- id: fam.hand.seal_defect
+  process: [packaging]
+  mode: seal channel or incomplete seal
+  synonyms: [seal channel, unsealed area, wrinkle in seal, open seal, leaker]
+  feature_type: [joint]
+  mechanism: Heat-seal process variation (temperature, pressure, dwell, wrinkles, product in seal) leaves unbonded paths or areas across the seal.
+  visual_descriptors: Narrow unbonded channel, wrinkle or patch crossing the seal band, seen as a change in gloss or transparency; very fine channels are hard to see.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [blister packs, pouches, sachets, sterile barrier packs, lidded trays]
+  source: {key: astm_f1886, locator: "1.1 channels down to 75 um at 60-100 % probability; 5.2 visual seal defects first indication of heat sealing process variation"}
+- id: fam.hand.print_rub
+  process: [conveying, packaging]
+  mode: print and label rub-off
+  synonyms: [scuffed print, abraded label, rub-off, smeared code]
+  feature_type: [marking]
+  mechanism: Rubbing between packs, guides and transit vibration, sometimes with spilled product, abrades ink and coatings off printed surfaces.
+  visual_descriptors: Printed text, codes or graphics worn, smeared or partly missing at rubbing points, often with transferred ink on neighbours.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [labels, folding cartons, corrugated boxes, printed containers]
+  source: {key: astm_d5264, locator: "1.1 abrasion resistance of printed materials; 5.3 spillage or leakage in transit"}
+- id: fam.hand.crush_dent
+  process: [packaging, conveying, bulk handling]
+  mode: crushing and denting
+  synonyms: [dents, crushed pack, deformation, stacking damage, buckling]
+  feature_type: [whole, surface]
+  mechanism: Static stacking loads and impacts in storage and distribution exceed the compressive strength of the part or its container.
+  visual_descriptors: Local inward dents, buckled panels, flattened corners or a part squashed out of its normal outline.
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [cans, corrugated boxes, plastic bottles, soft wax and food products]
+  source: {key: astm_d642, locator: "1.1 compression tests on shipping containers; 4.1 compressive resistance used to evaluate containers"}
+- id: fam.hand.transit_damage
+  process: [packaging, conveying]
+  mode: distribution damage to packed goods
+  synonyms: [transit damage, shipping damage, vibration damage, drop damage]
+  feature_type: [whole, surface, edge]
+  mechanism: Drops, vibration and compression hazards of the distribution cycle loosen, shift and strike packed items against each other and the pack.
+  visual_descriptors: Packed items shifted, loosened, chipped, scratched or deformed, with matching marks on inner packaging.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [packaged electronics, glassware, appliances, boxed parts]
+  source: {key: astm_d4169, locator: "1.1 ability of shipping units to withstand the distribution environment; sequence of anticipated hazard elements"}
+- id: fam.hand.bruise
+  process: [bulk handling, conveying, packaging]
+  materials: [food]
+  mode: bruising
+  synonyms: [impact bruise, compression bruise, vibration damage, internal browning]
+  feature_type: [surface, whole]
+  mechanism: Collision, static pressure and transport vibration crush soft tissue under the skin, which softens and browns over time.
+  visual_descriptors: Early on little or no surface change; later a soft, darker, slightly sunken patch, sometimes with a skin wound.
+  render_class: not_visual
+  detectability: other_imaging
+  shape: area
+  check_with: {method: "near-infrared or hyperspectral imaging", measures: "bruised tissue reflectance in NIR bands", source: {key: hou_2023, locator: "NIR detection: bruised tissue is more sensitive to NIR light; hyperspectral imaging for external and internal defects"}}
+  examples: [apples, pears, berries, stone fruit, potatoes]
+  source: {key: hou_2023, locator: "Fruits subjected to static pressure, collision and vibration during harvesting, transportation, processing and storage"}
+- id: fam.hand.attrition
+  process: [bulk handling, conveying]
+  mode: attrition and fines
+  synonyms: [particle breakage, dusting, fines generation, rounding of edges, degradation]
+  feature_type: [edge, whole]
+  mechanism: High-velocity impacts at bends and part-on-part shear during conveying abrade edges and fragment particles into fines.
+  visual_descriptors: Rounded, worn edges on granules or pieces, broken fragments and fine dust among the product.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [pellets, granules, cereals and snacks, coffee beans, polymer pellets]
+  source: {key: kotzur_2018, locator: "Abstract: high-energy particle impacts in lean phase pneumatic conveying cause undesirable loss in product quality"}
+- id: fam.hand.segregation
+  process: [bulk handling, conveying, packaging]
+  materials: [pharma, food, polymer]
+  mode: segregation of mixtures
+  synonyms: [demixing, sifting segregation, percolation, content non-uniformity]
+  feature_type: [whole]
+  mechanism: During transfer, hopper discharge and filling, particles of different size or density separate by sifting, fluidisation and trajectory.
+  visual_descriptors: Usually no visible sign on the unit; strongly coloured components may show uneven speckle or colour.
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "content uniformity assay of units sampled across the run", measures: "active or component content and RSD", source: {key: jakubowska_2021, locator: "3.2 hoppers: segregation raised tablet potency late in the run, failing content uniformity (RSD > 6 %)"}}
+  examples: [tablets, powder blends in sachets, seasoning mixes, masterbatch blends]
+  source: {key: jakubowska_2021, locator: "2.1 Sifting (sieving, percolation) is the most common mechanism of component separation"}
+- id: fam.hand.moisture_damage
+  process: [packaging]
+  materials: [electronic]
+  mode: moisture uptake from packaging failure
+  synonyms: [popcorning, package cracking, delamination, exceeded floor life, moisture-sensitive device damage]
+  feature_type: [surface, whole]
+  mechanism: Torn barrier bags, missing desiccant or excess exposure let plastic packages absorb moisture that expands during solder reflow and cracks or delaminates them.
+  visual_descriptors: Nothing visible before reflow; afterwards some packages show surface cracks or bulging, most damage is internal.
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "humidity indicator card reading and floor-life records; acoustic microscopy after reflow", measures: "humidity exposure versus MSL limits", source: {key: jstd_033b, locator: "5.5.1 excess humidity in the dry pack is noted by the humidity indicator card"}}
+  examples: [plastic IC packages, BGAs, LEDs, SMD components on reels]
+  source: {key: jstd_033b, locator: "1 Foreword: rapid moisture expansion during reflow can result in package cracking and/or delamination"}
+- id: fam.hand.pack_puncture
+  process: [packaging, conveying]
+  mode: punctured or torn packaging
+  synonyms: [puncture, tear, gouge, pinhole in film, ripped bag]
+  feature_type: [surface]
+  mechanism: Sharp parts, over-evacuation and rough handling pierce or tear barrier films and bags, breaking the protective barrier.
+  visual_descriptors: Holes, slits, gouges or tears in film, bag or pouch walls, sometimes with product visible through the opening.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [moisture barrier bags, pouches, shrink film, blister lidding]
+  source: {key: jstd_033b, locator: "3.3.4 excessive evacuation may lead to MBB punctures; 5.1.1 inspect for holes, gouges, tears, punctures"}
+- id: fam.hand.esd_latent
+  process: [bulk handling, vibratory bowl feeding, conveying, packaging]
+  materials: [electronic]
+  mode: electrostatic discharge damage
+  synonyms: [ESD damage, latent ESD failure, walking wounded]
+  feature_type: [whole, lead]
+  mechanism: Charge built up by sliding, feeding and packing in uncontrolled materials discharges through sensitive devices and damages them internally.
+  visual_descriptors: No visible change on the part; damage is internal and may only fail later in service.
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "electrical parametric and functional test; ESD control program per ANSI/ESD S20.20", measures: "leakage and function versus specification", source: {key: nasa_esd, locator: "ESD damage may not result in immediate failure; risk of latent failure"}}
+  examples: [integrated circuits, MOSFETs, LEDs, assembled boards]
+  source: {key: nasa_esd, locator: "Although ESD damage may not result in immediate failure, that doesn't eliminate the risk of latent failure"}
+- id: fam.hand.mislabel
+  process: [packaging]
+  mode: mislabelled or unlabelled pack
+  synonyms: [wrong label, missing label, label mix-up]
+  feature_type: [marking]
+  mechanism: Containers held unlabelled or labelling materials not checked before packaging receive the wrong label or none.
+  visual_descriptors: Pack with no label, a label of another product or variant, or a label at an obviously wrong place.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [bottles, cartons, pouches, reels and trays]
+  source: {key: cfr_211_130, locator: "(b) identification of containers held unlabeled; (d) examination of labeling materials for correctness"}

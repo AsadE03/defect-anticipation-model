@@ -1,0 +1,95 @@
+# Process-family vocabulary for the family knowledge base. Product-neutral on purpose: written from general
+# manufacturing knowledge, broader than the 22 benchmark products, and shown to the writers instead of the
+# product-flavoured process names in data/ontology.yaml.
+families:
+  metal forming:            {materials: [metal], processes: [wire drawing, cold heading, hot forging, thread rolling, stamping, blanking, fine blanking, deep drawing, bending, roll forming]}
+  machining and cutting:    {materials: [metal, polymer], processes: [turning, milling, drilling, grinding, shearing, cutting to length]}
+  heat treatment:           {materials: [metal, glass], processes: [hardening, tempering, case hardening, metal annealing, glass annealing]}
+  plating and finishing:    {materials: [metal], processes: [electroplating, hot-dip galvanising, conversion coating, painting, powder coating]}
+  glass forming:            {materials: [glass], processes: [glass melting, blow-and-blow forming, press-and-blow forming, tube drawing, glass pressing]}
+  polymer moulding:         {materials: [polymer], processes: [injection moulding, insert moulding, blow moulding, compression moulding, dip moulding]}
+  extrusion:                {materials: [polymer, food], processes: [polymer extrusion, cable insulation extrusion, food extrusion, co-extrusion]}
+  casting and pouring:      {materials: [wax, metal, polymer], processes: [wax pouring, die casting, resin casting]}
+  solid dosage forming:     {materials: [pharma], processes: [granulation, tablet compression, hard capsule manufacture, capsule filling and joining, rotary die encapsulation, soft capsule drying]}
+  coating of food and pharma: {materials: [pharma, food], processes: [sugar pan coating, film coating, enrobing]}
+  food processing:          {materials: [food], processes: [dough mixing, sheeting and cutting, frying, baking, roasting, drying of food products]}
+  produce and nuts:         {materials: [food], processes: [growing, harvesting, hulling and husking, shelling, peeling, drying of produce, storage of produce]}
+  electronics assembly:     {materials: [electronic], processes: [bare board fabrication, solder paste printing, surface mount placement, reflow soldering, wave and through-hole soldering, lead forming and cutting, component insertion]}
+  cable and wire making:    {materials: [metal, polymer], processes: [conductor stranding, cabling and laying-up, sheathing]}
+  textile and assembly:     {materials: [textile, polymer, metal], processes: [weaving, knitting, sewing, slide fastener chain assembly, tufting, crimping, mechanical joining]}
+  printing and marking:     {materials: [pharma, polymer, electronic, metal, wax, food], processes: [pad printing, inkjet printing, laser marking, embossing and debossing]}
+  handling and packaging:   {materials: [metal, glass, polymer, pharma, food, textile, electronic, wax], processes: [bulk handling, vibratory bowl feeding, conveying, packaging]}
+
+# Card process name -> family-vocabulary processes. Label-free vocabulary mapping (no defect knowledge used), so the
+# existing cards can be read against the family knowledge base. A new product's card would use the vocabulary directly.
+aliases:
+  wire drawing: [wire drawing]
+  cold heading: [cold heading]
+  thread rolling: [thread rolling]
+  nut forming: [stamping, blanking, bending]
+  stamping: [stamping]
+  blanking: [blanking]
+  bending: [bending]
+  lead forming: [lead forming and cutting]
+  can forming: [deep drawing]
+  lead cutting: [lead forming and cutting]
+  heat treatment: [hardening, tempering]
+  annealing: [glass annealing]
+  plating: [electroplating]
+  sugar coating: [sugar pan coating]
+  glass melting: [glass melting]
+  glass container forming: [blow-and-blow forming, press-and-blow forming]
+  injection moulding: [injection moulding]
+  element moulding: [injection moulding]
+  capsule shell manufacture: [hard capsule manufacture, dip moulding]
+  candle moulding: [wax pouring]
+  soft gelatin encapsulation: [rotary die encapsulation]
+  softgel drying: [soft capsule drying]
+  insulation extrusion: [cable insulation extrusion, polymer extrusion]
+  dough extrusion: [food extrusion]
+  pasta extrusion: [food extrusion]
+  gum extrusion: [food extrusion]
+  granulation: [granulation]
+  tablet compression: [tablet compression]
+  dough mixing: [dough mixing]
+  frying: [frying]
+  drying of pasta: [drying of food products]
+  pellet drying: [drying of food products]
+  cutting of dough: [sheeting and cutting]
+  cashew shelling: [shelling]
+  cashew peeling: [peeling]
+  cashew roasting: [roasting]
+  gum mixing: [dough mixing]
+  gum sheeting and cutting: [sheeting and cutting]
+  growing: [growing]
+  harvesting: [harvesting]
+  husking: [hulling and husking]
+  drying: [drying of produce]
+  storage of nuts: [storage of produce]
+  conductor stranding: [conductor stranding]
+  core laying-up: [cabling and laying-up]
+  chain assembly: [slide fastener chain assembly]
+  component insertion: [component insertion]
+  capsule joining: [capsule filling and joining]
+  capsule filling: [capsule filling and joining]
+  tufting: [tufting]
+  wick insertion: [mechanical joining]
+  bare board fabrication: [bare board fabrication]
+  solder paste printing: [solder paste printing]
+  surface mount placement: [surface mount placement]
+  reflow soldering: [reflow soldering]
+  through-hole soldering: [wave and through-hole soldering]
+  capsule printing: [pad printing]
+  tape weaving: [weaving]
+  bulk handling: [bulk handling]
+  vibratory bowl feeding: [vibratory bowl feeding]
+  cable handling: [conveying]
+  glass container handling: [conveying]
+  tablet handling: [bulk handling]
+  handling of nuts: [bulk handling]
+  component handling: [bulk handling]
+  brush handling: [bulk handling]
+  zipper handling: [bulk handling]
+  packaging of food: [packaging]
+  candle handling: [conveying]
+  capsule handling: [bulk handling]

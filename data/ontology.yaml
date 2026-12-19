@@ -1,0 +1,111 @@
+# Shared vocabulary that lets knowledge transfer between products whose processes, materials or parts are
+# similar but named differently. Each process name used by a card or an entry is mapped once to a family, each
+# family lists the material groups it works on, each material to a group, and each part name to a part type.
+# Retrieval and the learned relevance model compare cards and entries through these, not through exact names.
+# A new product adds its new names here; `anticipate validate` reports any name that is not mapped.
+
+process_family:
+  metal forming:
+    materials: [metal]
+    processes: [wire drawing, cold heading, thread rolling, nut forming, stamping, blanking, bending, lead forming,
+                can forming]
+  metal cutting:
+    materials: [metal]
+    processes: [lead cutting]
+  heat treatment:
+    materials: [metal, glass]
+    processes: [heat treatment, annealing]
+  plating and coating:
+    materials: [metal, pharma, food]
+    processes: [plating, sugar coating]
+  glass forming:
+    materials: [glass]
+    processes: [glass melting, glass container forming]
+  moulding:
+    materials: [polymer, wax, pharma]
+    processes: [injection moulding, element moulding, capsule shell manufacture, candle moulding,
+                soft gelatin encapsulation, softgel drying]
+  extrusion:
+    materials: [polymer, food]
+    processes: [insulation extrusion, dough extrusion, pasta extrusion, gum extrusion]
+  powder compaction:
+    materials: [pharma, food]
+    processes: [granulation, tablet compression]
+  food processing:
+    materials: [food]
+    processes: [dough mixing, frying, drying of pasta, pellet drying, cutting of dough, cashew shelling, cashew peeling,
+                cashew roasting, gum mixing, gum sheeting and cutting]
+  agriculture:
+    materials: [food]
+    processes: [growing, harvesting, husking, drying, storage of nuts]
+  assembly:
+    materials: [metal, polymer, electronic, pharma, textile]
+    processes: [conductor stranding, core laying-up, chain assembly, component insertion, capsule joining,
+                capsule filling, tufting, wick insertion]
+  electronics assembly:
+    materials: [electronic]
+    processes: [bare board fabrication, solder paste printing, surface mount placement, reflow soldering,
+                through-hole soldering]
+  printing and marking:
+    materials: [pharma, polymer, electronic, wax]
+    processes: [capsule printing]
+  textile:
+    materials: [textile]
+    processes: [tape weaving]
+  handling:
+    # Handling applies to every material, so each handling process names the material groups it handles; a
+    # process given as {name: [groups]} overrides the family's materials for that process.
+    materials: [metal, glass, polymer, pharma, food, textile, electronic, wax]
+    processes: [{bulk handling: [metal, polymer]}, {vibratory bowl feeding: [metal, polymer]},
+                {cable handling: [metal, polymer]}, {glass container handling: [glass]}, {tablet handling: [pharma]},
+                {handling of nuts: [food]}, {component handling: [electronic]}, {brush handling: [polymer]},
+                {zipper handling: [polymer, textile]}, {packaging of food: [food]}, {candle handling: [wax]}, {capsule handling: [pharma]}]
+
+material_group:
+  metal: [steel, copper, tin, aluminium, solder]
+  glass: [soda-lime glass]
+  polymer: [pvc, polypropylene, nylon, polyester, acetal, epoxy]
+  wax: [paraffin wax]
+  pharma: [gelatin, tablet granulation]
+  food: [hazelnut, cashew kernel, wheat dough, semolina pasta, chewing gum base, potato and starch dough,
+         sugar or polyol coating]
+  textile: [woven polyester tape]
+  electronic: [fr4 laminate, electronic components]
+
+part_type:
+  surface: [tablet face, nut face, shell, kernel, sidewall, inside wall, capsule cap, capsule body, brush head,
+            handle, fabric tape, component body, candle top, wax surface, gum surface, fryum surface, pasta surface,
+            board surface, chip package, shoulder, thick section, capsule shell, kernel surface, IC package,
+            ultrasonic transducer, potentiometer, LED, micro USB connector, crystal oscillator]
+  edge: [edge, rim, finish, tablet edge, nut corner, hole edge, parting line, candle rim, outline, gum edge, corner,
+         kernel outline, pasta outline, fryum outline]
+  thread: [thread, thread crest, thread flank, thread root]
+  lead: [leads, pin, component lead, pin header]
+  joint: [joint, solder joint, neck, head underside, bend, base scar, sealing edge]
+  marking: [printed text, embossing, component marking]
+  opening: [bore, drive recess, tuft holes, wick hole, pasta hole, tube opening]
+  base: [base, base inside, tip]
+  protrusion: [prong, tab, flange, head, head periphery, teeth, wick, spokes]
+  fibre: [bristle field, conductor]
+  insulation: [core insulation, outer sheath]
+  arrangement: [core arrangement, component placement, pieces in contact]
+  shank: [shank]
+  whole: [whole part]
+
+# How a mode looks when drawn, used to shape the render region (render.py).
+shapes:
+  line: a thin crack, scratch, seam, fold or fin; region is a thin strip
+  spot: a speck, pit, hole, bubble or particle; region is a small disc
+  edge: a chip, burr, break or fray at a boundary; region is a band along the part's edge
+  area: a stain, patch, deposit, mould or rough area; region is a blob
+  marking: a fault in printed or embossed marks; region is the marking itself
+  geometric: a change of shape or size; measured, not drawn (measure.py)
+  structural: a missing, extra, swapped or misplaced element; measured or counted, not drawn
+  none: no visible mark
+
+# Measurable quantities that geometric and structural modes change (measure.py).
+dimensions: [length, width, area, angle, count, period, position, outline]
+
+# Imaging tags a card can give; detectability routing uses them (route.py).
+imaging_tags: [top view, side view, end-on view, free pose, diffuse light, ring light, backlight, dark background,
+               light background]

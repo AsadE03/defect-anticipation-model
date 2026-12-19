@@ -1,0 +1,20 @@
+ipc_a610h:
+  cite: "IPC-A-610H, Acceptability of Electronic Assemblies, IPC, 2020 (table of contents with section titles and page numbers)"
+  locator: "Sections 5.2 Soldering Anomalies, 7 Through-Hole Technology, 8 Surface Mount Assemblies, 10.2 Laminate Conditions, 10.6 Cleanliness"
+  url: "https://www.electronics.org/TOC/IPC-A-610H-toc.pdf"
+  quality: standard
+aim_smt_ts:
+  cite: "AIM Solder, SMT Troubleshooting (Typical SMT Problems), AIM Metals & Alloys"
+  locator: "Defect slides: Solder Balling, Solder Beading, Bridging, Opens or Insufficient Fillet, Voiding, Tombstoning, Unmelted Paste, Disturbed or Cold Joint, Excess Solder on Fillet, Non-Wetting, Dewetting"
+  url: "https://aimsolder.com/sites/default/files/documents/smt_ts.pdf"
+  quality: manufacturer
+aim_wave_ts:
+  cite: "AIM Solder, Wave Trouble Shooting Guide, AIM Metals & Alloys"
+  locator: "Sections: Solder Balls, Bridging, Pin Holes, Webbing, White Haze, Icycling, Cold/Disturbed Solder Joints, Excess Solder, Nonwetting/Dewetting"
+  url: "https://www.aimsolder.com/wp-content/uploads/Wave_ts.pdf"
+  quality: manufacturer
+indium_hip:
+  cite: "MacPherson, E., Head-in-Pillow vs. Tombstoning: Understanding Common Solder Defects, Indium Corporation blog"
+  locator: "Headings 'What is Head-in-Pillow?' and 'Troubleshooting Head-in-Pillow'"
+  url: "https://www.indium.com/blog/head-in-pillow-vs-tombstoning-understanding-common-solder-defects/"
+  quality: manufacturer

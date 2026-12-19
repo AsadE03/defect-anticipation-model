@@ -1,0 +1,285 @@
+gts_glass:
+  cite: "Capon, D. '7 types of glass defects'. Glass Technology Services (GTS), news article."
+  locator: "Inclusions/stones, bubbles (seeds, blisters), chipped finish, bird swing, baffle marks, shoulder checks, choked neck, with causes"
+  url: "https://glass-ts.com/news/7-types-of-glass-defects"
+  quality: secondary
+berlin_finish:
+  cite: "Berlin Packaging. 'What Are Glass Container Finish Defects?' Packaging resources."
+  locator: "20 finish defects incl. chipped, unfilled, split, checks, crizzled, overpress, offset, out-of-round finish, blister on upper finish"
+  url: "https://www.berlinpackaging.com/glass-container-finish-defects"
+  quality: manufacturer
+berlin_body:
+  cite: "Berlin Packaging. 'What Are Glass Container Body and Sidewall Defects?' Packaging resources."
+  locator: "Body defects incl. cord, seeds, blisters, inclusion, impact cone, butterfly wing chip, bird swing"
+  url: "https://www.berlinpackaging.com/glass-container-body-and-sidewall-defects"
+  quality: manufacturer
+berlin_neck:
+  cite: "Berlin Packaging. 'What Are Glass Container Neck Defects?' Packaging resources."
+  locator: "Dirty neck, choked neck, spike inside the neck, lump inside neck, bent neck"
+  url: "https://www.berlinpackaging.com/glass-container-neck-defects"
+  quality: manufacturer
+berlin_bottom:
+  cite: "Berlin Packaging. 'What Are Glass Container Bottom Defects?' Packaging resources."
+  locator: "Spike, deformed bottom, sunken punt, bubbles in base"
+  url: "https://www.berlinpackaging.com/glass-container-bottom-defects"
+  quality: manufacturer
+astm_c148:
+  cite: "ASTM C148-17(2022), Standard Test Methods for Polariscopic Examination of Glass Containers. ASTM International."
+  locator: "Methods A (polariscope) and B (polarimeter) for evaluating annealing quality (residual stress)"
+  url: "https://store.astm.org/c0148-17.html"
+  quality: standard
+uspto_4371387:
+  cite: "US Patent 4,371,387, 'Method and apparatus for handling glassware'."
+  locator: "Background on abrasion and checking of containers by contact during conveying"
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4371387"
+  quality: secondary
+wirenet_birdcage:
+  cite: "Wire Association International. Book of Wire and Cable Terms, entry 'Birdcage'."
+  locator: "Definition of birdcage and cause (poor stranding technique, improper tensions)"
+  url: "https://wirenet.org/product/book-of-wire-and-cable-terms/"
+  quality: secondary
+cern_strands:
+  cite: "CERN, 'Cable Instability', HL-LHC collaboration meeting presentation, 21 Oct 2021."
+  locator: "Popping strands root cause (excess lubricant) and checks on spools and strand lengths"
+  url: "https://indico.cern.ch/event/1079026/contributions/4546878/attachments/2331014/3973997/Cable%20Instability,%20HL-LHC%20CM,%202021.10.21%20-%20v1.2,%202021.10.19.pdf"
+  quality: secondary
+uspto_5094600:
+  cite: "US Patent 5,094,600, 'Apparatus for measuring eccentricities of a rod of plastic material'."
+  locator: "Background on eccentric insulation sleeves leaving thin areas"
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5094600"
+  quality: secondary
+iec60227_1:
+  cite: "IEC 60227-1:2024, Polyvinyl chloride insulated cables of rated voltages up to and including 450/750 V - Part 1: General requirements."
+  locator: "Clause 5.2 core identification by colours; clause 6.2.3 insulation thickness"
+  url: "https://standards.iteh.ai/catalog/standards/iec/f199312b-ddb5-43ad-a351-5fa009ac2bb0/iec-60227-1-2024"
+  quality: standard
+pttgc_wire:
+  cite: "PTT Global Chemical, Wire and cable compound troubleshooting sheet (customer support)."
+  locator: "Cavities in insulation from moisture; pre-drying and hopper dryers; die dimensions"
+  url: "https://productsandsolutions.pttgcgroup.com/customer-support/wire-and-cable-th.pdf"
+  quality: manufacturer
+lyb_lumps:
+  cite: "LyondellBasell, 'Troubleshooting lumps in peroxide cross-linked wire and cable insulation', technical literature."
+  locator: "Lump causes: insufficient melting, scorch, contamination; appearance of scorch lumps"
+  url: "https://www.lyondellbasell.com/4a5838/globalassets/documents/polymers-technical-literature/troubleshooting-lumps-in-peroxide-cross-linked-wire-and-cable-insulation.pdf"
+  quality: manufacturer
+iec62230:
+  cite: "IEC 62230:2006+AMD1:2013, Electric cables - Spark-test method."
+  locator: "Spark-test method for detecting defects in insulation and sheathing layers"
+  url: "https://standards.iteh.ai/catalog/standards/iec/d805f735-f715-4db2-b805-4757bd6559e1/iec-62230-2006"
+  quality: standard
+uspto_9906004:
+  cite: "US Patent 9,906,004, 'Method for determining stripping parameters for stripping a cable'."
+  locator: "Incision depth trade-off: torn sheath vs conductor damage; strand recesses reduce cross-section"
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9906004"
+  quality: secondary
+pharmaguideline_forum:
+  cite: "Pharmaguideline community forum, 'Defects in hard gelatin capsules' (citing US Federal Standard 285A, 1976)."
+  locator: "Major/minor classification of shell and filled-capsule defects"
+  url: "https://ask.pharmaguideline.com/t/defects-in-hard-gelatin-capsules/866"
+  quality: secondary
+pharmaguideline_aql:
+  cite: "Pharmaguideline, 'SOP for Acceptable Quality Level (AQL)', 2014."
+  locator: "Section 5.10 classification of capsule defects (wrong printing critical, telescoped major)"
+  url: "https://www.pharmaguideline.com/2014/06/sop-for-acceptable-quality-level-aql.html?m=0"
+  quality: secondary
+tabletscapsules_kumar:
+  cite: "Kumar, K. 'Troubleshooting Common Capsule Defects'. Tablets & Capsules, 11 Jan 2018."
+  locator: "Lumpy capsules, rectification, separation, dents, telescoping, popping, brittleness, with causes"
+  url: "https://www.tabletscapsules.com/3641-Technical-Articles/591826-Back-Page-Troubleshooting-Common-Capsule-Defects/"
+  quality: secondary
+usp905:
+  cite: "United States Pharmacopeia, General Chapter <905> Uniformity of Dosage Units (USP 38 text)."
+  locator: "Weight variation procedure for hard capsules and tablets; acceptance value"
+  url: "https://www.drugfuture.com/Pharmacopoeia/usp38/data/v38332/usp38nf33s2_c905.html"
+  quality: standard
+usda_filberts:
+  cite: "USDA AMS, United States Standards for Grades of Filberts in the Shell (7 CFR 51.1995-51.2004), effective 1 Sep 1970, reprinted 1997."
+  locator: "U.S. No. 1 requirements; definitions clean and bright, well formed, split, damage (stains); blanks tolerance; examination order"
+  url: "https://www.ams.usda.gov/sites/default/files/media/Filberts_in_the_Shell_Standard%5B1%5D.pdf"
+  quality: regulation
+cfr_982_101:
+  cite: "7 CFR 982.101, Hazelnuts grown in Oregon and Washington - grade and size regulation (kernel defect tolerances)."
+  locator: "Kernel tolerances for mold, rancidity, decay, insect injury"
+  url: "https://www.law.cornell.edu/cfr/text/7/982.101"
+  quality: regulation
+toxins_casu2026:
+  cite: "Casu, A., Chiusa, G., Zagottis, E., Genova, G., Battilani, P. (2026). Effect of Post-Harvest Management on Aspergillus flavus Growth and Aflatoxin Contamination of Stored Hazelnuts. Toxins 18(1):38."
+  locator: "Drying as decisive factor for fungal load; aflatoxin results in market lots"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12846331/"
+  quality: peer_reviewed
+agronomy_weevil2022:
+  cite: "Agronomy (MDPI), December 2022, study of hazelnut weevil feeding and oviposition damage (DOAJ record 70f4033d8b514411a49e9d21dd4eae45)."
+  locator: "Adult/larval feeding and oviposition punctures; larvae at the basal scar"
+  url: "https://doaj.org/article/70f4033d8b514411a49e9d21dd4eae45"
+  quality: peer_reviewed
+thefabricator_edge:
+  cite: "The Fabricator, 'Engineering angle: Factors affecting sheared-edge quality in stamped parts'."
+  locator: "Die clearance, rollover, burr height and tool wear"
+  url: "https://www.thefabricator.com/thefabricator/article/bending/engineering-angle-factors-affecting-sheared-edge-quality-in-stamped-parts"
+  quality: secondary
+thefabricator_grain:
+  cite: "The Fabricator, 'Grain direction's effect on sheet metal bending'."
+  locator: "Cracking on outside of bend parallel to grain; minimum bend radius"
+  url: "https://www.thefabricator.com/thefabricator/article/bending/grain-directions-effect-on-sheet-metal-bending"
+  quality: secondary
+xometry_angle:
+  cite: "Xometry, 'How to Avoid an Out of Spec Angle Bend in Sheet Metal'."
+  locator: "Causes of bend angle error incl. springback"
+  url: "https://www.xometry.com/resources/sheet/how-to-avoid-an-out-of-spec-angle-bend-in-sheet-metal/"
+  quality: secondary
+automate_fastener:
+  cite: "Association for Advancing Automation (A3), 'Machine Vision is Important Even to the Lowly Fastener'."
+  locator: "Thread damage from bulk process steps; inspection while rotating the part"
+  url: "https://www.automate.org/industry-insights/machine-vision-is-important-even-to-the-lowly-fastener"
+  quality: secondary
+sandvik_tapping:
+  cite: "Sandvik Coromant, 'Troubleshooting tapping', Knowledge: threading."
+  locator: "Oversized thread, undersized thread, chipping, breakage, rapid wear, built-up edge with causes"
+  url: "https://www.sandvik.coromant.com/en-gb/knowledge/threading/tapping/troubleshooting-tapping"
+  quality: manufacturer
+xometry_threads:
+  cite: "Xometry, 'Four Causes of and Solutions for Non-conforming Threads'."
+  locator: "Torn threads from dull/misaligned taps; oversize threads passing GO gauge"
+  url: "https://www.xometry.com/resources/machining/four-causes-and-solutions-for-non-conforming-threads/"
+  quality: secondary
+astm_b633:
+  cite: "ASTM B633-19, Standard Specification for Electrodeposited Coatings of Zinc on Iron and Steel. ASTM International."
+  locator: "Workmanship (visible coating defects: blisters, pits, roughness, nodules, burning, cracks, unplated areas); hydrogen embrittlement note"
+  url: "https://store.astm.org/b0633-19.html"
+  quality: standard
+pfonline_arcing:
+  cite: "Products Finishing, 'Arcing In A Barrel'."
+  locator: "Iron codeposition / dark spots in barrel hole pattern at high current density"
+  url: "https://www.pfonline.com/articles/arcing-in-a-barrel(2)"
+  quality: secondary
+assemblymag_coated:
+  cite: "Assembly Magazine, articles on feeding fasteners (e.g. 'Tips for Feeding and Driving Small Screws')."
+  locator: "Avoid vibratory bowls for coated fasteners (coating wear); dwell time in bowl increases damage"
+  url: "https://www.assemblymag.com/articles/99106-tips-for-feeding-and-driving-small-screws"
+  quality: secondary
+rana_jddt:
+  cite: "Rana, A.S., Hari Kumar, S.L. (2013). Manufacturing defects of tablets - a review. Journal of Drug Delivery and Therapeutics 3(6):200-206."
+  locator: "Capping, lamination, chipping, cracking, sticking, picking, mottling, weight and hardness variation, with causes"
+  url: "https://core.ac.uk/download/230733411.pdf"
+  quality: peer_reviewed
+pharmtech_picking:
+  cite: "Queensen, K., Turner, B. 'Solving Sticking and Picking Through Tablet Design'. Pharmaceutical Technology, 1 Apr 2019."
+  locator: "Definitions and causes of sticking and picking; embossing design (pre-picking, tapering, fonts)"
+  url: "https://www.pharmtech.com/view/solving-sticking-and-picking-through-tablet-design"
+  quality: secondary
+pharmtech_spots:
+  cite: "Bundenthal, M. 'Eliminating Tablet Spots and Specks'. Pharmaceutical Technology, 19 Nov 2014."
+  locator: "Causes of spots and specks: punch lubricant, worn tooling, upstream grease and contamination"
+  url: "https://pharmtech.com/view/eliminating-tablet-spots-and-specks"
+  quality: secondary
+usp1216:
+  cite: "United States Pharmacopeia, General Chapter <1216> Tablet Friability (USP 38 text)."
+  locator: "Friability test; acceptance 1.0 % weight loss; cracked, cleaved or broken tablets fail"
+  url: "https://www.drugfuture.com/Pharmacopoeia/usp38/data/v38332/usp38nf33s2_c1216.html"
+  quality: standard
+astm_f788:
+  cite: "ASTM F788-20(2025), Standard Specification for Surface Discontinuities of Bolts, Screws, Studs, and Rivets. ASTM International."
+  locator: "Discontinuity types: crack, burst, seam, fold, thread lap, void, tool marks, gouge and nick"
+  url: "https://store.astm.org/f0788-20.html"
+  quality: standard
+brahimi_md:
+  cite: "Brahimi, S. (Industrial Fasteners Institute). 'Preventing Seams and Head Bursts in Threaded Metal Fasteners'. Machine Design, 10 Jul 2018."
+  locator: "Definitions of burst, shear burst, seam; causes; inspection by eddy current, vision, ultrasonic resonance"
+  url: "https://www.machinedesign.com/mechanical-motion-systems/article/21836917/preventing-seams-and-head-bursts-in-threaded-metal-fasteners"
+  quality: secondary
+uspto_3945071:
+  cite: "US Patent 3,945,071, 'Apparatus for cold forming recesses in the heads of screw fasteners'."
+  locator: "Background on cold forming of drive recesses"
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3945071"
+  quality: secondary
+cjwinter:
+  cite: "C.J. Winter, 'Top 10 Thread Rolling Problems'."
+  locator: "Slivers/flakes, incorrect pitch, poor thread form, crests not filled, scuffed crests, with causes"
+  url: "https://www.cjwinter.com/top-10-thread-rolling-problems/"
+  quality: manufacturer
+fastenerfixing_decarb:
+  cite: "Certini, C. 'Controlling decarburisation'. Fastener + Fixing Magazine, 13 Dec 2021."
+  locator: "Decarburisation cause in heat treatment; EN ISO 898-1 microscopic and hardness methods"
+  url: "https://fastenerandfixing.com/fastener-testing/controlling-decarburisation"
+  quality: secondary
+fictiv_im:
+  cite: "Melito, S., Willson, D. 'The 10 Most Common Injection Molding Defects and How to Fix Them'. Fictiv, 29 Aug 2024."
+  locator: "Flow lines, sink marks, voids, delamination, weld lines, short shots, warping, jetting, flash, burn marks"
+  url: "https://www.fictiv.com/articles/the-ten-most-common-injection-molding-defects"
+  quality: secondary
+uspto_5740579:
+  cite: "US Patent 5,740,579, 'Brush for improved tuft retention and anchor wire therefor'."
+  locator: "Background on anchor-wire tufting and tuft retention"
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5740579"
+  quality: secondary
+iso20126:
+  cite: "ISO 20126:2005 (now 2022), Dentistry - Manual toothbrushes - General requirements and test methods."
+  locator: "Tuft retention requirement (not less than 15 N in 2005 edition) and test method 5.4; end-rounding criteria"
+  url: "https://cdn.standards.iteh.ai/samples/35288/e4ffb6ed78264cddb5969eca6763e37a/ISO-20126-2005.pdf"
+  quality: standard
+uspto_5683145:
+  cite: "US Patent 5,683,145, 'Brush finishing machine and a method of profiling toothbrush bristle tufts'."
+  locator: "Trimming bristle ends flat before rounding; profiled tuft heights"
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5683145"
+  quality: secondary
+uspto_5927819:
+  cite: "US Patent 5,927,819, 'Method and device for trimming and end-rounding bristles'."
+  locator: "Trimming leaves sharp, jagged bristle ends"
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5927819"
+  quality: secondary
+uspto_8161792:
+  cite: "US Patent 8,161,792, 'Method and apparatus for assessing the gentleness of brushes'."
+  locator: "End-rounding assessed by microscopy against reference shapes; grading by percent acceptable tips"
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8161792"
+  quality: secondary
+onsemi_and90332:
+  cite: "onsemi, Application Note AND90332/D, through-hole (THT) package lead bending guidelines."
+  locator: "Forming damage (plating strip-off, cracked package, delamination); non-abrasive tools; avoid multiple bend cycles"
+  url: "https://www.onsemi.com/download/application-notes/pdf/and90332-d.pdf"
+  quality: manufacturer
+st_tn1225:
+  cite: "STMicroelectronics, TN1225, Mounting instructions for THD (through-hole device) packages."
+  locator: "Minimum 2.5 mm between package body and bend; lead between bend and package free of tensile stress"
+  url: "https://www.st.com/resource/en/technical_note/tn1225-mounting-instructions-for-thd-throughhole-device-packages-stmicroelectronics.pdf"
+  quality: manufacturer
+allpcb_ipc:
+  cite: "ALLPCB, 'The Ultimate Checklist for IPC-A-610 Visual Inspection: Component Placement'."
+  locator: "Polarity, missing components, tilt and standoff checks"
+  url: "https://www.allpcb.com/allelectrohub/the-ultimate-checklist-for-ipc-a-610-visual-inspection-component-placement"
+  quality: secondary
+ipc_a610j_toc:
+  cite: "IPC-A-610J, Acceptability of Electronic Assemblies (March 2024), table of contents."
+  locator: "Through-hole lead protrusion and lead cutting criteria sections"
+  url: "https://www.ipc.org/TOC/IPC-A-610J_TOC.pdf"
+  quality: standard
+cr4_leadcut:
+  cite: "CR4 (GlobalSpec) forum thread, 'Lead Cutting Standard for Electronic Components'."
+  locator: "Trimming after soldering can fracture the joint; trim before insertion"
+  url: "https://cr4.globalspec.com/thread/41164/Lead-Cutting-Standard-for-Electronic-Components"
+  quality: secondary
+esda_s2020:
+  cite: "ESD Association, 'An Overview of ANSI/ESD S20.20: the cornerstone of semiconductor control programs' (on ANSI/ESD S20.20-2021)."
+  locator: "Scope of ESD control programme; immediate and latent ESD damage"
+  url: "https://www.esda.org/news/an-overview-of-ansiesd-s20-20-the-cornerstone-of-semiconductor-control-programs"
+  quality: standard
+inflibnet_fabric:
+  cite: "Muralidhar, B.A. 'Woven fabric defects', Chapter 12 in Textile manufacturing and testing (e-PG Pathshala, INFLIBNET)."
+  locator: "Sections 3.1-3.4: warp and weft imperfections, miscellaneous damages (stains), selvedge defects, holes, weft bars"
+  url: "https://ebooks.inflibnet.ac.in/hsp08/chapter/woven-fabric-defects"
+  quality: textbook
+astm_d2061:
+  cite: "ASTM D2061-07(2021), Standard Test Methods for Strength Tests for Zippers. ASTM International."
+  locator: "Chain crosswise strength, element pull-off, slider tests"
+  url: "https://standards.iteh.ai/catalog/standards/astm/951d9d29-eafe-472f-b307-c5fc75c3595c/astm-d2061-07-2021"
+  quality: standard
+coats_faq:
+  cite: "Coats Group plc, Footwear / Zips FAQs."
+  locator: "Coil twist (S or Z) making chain look humped; equal sewing tension"
+  url: "https://www.coats.com/en/faqs-taxonomy/zips-footwear-faqs/page/2"
+  quality: manufacturer
+ifixit_coil:
+  cite: "iFixit, 'Coil Zipper Issue Diagnosis' guide 19454."
+  locator: "Chain splitting from misaligned tape sides"
+  url: "https://www.ifixit.com/Guide/Coil+Zipper+Issue+Diagnosis/19454"
+  quality: secondary

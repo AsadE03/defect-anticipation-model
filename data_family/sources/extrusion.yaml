@@ -1,0 +1,35 @@
+entec_extrusion:
+  cite: "Entec Polymers. Extrusion Troubleshooting Guide (profile and tube extrusion; compiled from resin producers' literature). Entec Polymers, 30 September 2020."
+  locator: "Problem / probable cause / action tables: dull-rough surface, glossy surface (p.2); dimples-bubbles-pits, lumpy extrudate, surface streaks (p.3); dark specks/discoloration, swirls/flow marks, orange peel/sharkskin (p.4); surging, gels (p.5); lines in extrusion and transverse direction, die bleed/plate-out, warpage, die swell (p.6)"
+  url: "https://s3.amazonaws.com/static.entecpolymers.com/v3/uploads/content/Extrusion-Troubleshooting-Guide.pdf"
+  quality: manufacturer
+spe_coex_1995:
+  cite: "SPE Extrusion Division. Correcting flow instability in coextrusion. SPE Extrusion Division newsletter, Vol. 22 No. 3, December 1995 (Extrusion Wiki reprint)."
+  locator: "Types of coextrusion instability: extruder instability (surging), steady-state layer non-uniformity (viscosity mismatch, encapsulation), elastic instabilities (melt fracture, zig-zag and wave interfacial instability)"
+  url: "https://extrusion.4spe.org/wp-content/uploads/2019/01/Vol22-03-03-Correcting-Flow-Instability-in-Coextrusion-SPE-Extrusion-Division-1-0-Wiki.pdf"
+  quality: secondary
+iec_62230:
+  cite: "IEC 62230:2006+AMD1:2013 CSV, Electric cables - Spark-test method. International Electrotechnical Commission (preview pages)."
+  locator: "Clause 1 Scope: spark test for detection of defects in insulation or sheathing layers; Clause 3 Procedure: cable passed through an energized electrode"
+  url: "https://assets.vde-verlag.de/iec-normen/preview-pdf/info_iec62230%7Bed1.1%7Db.pdf"
+  quality: standard
+neetrac_cable_qa:
+  cite: "Hernandez-Mejia, J.C., Elledge, S., Riley, C., Ramirez, D. Cable Quality Assurance Program. GT-NEETRAC, presentation at IEEE PES Insulated Conductors Committee (ICC) Spring 2023, Denver, May 2023."
+  locator: "Slide 3 test philosophy (insulation dimensions and eccentricity, semicon shield dimensions, visual inspection); slides 7-8 most frequent nonconformities (insulation contamination, semicon pickoff, conductor shield defects and voids, insulation thickness); slide 9 eccentricity near limit"
+  url: "https://neetrac.gatech.edu/files/2023/08/CableQA_ICC_Spring2023.pdf"
+  quality: secondary
+tyl_2021_bran_snacks:
+  cite: "Tyl, C., Bresciani, A., Marti, A., Papageorgiou, M. Recent Progress on Improving the Quality of Bran-Enriched Extruded Snacks. Foods 2021, 10(9), 2024. doi:10.3390/foods10092024"
+  locator: "Section 4.1 Impact on Expansion and Texture (restricted expansion, premature bursting of gas cells); Section 4.3 (surface cracks on extruded products)"
+  url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8471519/fullTextXML"
+  quality: peer_reviewed
+ali_2024_extruded_snack:
+  cite: "Ali, A., Forsido, S.F., Kuyu, C.G., et al. Effects of extrusion process conditions on nutritional, anti-nutritional, physical, functional, and sensory properties of extruded snack: A review. Food Science & Nutrition 2024, 12(11), 8755. doi:10.1002/fsn3.4472"
+  locator: "Sections on physical properties (expansion ratio, hardness, bulk density) and sensory properties (colour and browning; surface smoothness, shape and size depend on processing parameters)"
+  url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11606806/fullTextXML"
+  quality: peer_reviewed
+ingredion_snacks:
+  cite: "Du, J. Create snacks that deliver on texture, nutrition AND the indulgence consumers crave (Troubleshooting extruded snacks expert article). Ingredion, 1 December 2021."
+  locator: "Troubleshooting list: lack of crispiness, defects in shape and cutting ability, stickiness after extrusion, excessive toothpacking"
+  url: "https://www.ingredion.com/na/en-us/solving-a-challenge/resource-library/troubleshooting-extruded-snacks-expert-article.html"
+  quality: manufacturer

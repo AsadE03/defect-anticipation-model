@@ -1,0 +1,28 @@
+candle:
+  product: tealight-style candles with a central wick, four to a tray
+  material: paraffin wax with a cotton wick
+  surface_finish: smooth poured wax top
+  features:
+  - candle top
+  - wick
+  - candle rim
+  handling: cooled in trays of four and packed
+  imaging: four candles seen from above on a dark background
+  process_route:
+  - op: wax melted
+    coloured and poured into cups: null
+    process: candle moulding
+    equipment: wax melter and pouring line
+  - op: wick with sustainer inserted at the centre
+    process: wick insertion
+    equipment: wicking machine
+  - op: candles cooled and packed in trays
+    process: candle handling
+    equipment: cooling tunnel and tray packer
+  materials:
+  - paraffin wax
+  imaging_tags:
+  - top view
+  - dark background
+  layout_kind: radial
+  object_name: candle

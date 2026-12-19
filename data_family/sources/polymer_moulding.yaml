@@ -1,0 +1,30 @@
+basf_im_problems:
+  cite: "BASF SE. Injection Molding Problems in Engineering Thermoplastics: Causes and Solutions (brochure). BASF, 2009."
+  locator: "Sections 1-24 (weld line, delamination, diesel effect/burning, black specks, sink marks, demolding problems, jetting, gloss variations, flash, cold slug, air entrapment, voids, dull spots, record grooves, surface streaks, stress cracks, unmolten material, short shot, warpage, plate-out) with descriptions, causes and recommendations; troubleshooting table pp. 68-69"
+  url: "https://download.basf.com/p1/8a8082587fd4b608017fd6631d5a24b1/en/Injection-Molding_Problems_in_Engineering_Thermoplastics_-_Causes_and_Solutions_Brochure_English.pdf"
+  quality: manufacturer
+idi_bmc_smc:
+  cite: "IDI Composites International. Troubleshooting Molding Problems: Molding Guide for BMC & SMC. IDI Composites, June 2017."
+  locator: "Per-defect pages with definition, probable causes and corrective actions (blisters p.3, knit lines p.21, laking p.22, non-fill p.25, porosity p.27, sink marks p.37, warpage p.42)"
+  url: "https://ns1.idicomposites.com/pdfs/idi-molding-troubleshooting-guide.pdf"
+  quality: manufacturer
+teknor_ebm:
+  cite: "Teknor Color Company (Teknor Apex). Extrusion Blow Molding Trouble Shooting Guide: Part Defects and Parison Defects (2-page checklist)."
+  locator: "Page 1 part defects (excessive flash, thin parting line, thin/thick bottom weld, partial handle, orange peel, warpage, neck under fills, uneven wall thickness, poor pinch-off weld, blowouts and bubbles); page 2 parison defects (die lines, melt fracture, streaks, bubbles, curl, sag)"
+  url: "https://teknorapex.com/content/dam/teknorapex/en-us/pdf/processing-guides/Teknor_Color_Extrusion_Blow_Molding_Trouble_Shooting_Guide_.pdf"
+  quality: manufacturer
+astm_d5151:
+  cite: "ASTM International. ASTM D5151-19, Standard Test Method for Detection of Holes in Medical Gloves."
+  locator: "Scope 1.1-1.3 and Significance and Use 3.1: water-leak detection of holes that compromise the glove"
+  url: "https://store.astm.org/d5151-19.html"
+  quality: standard
+learnbin_latex_dipping:
+  cite: "Madubhashini, S. Latex Dipping Process - Manufacturing Thin-Film Latex Products. LearnBin, 10 January 2022 (updated 31 October 2025)."
+  locator: "Section on defects in dipped articles: pinholes, webbing, mud cracking, black spots"
+  url: "https://learnbin.net/latex-dipping-process"
+  quality: secondary
+fictiv_insert:
+  cite: "Fictiv. Insert Molding: A Complete Guide to Integrated Part Injection Molding (web article), accessed 2026-12-04."
+  locator: "Design and process considerations: insert shifting under injection pressure, clearance to prevent cracking, poor adhesion/delamination, voids from uneven wall thickness"
+  url: "https://www.fictiv.com/articles/insert-molding-guide"
+  quality: secondary

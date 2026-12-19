@@ -1,0 +1,94 @@
+{
+ "data": "lora_data/visa",
+ "crops": 831,
+ "steps": 1000,
+ "rank": 16,
+ "lr": 0.0001,
+ "size": 1024,
+ "accum": 4,
+ "mask_weight": 3.0,
+ "caption_dropout": 0.1,
+ "model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+ "loss": [
+  {
+   "step": 50,
+   "loss": 0.02025
+  },
+  {
+   "step": 100,
+   "loss": 0.02302
+  },
+  {
+   "step": 150,
+   "loss": 0.02532
+  },
+  {
+   "step": 200,
+   "loss": 0.01656
+  },
+  {
+   "step": 250,
+   "loss": 0.01887
+  },
+  {
+   "step": 300,
+   "loss": 0.02248
+  },
+  {
+   "step": 350,
+   "loss": 0.01451
+  },
+  {
+   "step": 400,
+   "loss": 0.01909
+  },
+  {
+   "step": 450,
+   "loss": 0.01807
+  },
+  {
+   "step": 500,
+   "loss": 0.0217
+  },
+  {
+   "step": 550,
+   "loss": 0.02005
+  },
+  {
+   "step": 600,
+   "loss": 0.01706
+  },
+  {
+   "step": 650,
+   "loss": 0.01881
+  },
+  {
+   "step": 700,
+   "loss": 0.01968
+  },
+  {
+   "step": 750,
+   "loss": 0.01926
+  },
+  {
+   "step": 800,
+   "loss": 0.01977
+  },
+  {
+   "step": 850,
+   "loss": 0.01635
+  },
+  {
+   "step": 900,
+   "loss": 0.01927
+  },
+  {
+   "step": 950,
+   "loss": 0.02064
+  },
+  {
+   "step": 1000,
+   "loss": 0.01863
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+- id: fam.extr.die_lines
+  process: [polymer extrusion, cable insulation extrusion, co-extrusion]
+  mode: die lines (lines in extrusion direction)
+  synonyms: [die lines, lines in extrusion direction, machine-direction lines, scratches]
+  feature_type: [surface, insulation]
+  mechanism: Nicks on the die or tip exit edges, die drool or build-up, low melt or die temperature, or moisture drag continuous or broken lines into the surface as it leaves the die.
+  visual_descriptors: straight thin lines or grooves running lengthwise along the extrudate surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [pipes, tubes, profiles, sheet, cable sheaths]
+  source: {key: entec_extrusion, locator: "p. 6 'Lines in Extrusion Direction': damage to die exit edges, die drool, low melt/die temperature, short land, moisture"}
+- id: fam.extr.melt_fracture
+  process: [polymer extrusion, cable insulation extrusion, co-extrusion]
+  mode: melt fracture / sharkskin
+  synonyms: [sharkskin, orange peel, melt fracture, alligatoring]
+  feature_type: [surface, insulation]
+  mechanism: Shear stress in the die above the material's critical value makes the elastic melt tear or fold at the die wall.
+  visual_descriptors: matt, rough, rippled or orange-peel surface, sometimes with fine regular ridges across the flow direction
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [tubes, profiles, film, wire insulation]
+  source: {key: entec_extrusion, locator: "p. 4 'Orange Peel / Shark Skin': melt fracture, exceeding critical shear stress of material"}
+- id: fam.extr.gels
+  process: [polymer extrusion, cable insulation extrusion, co-extrusion]
+  mode: gels (unmelts)
+  synonyms: [gels, unmelts, fish eyes, lumps]
+  feature_type: [surface, insulation]
+  mechanism: Resin not fully melted at low heat or shear (clear gels), polymer degraded by excess heat or shear (black gels), or contamination appear as discrete lumps in the extrudate.
+  visual_descriptors: small clear or dark lumps or bumps in the surface or body, often with a lens-like halo in film or sheet
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [film, sheet, tubing, cable insulation]
+  source: {key: entec_extrusion, locator: "p. 5 'Gels': unmelts (clear), degraded gels (black), contamination"}
+- id: fam.extr.dark_specks
+  process: [polymer extrusion, cable insulation extrusion, co-extrusion, food extrusion]
+  mode: dark specks / discoloration
+  synonyms: [black specks, dark streaks, discoloration, burnt particles]
+  feature_type: [surface, insulation]
+  mechanism: Contaminated raw material, residue hung up in dead spots of the barrel or die, or thermal degradation of the material produce dark particles or streaks.
+  visual_descriptors: small black or brown specks, or dark streaks or colour shifts, in or on the extrudate
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [profiles, sheet, tubing, cable insulation]
+  source: {key: entec_extrusion, locator: "p. 4 'Dark Specks, Dark Streaks, Discoloration': contamination, machine contamination, thermal degradation"}
+- id: fam.extr.bubbles
+  process: [polymer extrusion, cable insulation extrusion, co-extrusion]
+  mode: bubbles, dimples and pits
+  synonyms: [bubbles, voids, dimples, pits, blisters]
+  feature_type: [surface, insulation]
+  mechanism: Moisture, entrapped air or volatiles, too hot a feed section or low back pressure leave gas in the melt that forms bubbles or surface pits.
+  visual_descriptors: round bubbles in the wall, or small dimples and pits in the surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [pipes, tubes, profiles, sheet]
+  source: {key: entec_extrusion, locator: "p. 3 'Dimples / Bubbles / Pits': moisture, entrapped air or gases, high melt temperature, contamination"}
+- id: fam.extr.surging
+  process: [polymer extrusion, cable insulation extrusion, co-extrusion, food extrusion]
+  mode: surging (periodic size variation)
+  synonyms: [surging, pulsation, dimensional variation along length]
+  feature_type: [whole, insulation]
+  mechanism: Output that varies with time (starved or inconsistent feed, high output, cold die, low back pressure) makes the cross-section grow and shrink along the length.
+  visual_descriptors: width or diameter of the extrudate swelling and narrowing at a repeating interval along its length
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: period
+  examples: [tubes, profiles, rod, extruded snacks]
+  source: {key: entec_extrusion, locator: "p. 5 'Surging': output too high, die too cold, feed section too hot, starving screw"}
+- id: fam.extr.surface_streaks
+  process: [polymer extrusion, cable insulation extrusion, co-extrusion]
+  mode: surface streaks
+  synonyms: [streaks, swirls, flow marks]
+  feature_type: [surface]
+  mechanism: Moisture, contamination in the die, excessive output or flow hesitation in the die and adapter mark the surface with streaks or swirls.
+  visual_descriptors: elongated lighter or darker streaks, or swirling flow patterns, on the surface
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: line
+  examples: [profiles, sheet, tubing]
+  source: {key: entec_extrusion, locator: "p. 3 'Surface Streaks' and p. 4 'Swirls on Surface / Flow Marks'"}
+- id: fam.extr.lumpy
+  process: [polymer extrusion, co-extrusion]
+  mode: lumpy extrudate
+  synonyms: [lumpy extrudate, poor mixing, unmixed regrind]
+  feature_type: [surface, whole]
+  mechanism: Too low melt temperature or poorly mixed material and regrind leave the extrudate uneven.
+  visual_descriptors: bumpy, uneven surface with irregular lumps along the extrudate
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [profiles, rod, tubing]
+  source: {key: entec_extrusion, locator: "p. 3 'Lumpy Extrudate'"}
+- id: fam.extr.die_swell
+  process: [polymer extrusion, cable insulation extrusion, co-extrusion]
+  mode: excessive die swell
+  synonyms: [die swell, extrudate swell, oversize]
+  feature_type: [whole]
+  mechanism: Excessive shear through the die orients the melt, which recoils on exit and grows larger than the die opening.
+  visual_descriptors: extrudate cross-section or wall larger or more rounded than the nominal profile
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: width
+  examples: [profiles, tubes, rod]
+  source: {key: entec_extrusion, locator: "p. 6 'Die Swell': excessive shear through die causes orientation and recoil"}
+- id: fam.extr.warpage
+  process: [polymer extrusion, co-extrusion]
+  mode: warpage / bow
+  synonyms: [warp, bow, camber, twist]
+  feature_type: [whole]
+  mechanism: Unbalanced die flow or uneven cooling on one side leave stresses that bend the extrudate.
+  visual_descriptors: extrudate curved or twisted along its length instead of straight
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [profiles, sheet, tubes]
+  source: {key: entec_extrusion, locator: "p. 6 'Warpage': uneven flow, uneven cooling"}
+- id: fam.extr.layer_nonuniformity
+  process: [co-extrusion]
+  mode: layer non-uniformity
+  synonyms: [non-uniform layer distribution, encapsulation, layer ratio error]
+  feature_type: [whole]
+  mechanism: A viscosity mismatch between layers or poor die design lets the lower-viscosity layer flow to the edges and encapsulate the other, so layer thicknesses vary across the width.
+  visual_descriptors: nothing visible from above on opaque products; at most edge zones of different colour or clarity
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "layer thickness measurement across the width (cross-section)", measures: "layer distribution", source: {key: spe_coex_1995, locator: "'Steady State Instability': film does not have a uniform distribution of the layers"}}
+  examples: [multilayer film, multilayer sheet, multilayer tubing]
+  source: {key: spe_coex_1995, locator: "'Steady State Instability' section: viscosity mismatch, encapsulation, flat dies"}
+- id: fam.extr.interfacial_instability
+  process: [co-extrusion]
+  mode: interfacial instability (zig-zag, wave)
+  synonyms: [interfacial instability, zig-zag instability, wave instability, interfacial waviness]
+  feature_type: [surface, whole]
+  mechanism: Elastic flow instability in high-shear regions folds or waves the interface between layers, giving a small periodic thickness variation.
+  visual_descriptors: wavy or chevron-like optical pattern across clear or translucent multilayer product
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [multilayer film, multilayer sheet]
+  source: {key: spe_coex_1995, locator: "'Elastic Flow Instabilities': folds or waves at an interface, small periodic thickness variation; zig-zag and wave types"}
+- id: fam.extr.eccentricity
+  process: [cable insulation extrusion]
+  mode: insulation eccentricity / thickness out of tolerance
+  synonyms: [eccentricity, non-concentric insulation, thin insulation, insulation thickness]
+  feature_type: [insulation]
+  mechanism: Off-centre conductor in the crosshead or wrong draw-down puts the insulation thinner on one side or below minimum thickness.
+  visual_descriptors: not seen from the outside of the finished cable; visible only on a cross-section as a wall thicker on one side
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "cross-section measurement of insulation dimensions", measures: "insulation thickness and eccentricity", source: {key: neetrac_cable_qa, locator: "Slide 3: 'Insulation dimensions & eccentricity' measured; slide 9: eccentricity near limit"}}
+  examples: [power cables, building wire, cable cores]
+  source: {key: neetrac_cable_qa, locator: "Slides 7 and 9: insulation thickness and eccentricity among most frequent issues"}
+- id: fam.extr.insulation_fault
+  process: [cable insulation extrusion]
+  mode: insulation fault (pinhole, thin spot)
+  synonyms: [spark fault, pinhole, insulation defect, sheath fault]
+  feature_type: [insulation]
+  mechanism: Local gaps or thin points in the extruded insulation or sheath leave the conductor insufficiently covered.
+  visual_descriptors: usually invisible; occasionally a tiny hole or bare spot on the insulation surface
+  render_class: not_visual
+  detectability: not_visual
+  shape: spot
+  check_with: {method: "in-line spark test: cable passed through an electrode at test voltage", measures: "insulation and sheath faults", source: {key: iec_62230, locator: "Clause 1 Scope and Clause 3 Procedure"}}
+  examples: [insulated wire, cable cores, sheathed cables]
+  source: {key: iec_62230, locator: "Clause 1 Scope: detection of defects in insulation or sheathing layers"}
+- id: fam.extr.insulation_contamination
+  process: [cable insulation extrusion]
+  mode: insulation contamination and shield defects
+  synonyms: [contaminants, semicon pickoff, conductor shield void, shield protrusion]
+  feature_type: [insulation]
+  mechanism: Foreign particles in the insulation compound and voids or irregularities at the semiconducting shield interfaces are built into the extruded wall.
+  visual_descriptors: not visible from outside the cable; seen in thin slices as specks, voids or bumps at the shield interface
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "laboratory sample examination of insulation and shield layers", measures: "contaminants, conductor shield voids and defects, semicon pickoff", source: {key: neetrac_cable_qa, locator: "Slides 7-8: insulation contamination, semicon pickoff, conductor shield void"}}
+  examples: [medium-voltage power cables]
+  source: {key: neetrac_cable_qa, locator: "Slides 7-8 'Doesn't Meet Specification': insulation contamination, conductor shield defects and voids"}
+- id: fam.extr.low_expansion
+  process: [food extrusion]
+  materials: [food]
+  mode: low or uneven expansion
+  synonyms: [poor expansion, under-puffing, dense pieces, collapsed pieces]
+  feature_type: [whole]
+  mechanism: Feed moisture, barrel temperature or fibre-rich recipes that limit starch gelatinization and make gas cells burst early reduce puffing at the die exit.
+  visual_descriptors: pieces smaller, denser and less puffed than nominal, sometimes varying in size from piece to piece
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: width
+  examples: [puffed snacks, breakfast cereals, extruded crisps]
+  source: {key: tyl_2021_bran_snacks, locator: "Section 4.1 Impact on Expansion and Texture: bran restricts expansion, premature bursting of gas cells"}
+- id: fam.extr.shape_cutting
+  process: [food extrusion]
+  materials: [food]
+  mode: shape and cutting defects
+  synonyms: [misshapen pieces, irregular shape, poor cut, tails]
+  feature_type: [whole, edge]
+  mechanism: Poor moisture management and process design give extrudate that does not hold the die shape or cut cleanly at the die face.
+  visual_descriptors: pieces with irregular outline, ragged or drawn-out cut ends, or wrong length
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [extruded snacks, pasta shapes, pet food kibble, cereals]
+  source: {key: ingredion_snacks, locator: "'Defects in shape and cutting ability': poor moisture management and process design"}
+- id: fam.extr.sticking
+  process: [food extrusion]
+  materials: [food]
+  mode: stickiness / pieces stuck together
+  synonyms: [stickiness, clumping, doubles, agglomerates]
+  feature_type: [arrangement, whole]
+  mechanism: Excess moisture or starch degraded by high shear temperature makes the hot extrudate sticky so pieces adhere.
+  visual_descriptors: two or more pieces joined together, or clumps of pieces, among otherwise separate pieces
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [extruded snacks, cereals, pasta]
+  source: {key: ingredion_snacks, locator: "'Stickiness after extrusion': excessive moisture or starch degradation due to excessive shear temperatures"}
+- id: fam.extr.colour
+  process: [food extrusion]
+  materials: [food]
+  mode: browning / colour variation
+  synonyms: [over-browning, dark colour, colour loss, uneven colour]
+  feature_type: [surface]
+  mechanism: Higher barrel temperature and pressure drive browning reactions and starch breakdown, changing extrudate colour.
+  visual_descriptors: pieces darker or lighter than nominal, or uneven colour between pieces
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [extruded snacks, cereals, crispbreads]
+  source: {key: ali_2024_extruded_snack, locator: "Sensory properties section: browning reactions at higher barrel temperature; colour and visual appearance affected"}
+- id: fam.extr.surface_cracks_food
+  process: [food extrusion]
+  materials: [food]
+  mode: surface cracks on extrudates
+  synonyms: [cracks, surface fissures, checking]
+  feature_type: [surface]
+  mechanism: Expansion and setting at the die exit leave cracks in the surface of puffed extrudates.
+  visual_descriptors: fine cracks or fissures across the outer skin of the piece
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [puffed snacks, extruded cereals]
+  source: {key: tyl_2021_bran_snacks, locator: "Section 4.3: surfaces of extruded products described as containing cracks, which amplify oxidation"}

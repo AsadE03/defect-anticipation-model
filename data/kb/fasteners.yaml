@@ -1,0 +1,208 @@
+# Fasteners: wire stock, cold heading, thread rolling, heat treatment, bulk handling, and stamped nuts.
+# Discontinuity types follow ASTM F788-20 (whose metric limits ASTM states are essentially identical to ISO 6157-1)
+# and ISO 6157-2 for nuts. Clause-level wording must be checked against the full standards before the freeze.
+- id: fast.seam
+  process: [wire drawing, cold heading]
+  mode: seam
+  synonyms: [longitudinal seam]
+  feature_type: [shank, thread, head]
+  mechanism: a narrow, straight or smoothly curved line discontinuity running lengthwise, inherent in the raw wire and carried into the part
+  visual_descriptors: thin straight line running along the length of the shank or across the thread
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "magnetic particle inspection of the part surface", measures: "longitudinal surface seams on the shank and thread", source: {key: astm_e1444, locator: "Scope: detection of surface and near-surface discontinuities in ferromagnetic material"}}
+  source: {key: astm_f788, locator: "Abstract, discontinuity type: seam"}
+- id: fast.forging_crack
+  process: [cold heading]
+  mode: forging crack
+  synonyms: [head crack, upset crack]
+  feature_type: [head, head periphery]
+  mechanism: the material is upset beyond its ductility while the head is formed
+  visual_descriptors: short open crack on the rim or top of the head
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: iso_6157_1, locator: "Discontinuity type: forging cracks (check clause)"}
+- id: fast.burst
+  process: [cold heading]
+  mode: burst
+  synonyms: [forging burst, shear burst]
+  feature_type: [head, head periphery]
+  mechanism: an open break in the metal on the head periphery during heading
+  visual_descriptors: ragged open break on the edge of the head
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: astm_f788, locator: "Abstract, discontinuity type: burst"}
+- id: fast.fold
+  process: [cold heading]
+  mode: fold
+  synonyms: [head fold]
+  feature_type: [neck, head underside]
+  mechanism: metal folds over on itself during upsetting, typically at the transition from shank to head
+  visual_descriptors: thin curved fold line at the junction of head and shank
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "magnetic particle inspection of the part surface", measures: "folds at the head-to-shank junction", source: {key: astm_e1444, locator: "Scope: detection of surface and near-surface discontinuities in ferromagnetic material"}}
+  source: {key: astm_f788, locator: "Abstract, discontinuity type: fold"}
+- id: fast.void
+  process: [cold heading]
+  mode: void
+  synonyms: [unfilled head, incomplete fill]
+  feature_type: [head, drive recess]
+  mechanism: a shallow pocket or hollow where metal did not fill the die during heading
+  visual_descriptors: shallow pocket or unfilled corner on the head or around the recess
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: astm_f788, locator: "Abstract, discontinuity type: void"}
+- id: fast.tool_marks
+  process: [cold heading, thread rolling]
+  mode: tool marks
+  synonyms: [die marks]
+  feature_type: [shank, head, thread]
+  mechanism: longitudinal or circumferential lines of shallow depth from the movement of tooling against the part
+  visual_descriptors: shallow parallel lines along the shank or around the head
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: astm_f788, locator: "Abstract, discontinuity type: tool marks"}
+- id: fast.thread_lap
+  process: [thread rolling]
+  mode: thread lap
+  synonyms: [thread fold, lap on thread]
+  feature_type: [thread, thread crest, thread flank]
+  mechanism: metal folds over during rolling, usually from blank size or die timing problems
+  visual_descriptors: thin fold line on the thread crest or flank, sometimes running round the thread
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: astm_f788, locator: "Abstract, discontinuity type: thread lap"}
+- id: fast.concave_crest
+  process: [thread rolling]
+  mode: incomplete or concave thread crest
+  synonyms: [unfilled thread]
+  feature_type: [thread crest]
+  mechanism: the thread crest is not fully formed when the blank is too small or the thread rolled too deep
+  visual_descriptors: flat or dished thread tops, thread profile not sharp
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: cjwinter_rolling, locator: "Crest problems"}
+- id: fast.scuffed_crest
+  process: [thread rolling]
+  mode: scuffed thread crest
+  synonyms: [torn crest]
+  feature_type: [thread crest]
+  mechanism: material buildup in the dies or too high a feed rate scuffs the thread crests
+  visual_descriptors: rough torn surface on the tops of the threads
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: cjwinter_rolling, locator: "Scuffed crests"}
+- id: fast.slivers
+  process: [thread rolling]
+  mode: slivers and flakes on thread
+  synonyms: [flakes]
+  feature_type: [thread]
+  mechanism: chips from other operations are rolled into the thread surface between dies and work
+  visual_descriptors: thin metal flake pressed into the thread surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: cjwinter_rolling, locator: "Slivers and flakes"}
+- id: fast.quench_crack
+  process: [heat treatment]
+  mode: quench crack
+  synonyms: [heat treatment crack]
+  feature_type: [head, neck, thread root]
+  mechanism: thermal stress during quenching cracks the part, usually at changes of section
+  visual_descriptors: fine, often jagged crack at the head-to-shank fillet or thread root
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "magnetic particle inspection of the part surface", measures: "quench cracks at fillets and thread roots", source: {key: astm_e1444, locator: "Scope: detection of surface and near-surface discontinuities in ferromagnetic material"}}
+  source: {key: iso_6157_1, locator: "Discontinuity type: quench cracks (check clause)"}
+- id: fast.decarburisation
+  process: [heat treatment]
+  mode: decarburisation or wrong hardness
+  synonyms: [soft surface, out-of-specification hardness]
+  feature_type: [whole part]
+  mechanism: furnace atmosphere or temperature errors change surface carbon or hardness
+  visual_descriptors: no visible mark
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "hardness traverse on a sectioned sample", measures: "surface hardness against core hardness (decarburised depth)", source: {key: iso_898_1, locator: "Decarburization test (hardness method)"}}
+  source: {key: iso_6157_1, locator: "Not a surface discontinuity; listed for routing to hardness testing"}
+- id: fast.gouge_nick
+  process: [bulk handling]
+  mode: gouge or nick
+  synonyms: [handling damage, dent, scratch from handling]
+  feature_type: [head, shank, thread]
+  mechanism: indentations or marks from parts striking each other or equipment during bulk handling and feeding
+  visual_descriptors: small dent or short scratch on the head, shank or thread
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: astm_f788, locator: "Abstract, discontinuity type: gouge and nick"}
+- id: fast.misorientation
+  process: [vibratory bowl feeding, bulk handling]
+  mode: part presented in the wrong orientation
+  synonyms: [upside down part, flipped part]
+  feature_type: [whole part]
+  mechanism: worn feeder tooling or changed vibration lets misoriented parts pass the reject gates
+  visual_descriptors: part lying upside down or reversed compared with the correct presentation
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: angle
+  source: {key: rna_feeder, locator: "Worn tooling and amplitude changes let misoriented parts pass"}
+- id: nut.discontinuities
+  process: [nut forming]
+  mode: crack or burst on nut
+  synonyms: [nut crack]
+  feature_type: [nut face, nut corner, bore]
+  mechanism: cracks and bursts from forming the nut, as classified for nuts in ISO 6157-2
+  visual_descriptors: short crack or open break on a face or corner of the nut
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: iso_6157_2, locator: "Discontinuity types for nuts (check clause)"}
+- id: stamp.burr
+  process: [stamping, blanking]
+  mode: burr
+  synonyms: [edge burr, rough edge]
+  feature_type: [edge, prong, hole edge]
+  mechanism: worn or dull cutting edges and wrong clearance leave a raised rough edge after shearing
+  visual_descriptors: raised rough metal lip along a cut edge
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: fabricator_stamping, locator: "Burrs from shearing"}
+- id: stamp.split
+  process: [stamping, bending]
+  mode: split or crack at bend
+  synonyms: [edge crack, bend crack]
+  feature_type: [prong, bend, flange]
+  mechanism: the sheet is stretched beyond its formability and tears at the bend or edge
+  visual_descriptors: crack opening on the outside of a bent tab or prong
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: fabricator_stamping, locator: "Splits and cracks"}
+- id: stamp.bent_feature
+  process: [stamping, bending]
+  mode: bent or deformed prong
+  synonyms: [springback, bent tab]
+  feature_type: [prong, tab, flange]
+  mechanism: springback after bending or impact in handling leaves a formed feature at the wrong angle
+  visual_descriptors: one prong or tab bent out of line with the others
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: angle
+  source: {key: fabricator_stamping, locator: "Springback in bending"}

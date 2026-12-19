@@ -1,0 +1,87 @@
+# One-line glosses of the VisA defect labels, written from the label names and one masked example photo per label,
+# fixed before scoring. Used only for automatic screening; the reported measure is human adjudication. "part" is the
+# card part the label refers to (null where it is outside the product, such as packaging). The label 'other'
+# (one or two photos per product) is not scored.
+candle:
+  chunk of wax missing: {gloss: a piece of wax missing from the candle top leaving a pit, part: candle top}
+  damaged corner of packaging: {gloss: a damaged corner of the tray holding the candles, part: null}
+  different colour spot: {gloss: a small spot of a different colour on the wax top, part: candle top}
+  extra wax in candle: {gloss: a raised lump of extra wax on the candle top, part: candle top}
+  foreign particals on candle: {gloss: small foreign particles or debris on the wax top, part: candle top}
+  wax melded out of the candle: {gloss: wax melted and run out over the edge of the candle, part: candle rim}
+  weird candle wick: {gloss: the wick bent, too long or out of place, part: wick}
+capsules:
+  bubble: {gloss: an air bubble inside the soft capsule, part: capsule shell}
+  discolor: {gloss: a soft capsule with a patch of different colour, part: capsule shell}
+  leak: {gloss: fill leaking out of a soft capsule, part: sealing edge}
+  misshape: {gloss: a soft capsule deformed out of its oval shape, part: capsule shell}
+  scratch: {gloss: a scratch on the surface of a soft capsule, part: capsule shell}
+cashew:
+  burnt: {gloss: a burnt dark brown patch on the cashew kernel, part: kernel surface}
+  corner or edge breakage: {gloss: a piece broken off the edge or end of the kernel, part: kernel outline}
+  different colour spot: {gloss: a dark spot of a different colour on the kernel, part: kernel surface}
+  middle breakage: {gloss: a piece broken out of the middle of the kernel, part: kernel surface}
+  same colour spot: {gloss: a faint spot of similar colour on the kernel, part: kernel surface}
+  small holes: {gloss: a small hole in the kernel such as an insect bore hole, part: kernel surface}
+  small scratches: {gloss: a thin scratch on the kernel surface, part: kernel surface}
+  stuck together: {gloss: two kernels stuck together, part: pieces in contact}
+chewinggum:
+  chunk of gum missing: {gloss: a chunk missing from the edge of the gum piece, part: gum edge}
+  corner missing: {gloss: a corner broken off the gum piece, part: corner}
+  scratches: {gloss: thin scratches on the coated gum surface, part: gum surface}
+  similar colour spot: {gloss: a faint spot of similar colour on the gum surface, part: gum surface}
+  small cracks: {gloss: small cracks in the gum coating, part: gum surface}
+fryum:
+  burnt: {gloss: a burnt dark patch on the fried snack, part: fryum surface}
+  corner or edge breakage: {gloss: a piece broken off the rim of the wheel-shaped snack, part: fryum outline}
+  different colour spot: {gloss: a dark spot of a different colour on the snack, part: fryum surface}
+  fryum stuck together: {gloss: two snack pieces stuck together, part: pieces in contact}
+  middle breakage: {gloss: a spoke or the middle of the snack broken, part: spokes}
+  similar colour spot: {gloss: a faint spot of similar colour on the snack, part: fryum surface}
+  small scratches: {gloss: a thin scratch on the snack surface, part: fryum surface}
+macaroni1:
+  chip around edge and corner: {gloss: a chip broken out of the edge or end of a macaroni piece, part: pasta outline}
+  different colour spot: {gloss: a dark spot of a different colour on the pasta, part: pasta surface}
+  middle breakage: {gloss: a macaroni piece broken across the middle, part: pasta surface}
+  similar colour spot: {gloss: a faint spot of similar colour on the pasta, part: pasta surface}
+  small cracks: {gloss: small cracks in the dried pasta, part: pasta surface}
+  small scratches: {gloss: a thin scratch on the pasta surface, part: pasta surface}
+macaroni2:
+  breakage down the middle: {gloss: a macaroni piece broken across the middle, part: pasta surface}
+  color spot similar to the object: {gloss: a faint spot of similar colour on the pasta, part: pasta surface}
+  different color spot: {gloss: a dark spot of a different colour on the pasta, part: pasta surface}
+  small chip around edge: {gloss: a small chip broken out of the edge of a macaroni piece, part: pasta outline}
+  small cracks: {gloss: small cracks in the dried pasta, part: pasta surface}
+  small scratches: {gloss: a thin scratch on the pasta surface, part: pasta surface}
+pcb1:
+  bent: {gloss: a header pin bent out of line, part: pin header}
+  melt: {gloss: melted solder or plastic blob at the header joints, part: solder joint}
+  missing: {gloss: a component such as a transducer missing from the board, part: component placement}
+  scratch: {gloss: a scratch on the board surface or solder mask, part: board surface}
+pcb2:
+  bent: {gloss: a header pin bent out of line, part: pin header}
+  melt: {gloss: melted solder or plastic blob at the joints, part: solder joint}
+  missing: {gloss: a component missing from the board, part: component placement}
+  scratch: {gloss: a scratch on the board surface or solder mask, part: board surface}
+pcb3:
+  bent: {gloss: a header pin or LED lead bent out of line, part: pin header}
+  melt: {gloss: melted solder or plastic blob at the joints, part: solder joint}
+  missing: {gloss: a component missing from the board, part: component placement}
+  scratch: {gloss: a scratch on the board surface or solder mask, part: board surface}
+pcb4:
+  burnt: {gloss: a burnt black patch on the board or a component, part: board surface}
+  damage: {gloss: pads or parts torn or damaged on the board, part: board surface}
+  dirt: {gloss: dirt or residue on the board, part: board surface}
+  extra: {gloss: an extra blob or foreign object on the board, part: board surface}
+  missing: {gloss: a component missing from its pads, part: component placement}
+  scratch: {gloss: a scratch on the board surface or solder mask, part: board surface}
+  wrong place: {gloss: a component placed in the wrong position on its pads, part: component placement}
+pipe_fryum:
+  burnt: {gloss: a burnt dark patch on the tube-shaped snack, part: fryum surface}
+  corner and edge breakage: {gloss: a piece broken off the edge or end of the snack, part: fryum outline}
+  different colour spot: {gloss: a dark spot of a different colour on the snack, part: fryum surface}
+  middle breakage: {gloss: a piece broken out of the middle of the snack, part: fryum surface}
+  similar colour spot: {gloss: a faint spot of similar colour on the snack, part: fryum surface}
+  small cracks: {gloss: small cracks in the snack surface, part: fryum surface}
+  small scratches: {gloss: a thin scratch on the snack surface, part: fryum surface}
+  stuck together: {gloss: two snack pieces stuck together, part: pieces in contact}

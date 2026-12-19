@@ -1,0 +1,251 @@
+- id: fam.print.incomplete_print
+  process: [pad printing, inkjet printing]
+  mode: incomplete or missing print
+  synonyms: [partial transfer, missing characters, dropouts, skips, poor ink transfer, missing lines]
+  feature_type: [marking, surface]
+  mechanism: The pad fails to pick up or release all the ink (ink too thick or dried in the cliche, shallow or worn cliche, worn pad, trapped air) or clogged inkjet nozzles drop dots, so part of the image never reaches the part.
+  visual_descriptors: Characters, strokes or areas of the mark missing or broken, leaving gaps where bare substrate shows through.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [moulded plastic housings, tablets and capsules, electronic component bodies, caps and closures, keypads]
+  source: {key: coates_pad_ts, locator: "Problem - pad does not release ink / or only partially; Problem - pad does not pick up ink / or only partially"}
+- id: fam.print.smear
+  process: [pad printing, inkjet printing]
+  mode: smeared or smudged print
+  synonyms: [smudge, ink smear, bleeding, blurred print]
+  feature_type: [marking, surface]
+  mechanism: A worn doctor ring smears rather than shears ink off the cliche, or ink that is too thin or still wet is wiped by contact before it dries.
+  visual_descriptors: Mark with streaked, dragged or fuzzy edges and ink tails or haze extending beyond the intended characters.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [printed plastic parts, coded packaging, tablets, cable sheaths]
+  source: {key: plasticsdec_2019, locator: "'The machine isn't doctoring the cliches': doctor ring worn flat (~0.25 mm) smears ink instead of shearing it"}
+- id: fam.print.poor_adhesion
+  process: [pad printing, inkjet printing]
+  mode: poor ink adhesion
+  synonyms: [ink rub-off, flaking, peeling print, delamination of print]
+  feature_type: [marking]
+  mechanism: Low substrate surface energy, contamination (grease, sweat, mould release), wrong ink system or insufficient hardener or cure leave the ink weakly bonded so it later rubs or flakes off.
+  visual_descriptors: Freshly printed mark usually looks normal; after handling it shows scuffed, flaked or missing patches of ink.
+  render_class: not_visual
+  detectability: not_visual
+  shape: marking
+  check_with: {method: "rub or abrasion test of the printed mark (Sutherland rub tester) or tape adhesion test", measures: "ink loss after a set number of rub strokes", source: {key: astm_d5264, locator: "1.1 determining abrasion resistance of printed materials"}}
+  examples: [polyolefin closures, glassware, metal parts, printed labels]
+  source: {key: coates_pad_ts, locator: "Problem - insufficient adhesion of ink on substrate (wrong ink system, hardener, surface contaminated, ineffective pre-/post-treatment)"}
+- id: fam.print.ghosting
+  process: [pad printing]
+  mode: ghosting
+  synonyms: [shadowing, double image, ghost print]
+  feature_type: [marking]
+  mechanism: Incomplete ink release from the pad, poor pad cleaning between prints or poor doctoring of bold artwork leaves residual ink that prints as a faint second image.
+  visual_descriptors: Faint offset copy or shadow of the mark next to or around the main print, most often around bold logos.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [promotional items, moulded housings, caps]
+  source: {key: bis_pad, locator: "Ghosting (shadowing): faint secondary prints or shadows around the main image"}
+- id: fam.print.uneven_fill
+  process: [pad printing, inkjet printing]
+  mode: uneven or voided solid areas
+  synonyms: [pinholes, mottling, patchy print, voids in solids]
+  feature_type: [marking]
+  mechanism: Too shallow a cliche for large motifs, rough or contaminated substrate, worn or soft pad or the doctor blade pulling ink out of the image leave solid areas unevenly inked.
+  visual_descriptors: Solid printed areas show pinholes, light patches or mottled density instead of uniform ink coverage.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [logos on moulded parts, printed electronic component bodies, tablets]
+  source: {key: coates_pad_ts, locator: "Problem - full images are not printed evenly"}
+- id: fam.print.ink_splash
+  process: [pad printing, inkjet printing]
+  mode: ink splashes and stray dots
+  synonyms: [ink spatter, satellites, stray ink, splatter]
+  feature_type: [surface, marking]
+  mechanism: Pad or printhead throws ink outside the image (pad stroke too fast, thin ink, wrong drop break-off) leaving stray deposits.
+  visual_descriptors: Small isolated ink dots or splashes on the substrate near or away from the mark.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [printed plastic parts, coded containers, tablets]
+  source: {key: coates_pad_ts, locator: "Problem - ink splashes on substrate (speed of pad stroke too fast)"}
+- id: fam.print.colour_opacity
+  process: [pad printing, inkjet printing]
+  mode: wrong colour or low opacity
+  synonyms: [colour mismatch, shade deviation, see-through print, weak print density]
+  feature_type: [marking]
+  mechanism: Over-thinned or too transparent ink, or an ink film that is too thin, gives a colour that differs from the master or lets the substrate show through.
+  visual_descriptors: Mark is the wrong shade or looks pale and translucent against the substrate compared with a good part.
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: marking
+  examples: [branded housings, coloured tablets, keypads, closures]
+  source: {key: coates_pad_ts, locator: "Problem - printed colour does not match repro copy; Problem - insufficient opacity of ink (too thin, colour too transparent)"}
+- id: fam.print.distortion
+  process: [pad printing, inkjet printing]
+  mode: distorted image
+  synonyms: [image distortion, deformed characters, ink spread, feathering]
+  feature_type: [marking]
+  mechanism: Too flat or too soft a pad deforms the image on curved parts, and low-viscosity inkjet ink flows along poorly wetting surfaces before it sets.
+  visual_descriptors: Characters stretched, warped or spread with poorly defined contours compared with the artwork.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [curved moulded parts, tablets, capsules, bottles]
+  source: {key: screen_us10123942, locator: "Background: printed letters are distorted as a result of the ink flowing along tablet surfaces due to poor adhesion"}
+- id: fam.print.misplaced_mark
+  process: [pad printing, inkjet printing, laser marking]
+  mode: misplaced or skewed mark
+  synonyms: [misregistration, off-centre print, mark position error, overlap of edge or quiet zone]
+  feature_type: [marking]
+  mechanism: Parts shift or sit wrongly in the fixture or printhead alignment drifts, so the mark lands off target, rotated, over an edge or into the code quiet zone.
+  visual_descriptors: Mark offset, rotated or partly running off the intended area or over an edge relative to part features.
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  examples: [laser-marked metal parts, coded components, printed tablets, closures]
+  source: {key: keyence_faint, locator: "Part movement: parts that shift can be marked off-target, overlap an edge, or cut into the quiet zone"}
+- id: fam.print.cij_drop_errors
+  process: [inkjet printing]
+  mode: poorly formed inkjet characters
+  synonyms: [phase errors, missing drops, broken dot matrix, splattered dots, misaligned drops]
+  feature_type: [marking]
+  mechanism: Misaligned printhead, wrong ink pressure or viscosity and a drifting drop break-off point give irregular, missing or splattered drops.
+  visual_descriptors: Dot-matrix characters with uneven dot spacing, missing or doubled dots and ragged lines, hard to read.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [date-coded packaging, cable sheaths, coded bottles and cans]
+  source: {key: domino_pq, locator: "A misaligned print head can cause phase errors, incorrect breakups and missing drops; incorrect ink pressure"}
+- id: fam.print.wrong_content
+  process: [pad printing, inkjet printing, laser marking]
+  mode: wrong or missing code content
+  synonyms: [wrong lot number, wrong date code, coding error, mislabelled mark]
+  feature_type: [marking]
+  mechanism: Manual code entry or switching between printers with different settings puts the wrong lot, date or text on otherwise well-formed marks.
+  visual_descriptors: Mark looks clean and legible but its text or data does not match what should be printed.
+  render_class: not_visual
+  detectability: not_visual
+  shape: marking
+  check_with: {method: "OCR or optical character verification against the batch record", measures: "printed lot or control number versus the assigned one", source: {key: cfr_211_130, locator: "(c) identification of the drug product with a lot or control number"}}
+  examples: [pharmaceutical packs, food packaging, electronic components]
+  source: {key: keyence_cij_errors, locator: "Operator errors: a human operative will make one mistake for every 300 coding entries"}
+- id: fam.print.laser_faint
+  process: [laser marking]
+  mode: faint or low-contrast laser mark
+  synonyms: [weak mark, light mark, low contrast, shallow mark]
+  feature_type: [marking]
+  mechanism: Too low power or too high speed, declining laser output, defocus from part height variation, or a material or contamination that absorbs the wavelength poorly gives too little change in the surface.
+  visual_descriptors: Mark visible but pale and low in contrast against the surrounding surface, sometimes varying from part to part.
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: marking
+  examples: [metal tools and parts, plastic housings, electronic component bodies, PCBs]
+  source: {key: keyence_faint, locator: "Focus and working distance; Surface condition; Other causes: laser output decline, marking settings"}
+- id: fam.print.laser_blur
+  process: [laser marking]
+  mode: blurred laser mark
+  synonyms: [out-of-focus mark, fuzzy mark, spread lines]
+  feature_type: [marking]
+  mechanism: Fumes and debris on the lens or protective window or a part outside the focal distance spread the beam so lines widen and edges soften.
+  visual_descriptors: Laser-marked lines and characters wider than intended with soft, fuzzy edges and filled-in small details.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [metal parts, plastic housings, labels]
+  source: {key: keyence_laser_4, locator: "Problem 4 misalignment or blurry marks: contaminants such as debris, dirt or oil on the lens"}
+- id: fam.print.laser_burn
+  process: [laser marking]
+  materials: [polymer, electronic, food, pharma]
+  mode: burnt or melted laser mark
+  synonyms: [charring, scorching, melt, foaming, heat damage]
+  feature_type: [marking, surface]
+  mechanism: Excess heat input on materials with low melting point and poor heat conduction melts, foams or chars the surface around the mark.
+  visual_descriptors: Brown or black scorched halo, melted rim or raised bubbled texture around and inside the marked area.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: marking
+  examples: [plastic housings, bag film, rubber parts, cable sheaths]
+  source: {key: keyence_laser_4, locator: "Problem 2 difficulty marking plastics: low melting points and poor heat conductivity, additives interfering with absorption"}
+- id: fam.print.laser_corrosion
+  process: [laser marking]
+  materials: [metal]
+  mode: loss of corrosion resistance at laser mark
+  synonyms: [heat tint, annealing mark corrosion, rusting laser mark, chromium depletion]
+  feature_type: [marking, surface]
+  mechanism: Heat input of annealing-type marks changes the surface oxide and microstructure of stainless steel, lowering its corrosion resistance under the mark.
+  visual_descriptors: Mark looks normal when made; rust-coloured staining appears in and around the mark only after washing, sterilising or exposure.
+  render_class: not_visual
+  detectability: not_visual
+  shape: marking
+  check_with: {method: "corrosion test (e.g. salt spray or electrochemical) of marked coupons", measures: "corrosion of marked versus unmarked surface", source: {key: svantner_2016, locator: "Abstract: corrosion tests combined with GIXRD and ferrite content; heat input is the most crucial parameter"}}
+  examples: [surgical instruments, stainless steel tools, food equipment parts]
+  source: {key: svantner_2016, locator: "Abstract: laser marking can reduce corrosion resistance of stainless steel"}
+- id: fam.print.low_code_grade
+  process: [laser marking, inkjet printing]
+  mode: low code quality grade
+  synonyms: [poor DPM grade, low cell contrast, poor cell modulation, read margin loss, no-read]
+  feature_type: [marking]
+  mechanism: Marginal contrast, uneven cells or later wear leaves a 2D code that still decodes on one reader but fails on another reader, lighting or after downstream processes.
+  visual_descriptors: Code looks complete to the eye; contrast or cell uniformity is only slightly reduced.
+  render_class: not_visual
+  detectability: not_visual
+  shape: marking
+  check_with: {method: "code verifier grading per ISO/IEC 29158 (DPM) or ISO/IEC 15415", measures: "cell contrast, minimum reflectance, cell modulation, fixed pattern damage, final grade", source: {key: iso_29158, locator: "Clause 9 grading: 9.1 cell contrast to 9.5 final grade"}}
+  examples: [laser-marked metal parts, PCBs, medical devices, coded packaging]
+  source: {key: keyence_faint, locator: "Key point: readable is not the same as good; post-process damage reduces contrast"}
+- id: fam.print.logo_bridging
+  process: [embossing and debossing]
+  materials: [pharma, food]
+  mode: logo bridging
+  synonyms: [bridging of intagliations, bridged breakline, filled-over logo]
+  feature_type: [marking]
+  mechanism: A film coating with weak adhesion or too little plasticiser pulls away from the bottom of a debossed logo or breakline and spans across it.
+  visual_descriptors: Debossed logo or score line partly covered by a skin of coating, so edges are lost and characters are hard to read.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [film-coated tablets, coated confectionery]
+  source: {key: colorcon_ts, locator: "Logo Bridging: coating spans across the tablet logo or breakline, making the logo unreadable"}
+- id: fam.print.logo_infill
+  process: [embossing and debossing]
+  materials: [pharma, food]
+  mode: logo infilling
+  synonyms: [logo filling, filled intagliation, spray-dried infill]
+  feature_type: [marking]
+  mechanism: Spray-dried coating particles or foam settle and build up in the recesses of a debossed logo or breakline.
+  visual_descriptors: Recess of the debossed logo partly filled with rough deposit, so the logo looks shallow and indistinct.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [film-coated tablets, sugar-coated products]
+  source: {key: colorcon_ts, locator: "Chart of common challenges: Spray Drying (Logo Filling)"}
+- id: fam.print.logo_picking
+  process: [embossing and debossing]
+  materials: [pharma, food]
+  mode: picking of embossed or debossed characters
+  synonyms: [picking, sticking in logo, missing logo detail]
+  feature_type: [marking, surface]
+  mechanism: Powder sticks to the raised logo on the punch face, especially enclosed islands and peninsulas of ornate fonts, and is pulled out of the compact.
+  visual_descriptors: Parts of debossed characters torn out or rough, with cratered or missing material inside letter counters.
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [compressed tablets, pressed confectionery]
+  source: {key: queensen_2019, locator: "Picking: material stuck on tooling faces due to embossed designs; islands and peninsulas impede even compaction"}
+- id: fam.print.ink_setoff
+  process: [inkjet printing, pad printing]
+  materials: [pharma, food, polymer]
+  mode: ink set-off between parts
+  synonyms: [ink transfer, set-off, offsetting, print rub transfer]
+  feature_type: [marking, surface]
+  mechanism: Ink film that is not fully dried or weakly bonded detaches when printed parts touch and transfers onto neighbouring parts.
+  visual_descriptors: Partial loss of the mark on one part and small ink smudges or fragments on adjacent, otherwise clean surfaces.
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [printed tablets, printed caps, coded containers]
+  source: {key: otsuka_us9988542, locator: "Background: dry-ink film detaches (FIG. 1) and transfers to another tablet (FIG. 2); may look like foreign matter or a smudge"}

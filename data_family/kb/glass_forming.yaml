@@ -1,0 +1,250 @@
+- id: fam.glass.seeds
+  process: [glass melting]
+  mode: seeds (small gas bubbles in the glass)
+  synonyms: [seed, fine bubbles, beads]
+  feature_type: [surface, edge, base]
+  mechanism: Gas that is not refined out of the melt (high furnace pull, low furnace temperature, composition drift, CO in the furnace atmosphere) stays as very small bubbles in the formed glass.
+  visual_descriptors: tiny round or slightly elongated clear bubbles scattered inside the glass wall, finish or base
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [bottles, jars, drinking glasses, glass tubing]
+  source: {key: emhart_defects, locator: "Section 1 Finish Defects, 'Seeds (also Sidewall and Base)' (p. 50): definition and causes"}
+- id: fam.glass.blister
+  process: [glass melting, blow-and-blow forming, press-and-blow forming]
+  mode: blister (large bubble)
+  synonyms: [blisters, bead, internal blister]
+  feature_type: [surface, edge, base]
+  mechanism: Large gas bubbles enter the gob from a low furnace glass level, contamination or cold glass in the forehearth channel, or a poorly set or worn feeder plunger and orifice ring.
+  visual_descriptors: large clear bubble, often elongated in the forming direction, inside the wall; may break the inner or outer surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [bottles, jars, vials]
+  source: {key: emhart_defects, locator: "Section 1 Finish Defects, 'Blisters (also Sidewall and Base)' (p. 16): definition, feeder and machine causes"}
+- id: fam.glass.stone
+  process: [glass melting]
+  mode: stone (refractory or unmelted batch inclusion)
+  synonyms: [stones, inclusion, unmelted material, refractory stone]
+  feature_type: [surface, edge, base]
+  mechanism: Pieces of furnace or forehearth refractory, or batch material that is contaminated or not fully melted, are carried into the gob and frozen into the glass.
+  visual_descriptors: small opaque white, grey or coloured particle embedded in the glass, sometimes with a halo of fine cracks or cord around it
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [bottles, jars, glass tubing, pressed tableware]
+  source: {key: emhart_defects, locator: "Section 1 Finish Defects, 'Stones (also Sidewall and Base)' (p. 58): definition and possible causes"}
+- id: fam.glass.check
+  process: [blow-and-blow forming, press-and-blow forming, glass pressing]
+  mode: check (shallow surface crack)
+  synonyms: [checks under finish, checked finish, finish tear, bruise check, shoulder check]
+  feature_type: [edge, joint, surface]
+  mechanism: Local thermal or mechanical shock during forming and take-out (incorrect gob temperature, moulds or neck rings closing too fast, wet or misaligned take-out tongs) starts small surface cracks, mostly near the neck-ring parting line.
+  visual_descriptors: short, fine, often feathered crack in the glass surface near the finish or neck parting line; flashes bright only at certain viewing angles
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "rotate the article under directional light so the crack face reflects the light", measures: "presence and location of checks", source: {key: emhart_defects, locator: "'Checks under Finish' (p. 26), Detection: turning the container and catching the light as it is reflected"}}
+  examples: [bottles, jars, glass containers]
+  source: {key: emhart_defects, locator: "Section 1 Finish Defects, 'Checks under Finish' (p. 26): definition and machine causes"}
+- id: fam.glass.unfilled_finish
+  process: [blow-and-blow forming, press-and-blow forming, glass pressing]
+  mode: unfilled finish (incomplete fill of moulded detail)
+  synonyms: [unfilled finish, short finish, unfilled thread, unfilled bead]
+  feature_type: [edge, thread, opening]
+  mechanism: Cold glass, low gob weight, poor loading, insufficient settle blow or too low pressing pressure leave the top, bead or thread of the neck ring not completely filled.
+  visual_descriptors: rounded, missing or flattened glass at the rim top, bead or thread where the moulded profile did not fill
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [bottles, jars, screw-finish containers]
+  source: {key: emhart_defects, locator: "Section 1 Finish Defects, 'Unfilled Finish' (p. 62): definition and causes"}
+- id: fam.glass.overpress
+  process: [blow-and-blow forming, press-and-blow forming]
+  mode: overpress (wire edge)
+  synonyms: [overpress, wire edge, inside fin]
+  feature_type: [edge, opening]
+  mechanism: Too heavy a gob or a plunger that is late, set wrong or undersized lets glass flow between plunger and neck ring, leaving excess glass at the inside edge of the finish.
+  visual_descriptors: thin raised ridge or sharp fin of glass standing up from the inner edge of the rim
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [bottles, jars]
+  source: {key: emhart_defects, locator: "Section 1 Finish Defects, 'Overpress or Wire Edge' (p. 48): definition and causes"}
+- id: fam.glass.chipped_finish
+  process: [blow-and-blow forming, press-and-blow forming, glass pressing]
+  mode: chipped finish
+  synonyms: [chip, chipped rim, chip in glass]
+  feature_type: [edge, opening]
+  mechanism: Cold glass and hard or misaligned mechanical contact (neck ring closing on revert, take-out tongs out of line, off-centre blowhead) break a small piece from the top or side of the finish.
+  visual_descriptors: small shell-shaped piece missing from the rim top or side, with a bright conchoidal fracture face
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [bottles, jars, drinking glasses]
+  source: {key: emhart_defects, locator: "Section 1 Finish Defects, 'Chipped Finish' (p. 32): definition and causes"}
+- id: fam.glass.mould_seam
+  process: [blow-and-blow forming, press-and-blow forming, glass pressing]
+  mode: heavy mould seam
+  synonyms: [blank and blow mold seam, mold seam, seam on neck ring parting line, fin]
+  feature_type: [edge, surface]
+  mechanism: Worn or misaligned mould holders and linkages, incomplete mould closing, carbon on mould halves or glass that is too hot or too cold leave a raised glass ridge where mould halves meet.
+  visual_descriptors: raised thin glass ridge running along the parting line from shoulder to base, sometimes offset or veering from the mould seam
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [bottles, jars, pressed glassware]
+  source: {key: emhart_defects, locator: "Section 4 Sidewall and Body Defects, 'Blank and Blow Mold Seam' (p. 114): definition and causes"}
+- id: fam.glass.bird_swing
+  process: [blow-and-blow forming, press-and-blow forming]
+  mode: bird swing (internal glass strand)
+  synonyms: [bird cage, bird swing, glass appendage]
+  feature_type: [surface, base]
+  mechanism: An over-soft parison or excess cooling wind lets opposite sides of the parison touch and fuse before final blow, so a glass thread is drawn across the inside.
+  visual_descriptors: thin glass thread spanning the inside of a hollow article from wall to wall or wall to bottom, seen through the opening
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [bottles, jars]
+  source: {key: emhart_defects, locator: "Section 4 Sidewall and Body Defects, 'Bird Cage or Bird Swing' (p. 106): definition and causes"}
+- id: fam.glass.thin_wall
+  process: [blow-and-blow forming, press-and-blow forming]
+  mode: thin wall / uneven glass distribution
+  synonyms: [thin ware, thin spot, bad distribution, light spot, thin shoulder]
+  feature_type: [surface, whole]
+  mechanism: Uneven gob or blank temperature, wrong gob shape, uneven mould cooling or a soft parison distribute glass unevenly so parts of the wall fall below minimum thickness.
+  visual_descriptors: no reliable mark from above; at most a slight colour difference or a heavy bottom elsewhere on the article
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "wall-thickness measurement, aided by indirect signs (heavy bottom, blank seams out of line, swung baffle mark, colour difference)", measures: "local wall thickness against minimum", source: {key: emhart_defects, locator: "'Thin Ware' (p. 150), Detection list"}}
+  examples: [bottles, jars, lightweight containers]
+  source: {key: emhart_defects, locator: "Section 6 Other Defects, 'Uneven or Bad Distribution' (p. 192) and Section 4 'Thin Ware' (p. 150)"}
+- id: fam.glass.cord
+  process: [glass melting]
+  mode: cord (inhomogeneous glass streak)
+  synonyms: [cords, cordy glass, ream, striae]
+  feature_type: [surface, whole]
+  mechanism: Badly proportioned or segregated batch, or faulty batch scales, leave streaks of glass whose composition differs from the main body.
+  visual_descriptors: wavy glassy threads or streaks inside the wall that distort what is seen through the glass
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: line
+  examples: [bottles, jars, glass tubing, pressed tableware]
+  source: {key: emhart_defects, locator: "Section 6 Other Defects, 'Cords' (p. 186): definition and causes"}
+- id: fam.glass.washboard
+  process: [blow-and-blow forming, press-and-blow forming]
+  mode: washboard
+  synonyms: [wash boards, washboard marks, ripples]
+  feature_type: [surface]
+  mechanism: Uneven gob temperature, wrong gob shape, cordy glass or a gob that hangs up or loads unevenly in the delivery equipment produce a wavy parison surface that survives blowing.
+  visual_descriptors: series of fine horizontal waves or folds across the side wall
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [bottles, jars]
+  source: {key: emhart_defects, locator: "Section 4 Sidewall and Body Defects, 'Wash Boards' (p. 154): definition and causes"}
+- id: fam.glass.lap
+  process: [blow-and-blow forming, press-and-blow forming]
+  mode: lap mark / fold
+  synonyms: [lap marks, wrinkles, folds]
+  feature_type: [surface, edge]
+  mechanism: Cold glass, poor shear setting, a long thin gob or poor loading into the blank fold the glass skin over itself and the fold is not blown out.
+  visual_descriptors: shallow, nearly horizontal open wrinkle or folded-over line on the outer surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [bottles, jars]
+  source: {key: emhart_defects, locator: "Section 4 Sidewall and Body Defects, 'Lap Marks or Wrinkles' (p. 134): definition and causes"}
+- id: fam.glass.black_spots
+  process: [glass melting, blow-and-blow forming, press-and-blow forming]
+  mode: black spots (dark specks)
+  synonyms: [black specks, dirt, foreign matter]
+  feature_type: [surface, base]
+  mechanism: Foreign matter in the glass, poor combustion, oily shear blades, dirty delivery equipment or excess swab oil leave carbon, rust or graphite specks in or on the glass.
+  visual_descriptors: small black or dark brown specks in the wall or base
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [bottles, jars]
+  source: {key: emhart_defects, locator: "Section 4 Sidewall and Body Defects, 'Black Spots (also Base)' (p. 110): definition and causes"}
+- id: fam.glass.stuck_particles
+  process: [blow-and-blow forming, press-and-blow forming]
+  mode: stuck glass particles
+  synonyms: [stuck glass, loose glass inside, glass particles]
+  feature_type: [surface, base]
+  mechanism: Poorly cutting shears, deep loading, excess swabbing or blown-out fragments put small glass particles on the hot surface where they fuse.
+  visual_descriptors: small glass bead or flake fused to the inner surface; easiest to see when it glints
+  render_class: local_surface
+  detectability: other_imaging
+  shape: spot
+  check_with: {method: "roll the article under light so the particle catches the light", measures: "presence of fused particles inside", source: {key: emhart_defects, locator: "'Stuck Glass Particles' (p. 88), Detection"}}
+  examples: [wide-mouth jars, bottles]
+  source: {key: emhart_defects, locator: "Section 2 Neck Defects, 'Stuck Glass Particles (also Sidewall and Base)' (p. 88): definition and causes"}
+- id: fam.glass.wedge_bottom
+  process: [blow-and-blow forming, press-and-blow forming]
+  mode: wedge bottom (uneven base thickness)
+  synonyms: [slug bottom, heel tap, heavy bottom]
+  feature_type: [base]
+  mechanism: Uneven glass or blank temperature, a parison not hanging straight in the blow mould or off-centre loading leave glass piled to one side of the base.
+  visual_descriptors: base thicker on one side than the other, seen as an off-centre thick glass zone in the bottom
+  render_class: geometric
+  detectability: other_imaging
+  shape: geometric
+  dimension: width
+  check_with: {method: "base thickness gauging at several points around the heel", measures: "bottom thickness difference side to side", source: {key: emhart_defects, locator: "'Wedge or Slug Bottom or Heel Tap' (p. 180): localized thick area at one side of the bottom"}}
+  examples: [bottles, jars]
+  source: {key: emhart_defects, locator: "Section 5 Base and Bottom Defects, 'Wedge or Slug Bottom or Heel Tap' (p. 180)"}
+- id: fam.glass.leaner
+  process: [blow-and-blow forming, press-and-blow forming]
+  mode: out-of-shape ware / leaner
+  synonyms: [leaner, rocker bottom, out of round, deformed item]
+  feature_type: [whole, base]
+  mechanism: Too hot glass, short final blow, hot moulds, high machine speed or poor conveyor cooling let the article sag so its base is not level or its body is not round.
+  visual_descriptors: article tilts to one side, body or rim not round, outline differs from the nominal shape
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [bottles, jars]
+  source: {key: emhart_defects, locator: "Section 6 Other Defects, 'Out-Of-Shape Ware or Leaner' (p. 188)"}
+- id: fam.glass.hot_check
+  process: [blow-and-blow forming, press-and-blow forming]
+  mode: hot or panel check (through-wall crack)
+  synonyms: [panel check, hot check, split, crack]
+  feature_type: [surface, edge]
+  mechanism: Too hot glass, high speed, poor cooling wind or late final-blow pressure crack the wall while it is still being formed.
+  visual_descriptors: deep V-shaped crack through the wall on the body or at an edge
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [bottles, jars, panelled containers]
+  source: {key: emhart_defects, locator: "Section 4 Sidewall and Body Defects, 'Hot or Panel Checks' (p. 132)"}
+- id: fam.glass.airline
+  process: [tube drawing, glass melting]
+  mode: airline (elongated bubble in tubing)
+  synonyms: [airlines, open airline, closed airline, drawn bubble]
+  feature_type: [surface, opening]
+  mechanism: Gas bubbles in the melt are drawn out along the axis when glass is pulled into tube, becoming long capillary voids that may open to the inner surface.
+  visual_descriptors: thin bright line running lengthwise inside the tube wall; open airlines break the inner surface
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "in-line camera inspection over the whole tube length", measures: "open and closed airlines, contamination", source: {key: schott_perfexion, locator: "perfeXion page: cameras inspect open and closed airlines over the entire tube length"}}
+  examples: [glass tubing, vials, ampoules, syringes]
+  source: {key: schott_perfexion, locator: "perfeXion page: inspected parameters include open & closed airlines"}
+- id: fam.glass.siding
+  process: [tube drawing]
+  mode: siding / wall thickness and diameter variation
+  synonyms: [siding, wall thickness variation, ovality, circularity error]
+  feature_type: [whole, opening]
+  mechanism: Unsteady drawing conditions give a tube whose wall is thicker on one side or whose diameter and roundness vary along its length.
+  visual_descriptors: little or nothing visible from above; tube wall thicker on one side, cross-section slightly oval
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "in-line gauging of ID, OD and wall thickness", measures: "siding, wall thickness, circularity", source: {key: schott_perfexion, locator: "perfeXion page: ID & OD, WT, siding and circularity inspected"}}
+  examples: [glass tubing, vials, cartridges]
+  source: {key: schott_perfexion, locator: "perfeXion page: tubing parameters ID & OD, WT, siding, circularity"}

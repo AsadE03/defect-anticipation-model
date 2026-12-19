@@ -1,0 +1,451 @@
+# Cable, pharmaceutical dosage forms, in-shell hazelnuts, through-hole electronics, moulded and tufted brushes, zippers.
+
+# ---------------- electrical cable: stranding, insulation extrusion, core laying (cut cross-section seen end on)
+- id: cable.broken_strands
+  process: [conductor stranding, cable handling]
+  mode: broken strand wires
+  synonyms: [core rupture, damaged conductor]
+  feature_type: [conductor]
+  mechanism: individual copper strand wires break under bending stress or are damaged when the cable is cut
+  visual_descriptors: strand wires missing, bent out or protruding from the conductor bundle
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: igus_cable, locator: "Core rupture: broken copper strand wires"}
+- id: cable.insulation_void
+  process: [insulation extrusion]
+  mode: void or foreign inclusion in insulation
+  synonyms: [insulation void, contamination in insulation]
+  feature_type: [core insulation, outer sheath]
+  mechanism: gas or foreign particles trapped in the insulation during extrusion
+  visual_descriptors: small hole or dark particle in the insulation ring
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: cable_extrusion, locator: "Voids and foreign inclusions"}
+- id: cable.eccentricity
+  process: [insulation extrusion]
+  mode: eccentric insulation
+  synonyms: [off-centre conductor, uneven insulation thickness]
+  feature_type: [core insulation]
+  mechanism: the conductor is not centred in the extruder head, leaving insulation thin on one side
+  visual_descriptors: insulation ring noticeably thinner on one side of the conductor
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: width
+  source: {key: cable_extrusion, locator: "Thickness faults and eccentricity"}
+- id: cable.surface_damage
+  process: [insulation extrusion, cable handling]
+  mode: insulation surface damage
+  synonyms: [scratch on insulation, cut in insulation, scorch mark]
+  feature_type: [core insulation, outer sheath]
+  mechanism: contact with equipment scratches or cuts the insulation, or premature crosslinking (scorch) leaves a surface defect
+  visual_descriptors: cut, nick or rough patch in the insulation surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: cable_extrusion, locator: "Scorch and surface scratches"}
+- id: cable.core_sequence
+  process: [core laying-up]
+  mode: wrong core colour or core sequence
+  synonyms: [cores in wrong order, wrong core colour]
+  feature_type: [core arrangement]
+  mechanism: cores are laid up out of the specified colour scheme (brown, black, grey line cores, blue neutral, green-yellow earth)
+  visual_descriptors: two cores swapped, or a core of the wrong colour in the bundle
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  source: {key: hd_308, locator: "Core identification colours"}
+
+# ---------------- hard capsules: dipping, drying, cutting, joining, printing, filling
+- id: caps.holes_splits
+  process: [capsule shell manufacture, capsule filling]
+  mode: hole, split or crack in capsule shell
+  synonyms: [cracked capsule, pinhole]
+  feature_type: [capsule cap, capsule body]
+  mechanism: brittle or thin shell walls crack or split during manufacture, joining or filling
+  visual_descriptors: crack or small hole in the capsule shell
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: capsugel_qa, locator: "Holes, splits and cuttings"}
+- id: caps.double_cap_telescoped
+  process: [capsule joining, capsule filling]
+  mode: double cap or telescoped capsule
+  synonyms: [improper closure, telescoping]
+  feature_type: [capsule cap, capsule body, joint]
+  mechanism: cap and body are joined wrongly, so a second cap is fitted or the cap is driven over the body
+  visual_descriptors: capsule too short or with a doubled cap, joint in the wrong place
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: length
+  source: {key: capsugel_qa, locator: "Double caps and telescoped capsules"}
+- id: caps.dents
+  process: [capsule shell manufacture, capsule filling]
+  mode: dent or pit in capsule shell
+  synonyms: [squeezed capsule, deformed capsule]
+  feature_type: [capsule body, capsule cap]
+  mechanism: soft or thin shell walls are pressed in during handling or filling
+  visual_descriptors: inward dent or flattened area on the capsule
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: pharmaguideline_capsules, locator: "Minor defects: pits, dents, thin areas"}
+- id: caps.specks
+  process: [capsule shell manufacture]
+  mode: specks, spots or blemishes on shell
+  synonyms: [spots, blemish]
+  feature_type: [capsule body, capsule cap]
+  mechanism: particles or bubbles in the dipping solution leave marks in the shell
+  visual_descriptors: small dark or light spot in the shell
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: pharmaguideline_capsules, locator: "Minor defects: specks, spots, blemishes"}
+- id: caps.print
+  process: [capsule printing]
+  mode: print defect
+  synonyms: [smeared print, missing print, misaligned print]
+  feature_type: [printed text]
+  mechanism: ink, roller or registration problems in capsule printing
+  visual_descriptors: printed text smeared, partly missing or shifted
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  source: {key: capsugel_sigma, locator: "Visual and print defects"}
+
+# ---------------- tablets: compression, coating, embossing
+- id: tab.capping_lamination
+  process: [tablet compression]
+  mode: capping or lamination
+  synonyms: [cap separation, layering]
+  feature_type: [tablet face, tablet edge]
+  mechanism: air trapped in the granulation expands on ejection, splitting off the crown or separating layers
+  visual_descriptors: top crown partly separated, or a horizontal split around the edge
+  render_class: structural
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: lachman, locator: "Capping and lamination"}
+- id: tab.chipping
+  process: [tablet compression, tablet handling]
+  mode: chipping
+  synonyms: [edge chip]
+  feature_type: [tablet edge]
+  mechanism: edges break from sticking punch faces, over-dry granules or rough handling
+  visual_descriptors: small piece missing from the tablet edge
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: lachman, locator: "Chipping"}
+- id: tab.cracking
+  process: [tablet compression]
+  mode: cracking
+  synonyms: [fissure]
+  feature_type: [tablet face]
+  mechanism: rapid expansion of the tablet after compression, especially with deep concave punches
+  visual_descriptors: fine crack across the tablet face
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: lachman, locator: "Cracking"}
+- id: tab.picking_sticking
+  process: [tablet compression]
+  mode: picking or sticking
+  synonyms: [pitted face, rough face]
+  feature_type: [tablet face, embossing]
+  mechanism: material adheres to the punch faces or die wall, pulling granules off the tablet surface
+  visual_descriptors: rough pitted patch on the tablet face or embossed letters
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: lachman, locator: "Picking and sticking"}
+- id: tab.mottling
+  process: [tablet compression, granulation]
+  mode: mottling
+  synonyms: [uneven colour, colour spots]
+  feature_type: [tablet face]
+  mechanism: uneven distribution of colour, from a coloured drug or dye migration during drying
+  visual_descriptors: patchy uneven colour spots on the tablet
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: lachman, locator: "Mottling"}
+- id: tab.double_impression
+  process: [tablet compression]
+  mode: double impression
+  synonyms: [ghost embossing]
+  feature_type: [embossing, tablet face]
+  mechanism: an engraved punch rotates after compression and leaves a second, lighter impression
+  visual_descriptors: doubled or blurred embossed marking
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  source: {key: lachman, locator: "Double impression"}
+
+# ---------------- in-shell hazelnuts: growing, harvest, drying, storage, handling
+- id: haz.shell_crack
+  process: [harvesting, drying, handling of nuts]
+  mode: cracked or split shell
+  synonyms: [split shell, broken shell]
+  feature_type: [shell]
+  mechanism: an open crack larger than a quarter of the shell circumference, from drying or mechanical handling
+  visual_descriptors: open crack running round the shell
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: eu_1284_2002, locator: "Appendix II, Cracks and splitting; Annex section II"}
+- id: haz.shell_defect
+  process: [growing, harvesting, handling of nuts]
+  mode: shell defect (stain or superficial damage)
+  synonyms: [stained shell, marked shell]
+  feature_type: [shell]
+  mechanism: stains or damage that affect the shell but not the kernel
+  visual_descriptors: dark stain or scuffed patch on the shell surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: eu_1284_2002, locator: "Appendix II, Defects of the shell"}
+- id: haz.insect
+  process: [growing, storage of nuts]
+  mode: insect damage
+  synonyms: [insect hole, pest damage]
+  feature_type: [shell, kernel]
+  mechanism: visible damage by insects or animal pests, or dead insects or debris present
+  visual_descriptors: small round bore hole in the shell
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: eu_1284_2002, locator: "Appendix II, Insect damage"}
+- id: haz.misshapen
+  process: [growing]
+  mode: misshapen shell
+  synonyms: [malformed nut]
+  feature_type: [shell]
+  mechanism: the shell is not well formed, which the minimum requirements exclude
+  visual_descriptors: noticeably deformed or flattened nut outline
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: eu_1284_2002, locator: "Annex section II, well-formed shell"}
+- id: haz.adhering_husk
+  process: [harvesting, husking]
+  mode: adhering husk
+  synonyms: [husk remnant]
+  feature_type: [shell]
+  mechanism: husk left stuck to the shell after husking
+  visual_descriptors: dry fibrous husk patch on the shell
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: eu_1284_2002, locator: "Annex section II, free of adhering husk"}
+- id: haz.mould
+  process: [drying, storage of nuts]
+  mode: mould
+  synonyms: [mould filaments]
+  feature_type: [shell, kernel]
+  mechanism: mould growth from moisture during drying or storage
+  visual_descriptors: white or grey fuzzy mould patch
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: eu_1284_2002, locator: "Appendix II, Mould"}
+- id: haz.rancid_shrivelled
+  process: [growing, storage of nuts]
+  mode: rancid or shrivelled kernel
+  synonyms: [shrunken kernel, rancidity]
+  feature_type: [kernel]
+  mechanism: the kernel is underdeveloped or the oil oxidises in storage
+  visual_descriptors: no mark on the shell
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "crack a sample of nuts and examine the kernels", measures: "rancid, shrivelled or empty kernels", source: {key: eu_1284_2002, locator: "Minimum requirements for the kernel"}}
+  source: {key: eu_1284_2002, locator: "Annex section II, kernel requirements"}
+
+# ---------------- through-hole electronic components: lead forming, insertion, soldering (IPC-A-610)
+- id: tht.orientation
+  process: [component insertion]
+  mode: component in wrong orientation
+  synonyms: [reversed polarity, rotated component]
+  feature_type: [component body, leads]
+  mechanism: the part is inserted rotated, so its polarity marking does not match the board marking
+  visual_descriptors: component body rotated or flat side facing the wrong way
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: angle
+  source: {key: ipc_a_610_nasa, locator: "Component orientation and polarity"}
+- id: tht.misplaced
+  process: [component insertion]
+  mode: component misplaced or not seated
+  synonyms: [tilted component, shifted component, missing component]
+  feature_type: [component body, leads]
+  mechanism: the part is tilted, shifted, not fully inserted, or absent from its position
+  visual_descriptors: component tilted, offset from its footprint, or missing
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  source: {key: ipc_a_610_nasa, locator: "Mounting, tilt and lead insertion"}
+- id: tht.lead_damage
+  process: [lead forming, component insertion]
+  mode: damaged, kinked or bent lead
+  synonyms: [bent lead, kinked lead]
+  feature_type: [leads]
+  mechanism: leads are kinked or bent out of line during forming or insertion
+  visual_descriptors: one lead bent sideways or kinked
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: angle
+  source: {key: ipc_a_610_nasa, locator: "Lead forming and lead damage"}
+- id: tht.lead_cut
+  process: [lead cutting, lead forming]
+  mode: lead cut too short or broken
+  synonyms: [cut lead, missing lead length]
+  feature_type: [leads]
+  mechanism: a lead is clipped too short or fractured at the body seal
+  visual_descriptors: one lead shorter than the others or broken off near the body
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: length
+  source: {key: ipc_a_610_nasa, locator: "Lead length and fractured lead seal"}
+- id: tht.body_damage
+  process: [component insertion, component handling]
+  mode: damaged component body
+  synonyms: [chipped body, cracked case]
+  feature_type: [component body]
+  mechanism: the body is chipped or cracked during handling or insertion
+  visual_descriptors: chip or crack in the plastic body
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: ipc_a_610_nasa, locator: "Component body damage"}
+- id: tht.marking
+  process: [component handling]
+  mode: illegible part marking
+  synonyms: [missing marking]
+  feature_type: [component body]
+  mechanism: the printed marking on the body is damaged or not visible
+  visual_descriptors: worn or missing print on the body
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  source: {key: ipc_a_610_nasa, locator: "Part markings legible and visible"}
+
+# ---------------- injection-moulded brush handle and tufting
+- id: mould.short_shot
+  process: [injection moulding]
+  mode: short shot
+  synonyms: [incomplete fill]
+  feature_type: [handle, brush head]
+  mechanism: not enough plastic enters the mould to form the part completely
+  visual_descriptors: part incompletely formed, missing material at an edge
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: moulding_defects, locator: "Short shot"}
+- id: mould.flash
+  process: [injection moulding]
+  mode: flash
+  synonyms: [burr, spew]
+  feature_type: [handle, brush head, parting line]
+  mechanism: excess plastic escapes at the parting line of the mould
+  visual_descriptors: thin excess plastic fin along an edge
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: moulding_defects, locator: "Flash"}
+- id: mould.sink
+  process: [injection moulding]
+  mode: sink mark
+  synonyms: [sink]
+  feature_type: [handle, thick section]
+  mechanism: insufficient cooling lets thick sections shrink inwards
+  visual_descriptors: shallow depression on the surface of a thick section
+  render_class: geometric
+  detectability: other_imaging
+  shape: area
+  check_with: {method: "low-angle side light or surface profile measurement", measures: "depth of the depression on thick sections", source: {key: moulding_defects, locator: "Sink marks"}}
+  source: {key: moulding_defects, locator: "Sink marks"}
+- id: tuft.missing_defective
+  process: [tufting]
+  mode: missing or defective tuft
+  synonyms: [missing tuft, loose tuft, bristle stapling defect]
+  feature_type: [bristle field, tuft holes]
+  mechanism: tuft insertion (stapling) fails, leaving a hole empty or a tuft poorly anchored
+  visual_descriptors: empty tuft hole or a sparse, loose tuft in the bristle field
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: cirp_toothbrush, locator: "Bristle stapling defects"}
+- id: tuft.splayed
+  process: [tufting, brush handling]
+  mode: splayed or bent bristles
+  synonyms: [deformed tuft]
+  feature_type: [bristle field]
+  mechanism: bristles bent out of the tuft during insertion or handling
+  visual_descriptors: bristles bent sideways out of the tuft pattern
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: brush_patent, locator: "Defective tufts"}
+
+# ---------------- zippers: element forming, chain assembly, tape
+- id: zip.missing_teeth
+  process: [element moulding, chain assembly]
+  mode: missing or broken teeth
+  synonyms: [missing elements]
+  feature_type: [teeth]
+  mechanism: poor moulding or extrusion, or handling damage, leaves elements missing from the chain
+  visual_descriptors: gap in the row of teeth
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: period
+  source: {key: zipper_inspection, locator: "Missing or deformed teeth"}
+- id: zip.deformed_teeth
+  process: [element moulding, zipper handling]
+  mode: deformed or crushed teeth
+  synonyms: [squeezed teeth, damaged elements]
+  feature_type: [teeth]
+  mechanism: elements are malformed in moulding or crushed in handling
+  visual_descriptors: teeth flattened or misshapen compared with their neighbours
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: width
+  source: {key: zipper_inspection, locator: "Deformed teeth"}
+- id: zip.mismeshed
+  process: [chain assembly]
+  mode: crooked or mismeshed teeth
+  synonyms: [split chain, teeth not engaged]
+  feature_type: [teeth]
+  mechanism: the two rows of teeth fail to interlock, leaving a split or crooked chain
+  visual_descriptors: rows of teeth separated or crooked over a short length
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: width
+  source: {key: zipper_inspection, locator: "Crooked chains and mismeshed teeth"}
+- id: zip.tape_fray
+  process: [tape weaving, zipper handling]
+  mode: frayed or damaged tape
+  synonyms: [tape damage, hole in tape]
+  feature_type: [fabric tape]
+  mechanism: weak or damaged tape frays at the edge or is torn in handling
+  visual_descriptors: loose threads or a small tear in the fabric tape
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: zipper_inspection, locator: "Tape fraying"}

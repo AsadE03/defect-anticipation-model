@@ -1,0 +1,94 @@
+{
+ "data": "lora_data/mvtec_ad",
+ "crops": 762,
+ "steps": 1000,
+ "rank": 16,
+ "lr": 0.0001,
+ "size": 1024,
+ "accum": 4,
+ "mask_weight": 3.0,
+ "caption_dropout": 0.1,
+ "model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+ "loss": [
+  {
+   "step": 50,
+   "loss": 0.0279
+  },
+  {
+   "step": 100,
+   "loss": 0.02829
+  },
+  {
+   "step": 150,
+   "loss": 0.0318
+  },
+  {
+   "step": 200,
+   "loss": 0.033
+  },
+  {
+   "step": 250,
+   "loss": 0.0254
+  },
+  {
+   "step": 300,
+   "loss": 0.02657
+  },
+  {
+   "step": 350,
+   "loss": 0.02807
+  },
+  {
+   "step": 400,
+   "loss": 0.02489
+  },
+  {
+   "step": 450,
+   "loss": 0.02602
+  },
+  {
+   "step": 500,
+   "loss": 0.02449
+  },
+  {
+   "step": 550,
+   "loss": 0.02795
+  },
+  {
+   "step": 600,
+   "loss": 0.02399
+  },
+  {
+   "step": 650,
+   "loss": 0.0234
+  },
+  {
+   "step": 700,
+   "loss": 0.02379
+  },
+  {
+   "step": 750,
+   "loss": 0.02535
+  },
+  {
+   "step": 800,
+   "loss": 0.02794
+  },
+  {
+   "step": 850,
+   "loss": 0.03318
+  },
+  {
+   "step": 900,
+   "loss": 0.02095
+  },
+  {
+   "step": 950,
+   "loss": 0.02632
+  },
+  {
+   "step": 1000,
+   "loss": 0.03303
+  }
+ ]
+}

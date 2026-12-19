@@ -1,0 +1,131 @@
+{
+ "product": "candle",
+ "photo": "photo.JPG",
+ "card": {
+  "product": "tealight-style candles with a central wick, four to a tray",
+  "material": "paraffin wax with a cotton wick",
+  "surface_finish": "smooth poured wax top",
+  "parts": [
+   "candle top",
+   "wick",
+   "candle rim"
+  ],
+  "imaging": "four candles seen from above on a dark background",
+  "handling": "cooled in trays of four and packed",
+  "process_steps": [
+   "wax melted",
+   "wick with sustainer inserted at the centre",
+   "candles cooled and packed in trays"
+  ]
+ },
+ "entries": [
+  {
+   "id": "fam.cast.wax_frosting",
+   "defect": "frosting (surface crystal bloom)",
+   "also_called": [
+    "frosting",
+    "bloom",
+    "white coating"
+   ],
+   "where": [
+    "surface"
+   ],
+   "cause": "Wax crystals grow on the surface of plant-based wax, faster after over-agitation, too hot a pour or too quick cooling.",
+   "looks_like": "whitish, chalky film or crystalline patches on top and sides"
+  },
+  {
+   "id": "fam.cast.wax_wet_spots",
+   "defect": "pull-away / wet spots",
+   "also_called": [
+    "wet spots",
+    "pull away",
+    "adhesion loss"
+   ],
+   "where": [
+    "surface"
+   ],
+   "cause": "Wax contracts as it cools, especially when pour or cooling temperature drops too fast, and separates from the container wall.",
+   "looks_like": "patches on the container side that look wet where wax has pulled away from the glass; not seen from above"
+  },
+  {
+   "id": "fam.hand.scuffing",
+   "defect": "scuffing and abrasion marks",
+   "also_called": [
+    "scuff rings",
+    "rub marks",
+    "abrasion",
+    "scratches",
+    "wear marks"
+   ],
+   "where": [
+    "surface"
+   ],
+   "cause": "Repeated rubbing and knocking of parts against each other, guide rails and conveyor surfaces wears the surface at contact points.",
+   "looks_like": "Whitish or dull bands and clusters of fine scratches at the same height or contact points around each part."
+  },
+  {
+   "id": "fam.hand.static_contamination",
+   "defect": "dust and particle contamination",
+   "also_called": [
+    "dust pick-up",
+    "foreign particles",
+    "surface contamination",
+    "specks",
+    "fibres"
+   ],
+   "where": [
+    "surface"
+   ],
+   "cause": "Charged parts attract dust, fibres and abraded particles from equipment and the environment while being fed, conveyed and packed.",
+   "looks_like": "Small dark or light specks, fibres or dust film adhering to the surface, removable by wiping."
+  },
+  {
+   "id": "fam.cast.wax_rough_surface",
+   "defect": "rough or mottled surface",
+   "also_called": [
+    "rough candle surface",
+    "mottling",
+    "bumpy top",
+    "pitted top"
+   ],
+   "where": [
+    "surface"
+   ],
+   "cause": "Pour or cooling temperatures that drop too quickly, or too much fragrance, give an uneven solidified surface.",
+   "looks_like": "mottled, bumpy or pitted top surface instead of a smooth one"
+  },
+  {
+   "id": "fam.cast.misrun",
+   "defect": "misrun / non-fill",
+   "also_called": [
+    "misrun",
+    "non-fill",
+    "short pour",
+    "incomplete casting"
+   ],
+   "where": [
+    "edge",
+    "protrusion",
+    "whole"
+   ],
+   "cause": "Material freezes or runs out before it fills the whole mould cavity, leaving part of the shape missing.",
+   "looks_like": "part incomplete, with rounded or missing edges, thin sections or features at the far end of the cavity"
+  },
+  {
+   "id": "fam.hand.pack_puncture",
+   "defect": "punctured or torn packaging",
+   "also_called": [
+    "puncture",
+    "tear",
+    "gouge",
+    "pinhole in film",
+    "ripped bag"
+   ],
+   "where": [
+    "surface"
+   ],
+   "cause": "Sharp parts, over-evacuation and rough handling pierce or tear barrier films and bags, breaking the protective barrier.",
+   "looks_like": "Holes, slits, gouges or tears in film, bag or pouch walls, sometimes with product visible through the opening."
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+- id: fam.mach.burr
+  process: [turning, milling, drilling, grinding]
+  mode: machining burr
+  synonyms: [exit burr, edge burr, rollover burr, feathered edge]
+  feature_type: [edge, opening]
+  mechanism: As the tool leaves the workpiece the unsupported material at the exit plane deforms plastically and tears instead of being cut, leaving a projecting lip.
+  visual_descriptors: thin raised irregular lip or ragged fringe along a machined edge or around a hole exit
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [drilled plates, milled housings, turned shafts, machined plastic parts]
+  source: {key: franczyk_2020, locator: "Introduction: fracture around the drill tip gives a large irregular burr; Figure 1 burr and drilling cap formation"}
+- id: fam.mach.drillcap
+  process: [drilling]
+  mode: drilling cap
+  synonyms: [exit cap, hanging disc, uncut cap]
+  feature_type: [opening]
+  mechanism: When material tears around the hole edge at exit, a thin disc of material is pushed out and stays attached to the hole rim.
+  visual_descriptors: thin disc or flap of material hanging from or partly covering the exit of a drilled hole
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [drilled sheets and plates, drilled castings]
+  source: {key: franczyk_2020, locator: "Introduction: if the material is torn around the edge of the hole, the burr is smaller but the drilling cap is formed"}
+- id: fam.mach.shearedge
+  process: [shearing, cutting to length]
+  mode: sheared-edge burr and rollover
+  synonyms: [shear burr, edge rollover, rough sheared edge]
+  feature_type: [edge]
+  mechanism: Shear-blade clearance and blade wear set how much the edge rolls over, how long the burnished band is, and how high the burr grows before fracture.
+  visual_descriptors: rounded edge on one face, rough dull fracture band across the thickness and a sharp raised lip on the other face
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [sheared plates, cut-to-length sheet, coil strip, bar cut-offs]
+  source: {key: han_2022_shear, locator: "Section 3.1.1: rollover, burnish, fracture and burr zones; rollover, burnish and burr depth increase with clearance"}
+- id: fam.mach.chatter
+  process: [turning, milling, grinding]
+  mode: chatter marks
+  synonyms: [chatter, vibration marks, waviness]
+  feature_type: [surface, opening]
+  mechanism: Self-excited vibration between tool and workpiece, driven by chip-thickness variation from the previous pass, imprints a periodic wave on the surface.
+  visual_descriptors: regularly spaced bands or herringbone ripples across a machined surface, often catching the light as stripes
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [milled floors and walls, turned bores, ground shafts]
+  source: {key: casuso_2022, locator: "Introduction: chatter is a self-excited vibration; Figure 9: chatter marks on milled samples"}
+- id: fam.mach.ploughing
+  process: [milling]
+  mode: ploughing marks
+  synonyms: [tool dig-in marks, rubbing marks]
+  feature_type: [surface]
+  mechanism: Where the tool changes direction on a flexible part it engages and penetrates the surface instead of cutting cleanly, owing to lack of stiffness.
+  visual_descriptors: local gouged or smeared streaks at points where the tool path turns
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [thin-walled milled panels, pocketed aircraft structures]
+  source: {key: casuso_2022, locator: "Results, Figure 9: ploughing marks at changes of cutting direction; Discussion: related to lack of stiffness"}
+- id: fam.mach.roughness
+  process: [turning, milling, drilling, grinding]
+  mode: excessive surface roughness (feed marks)
+  synonyms: [feed marks, poor finish, rough surface, out-of-spec Ra]
+  feature_type: [surface, opening]
+  mechanism: Feed per tooth or revolution and tool nose radius set the ideal groove height, which grows with high feed, worn tools or added vibration.
+  visual_descriptors: regular fine grooves following the tool path; surface looks matte or striated rather than smooth
+  render_class: local_surface
+  detectability: not_visual
+  shape: area
+  check_with: {method: "stylus or optical profilometer", measures: "Ra and other roughness parameters", source: {key: casuso_2022, locator: "Roughness model Ra = Rh + Rf + Rc, Rh = fz^2/(32 r); measured Ra above 0.9 um in chatter passes"}}
+  examples: [turned shafts, milled faces, bores]
+  source: {key: casuso_2022, locator: "Equations (2)-(3): theoretical roughness from feed per tooth and tool radius"}
+- id: fam.mach.bue
+  process: [turning, milling, drilling]
+  mode: built-up edge smearing
+  synonyms: [BUE, smeared surface, torn surface, adhered chips]
+  feature_type: [surface]
+  mechanism: At low cutting speed, workpiece material welds to the tool edge, grows and breaks off, tearing the surface and leaving adhered fragments.
+  visual_descriptors: torn, smeared or flaky patches and small welded fragments on an otherwise regular machined surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [turned stainless steel parts, machined aluminium parts]
+  source: {key: seidahmed_2017, locator: "Abstract: unstable BUE leads to deterioration of the surface quality"}
+- id: fam.mach.grindburn
+  process: [grinding]
+  mode: grinding burn
+  synonyms: [temper burn, thermal damage, rehardening burn, grinding scorch]
+  feature_type: [surface, thread]
+  mechanism: Local overheating in the grinding zone tempers or rehardens the hardened surface and leaves tensile residual stress.
+  visual_descriptors: usually invisible; severe cases show straw to blue discoloured patches on the ground surface
+  render_class: not_visual
+  detectability: other_imaging
+  shape: area
+  check_with: {method: "surface temper etch (nital) inspection or magnetic Barkhausen noise", measures: "localized overheated (tempered or rehardened) zones", source: {key: iso_14104, locator: "Scope: detection and classification of localized overheating on ground surfaces by chemical etch"}}
+  examples: [gears, camshafts, bearing rings, splined shafts]
+  source: {key: gurruchaga_2023, locator: "Introduction: grinding burns from undesired local increase in temperature; tensile residual stress, lower hardness or rehardening"}
+- id: fam.mach.whitelayer
+  process: [turning, drilling, grinding]
+  mode: white layer
+  synonyms: [white etching layer, untempered martensite layer]
+  feature_type: [surface, opening]
+  mechanism: High strain rates and heat at the tool contact transform a thin surface layer of hardened steel into a hard, brittle, featureless structure.
+  visual_descriptors: no visible mark on the part surface; seen only as a thin featureless band in an etched cross-section
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "metallographic cross-section with etching, microhardness", measures: "presence and thickness of the white layer", source: {key: hossain_2017, locator: "Introduction: thin white layer appears featureless in optical microscopy"}}
+  examples: [hard-turned bearing races, drilled hardened steel, ground rails]
+  source: {key: hossain_2017, locator: "Introduction: white layer in hard turning, drilling, reaming, grinding; hard and brittle, prone to chipping"}
+- id: fam.mach.delam
+  process: [drilling, milling]
+  materials: [polymer]
+  mode: delamination at hole entry and exit
+  synonyms: [peel-up, push-out, spalling]
+  feature_type: [opening, edge]
+  mechanism: Cutting forces peel up the top plies at entry and the thrust force pushes out the last plies at exit of a laminated fibre-reinforced polymer.
+  visual_descriptors: lifted, splintered or separated layers forming a ragged halo around the hole rim
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [drilled CFRP and GFRP panels, composite brackets, printed circuit laminates]
+  source: {key: jagadeesh_2023, locator: "Section 4.1 Delaminations: push-outs at exit and peel-ups at entrance of the hole"}
+- id: fam.mach.uncutfibre
+  process: [drilling, milling, cutting to length]
+  materials: [polymer]
+  mode: uncut fibres and fibre pull-out
+  synonyms: [fuzzing, frayed edge, fibre breakage]
+  feature_type: [opening, edge]
+  mechanism: Low feed or a worn edge bends rather than cuts the fibres of a reinforced polymer, leaving uncut or pulled-out fibres.
+  visual_descriptors: fuzzy protruding fibre ends or frayed tufts along a cut edge or hole wall
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [drilled composite panels, trimmed laminates]
+  source: {key: jagadeesh_2023, locator: "Section 1 Introduction: low feed generates uncut fibers and burrs; fiber breakage, debonding, spalling, uncut fibers"}
+- id: fam.mach.thermal
+  process: [drilling, milling, turning]
+  materials: [polymer]
+  mode: thermal damage of polymer matrix
+  synonyms: [matrix burning, melting, smearing, heat damage]
+  feature_type: [opening, surface]
+  mechanism: Heat from tool friction exceeds the matrix glass-transition or melting temperature, softening, smearing or burning the polymer at the cut.
+  visual_descriptors: darkened, glossy smeared or melted rim on the cut surface or hole wall
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [drilled composite laminates, machined plastic parts]
+  source: {key: jagadeesh_2023, locator: "Section 4.2 Thermal damages"}
+- id: fam.mach.toolmark
+  process: [turning, milling, drilling, grinding, shearing]
+  mode: tool marks, gouges and nicks
+  synonyms: [tool marks, scratches, gouges, nicks, handling damage]
+  feature_type: [surface, shank, thread]
+  mechanism: A tool or chip dragged over the surface, or impact with equipment or other parts, cuts grooves or dents.
+  visual_descriptors: isolated straight or circular grooves, or small sharp dents, that break the regular machined texture
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [machined fasteners, shafts, machined housings]
+  source: {key: astm_f788, locator: "Abstract: discontinuity types tool marks, gouge and nick"}

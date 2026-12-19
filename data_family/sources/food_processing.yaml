@@ -1,0 +1,35 @@
+g4g2021:
+  cite: "Human Performance Resources by CHAMP (HPRC), Go for Green (G4G) Technical Guidelines. Baked Goods: Quality & Troubleshooting (D-G-4), version 092721, 2021"
+  locator: "Good-quality baked goods table; Troubleshooting lists for biscuits, muffins, yeast breads and rolls, layer cakes (colour, crust, blisters, shape, grain, cracks, symmetry)"
+  url: "https://www.hprc-online.org/sites/default/files/document/G4G_Technical_Guidelines_Baked_Goods_508_092921.pdf"
+  quality: secondary
+usda_fries:
+  cite: "USDA Agricultural Marketing Service. United States Standards for Grades of Frozen French Fried Potatoes (7 CFR 52.2391-52.2405), effective 8 February 1967"
+  locator: "52.2392 fry colour designations; 52.2398 colour; 52.2399 uniformity of size and symmetry; 52.2400 defects (discolorations, crushed units, carbon specks); 52.2401 texture (oily, soggy)"
+  url: "https://www.ams.usda.gov/sites/default/files/media/Frozen_French_Fried_Potatoes_Standard%5B1%5D.pdf"
+  quality: standard
+eu2017_2158:
+  cite: "Commission Regulation (EU) 2017/2158 of 20 November 2017 establishing mitigation measures and benchmark levels for the reduction of the presence of acrylamide in food. OJ L 304, 21.11.2017"
+  locator: "Annex I: Part I(a) potato crisps colour sorting; Part I(b) French fries colour charts, golden yellow, slivers removal; Part III and Part X lighter colour end point; Part V coffee roast conditions"
+  url: "https://www.legislation.gov.uk/eur/2017/2158/annex/I"
+  quality: regulation
+ubc_fnh200:
+  cite: "University of British Columbia. FNH 200 Exploring Our Food, Lesson 8.2 Changes in Food during Dehydration (UBC Wiki course text)"
+  locator: "Case hardening, Maillard browning, shrinkage and poor rehydration of dehydrated foods"
+  url: "https://wiki.ubc.ca/Course:FNH200/Lessons/Lesson_08/Page_08.2"
+  quality: textbook
+loring2021:
+  cite: "Loring Smart Roast. Coffee Roasting Defects. Loring blog, 14 January 2021"
+  locator: "Scorching, tipping, facing, baked and underdeveloped roast defects"
+  url: "https://loring.com/avoiding-coffee-ro"
+  quality: manufacturer
+yang2016:
+  cite: "Yang N, Liu C, Liu X, Degn TK, Munchow M, Fisk I. Determination of volatile marker compounds of common coffee roast defects. Food Chemistry 2016;211:206-214. doi:10.1016/j.foodchem.2016.04.124"
+  locator: "Section 2.1 roast profiles for light, scorched, dark, baked and underdeveloped defects; roast colour by Agtron; marker volatiles"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4914823"
+  quality: peer_reviewed
+garcia2016:
+  cite: "Garcia-Armenta E, Gutierrez-Lopez GF, Anand A, Cronin K. Analysis of the failure of cracked biscuits. Journal of Food Engineering 2016;196:52-64. doi:10.1016/j.jfoodeng.2016.10.015"
+  locator: "Introduction: checking from moisture migration between centre and edge after baking; cracks reduce biscuit strength"
+  url: "https://cora.ucc.ie/handle/10468/3318"
+  quality: peer_reviewed

@@ -1,0 +1,245 @@
+- id: fam.prod.mould
+  process: [growing, drying of produce, storage of produce]
+  mode: visible mould
+  synonyms: [mold, fungal growth]
+  feature_type: [surface]
+  mechanism: Moisture in the field, slow drying or damp storage lets fungi grow on shell, skin or kernel.
+  visual_descriptors: fuzzy white, grey, green or black growth on the surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [pistachios, almonds, walnuts, dried fruit]
+  source: {key: usda_pistachio, locator: "51.2547(e)(2)(iii): mold readily visible on shell or kernel"}
+- id: fam.prod.insect_damage
+  process: [growing, storage of produce]
+  mode: insect injury
+  synonyms: [insect damage, frass, feeding damage]
+  feature_type: [surface]
+  mechanism: Insects feeding in the field or in storage leave holes, webbing, frass and fragments.
+  visual_descriptors: small holes or feeding scars, webbing, frass or insect parts on the piece
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [almonds, pistachios, walnuts, potatoes]
+  source: {key: usda_almond_shelled, locator: "51.2122 Insect injury"}
+- id: fam.prod.shell_stain
+  process: [growing, harvesting, hulling and husking]
+  mode: shell staining and discoloration
+  synonyms: [stained shells, light stain, dark stain]
+  feature_type: [surface]
+  mechanism: Hull fluids and delays between harvest and hulling stain the shell, and field conditions darken it.
+  visual_descriptors: yellow to brown or dark grey to black blotches contrasting with the normal shell colour
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [in-shell pistachios, in-shell almonds]
+  source: {key: usda_pistachio, locator: "51.2547(d)(1)(iv)-(v): light stained, dark stained"}
+- id: fam.prod.adhering_hull
+  process: [hulling and husking]
+  mode: adhering hull
+  synonyms: [hull residue, husk remnants]
+  feature_type: [surface]
+  mechanism: Incomplete hull removal leaves hull material stuck to the shell.
+  visual_descriptors: patches of dull, differently coloured hull tissue stuck to the shell surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [in-shell pistachios, in-shell almonds, in-shell walnuts]
+  source: {key: usda_pistachio, locator: "51.2547(d)(1)(iii): adhering hull material"}
+- id: fam.prod.broken_shell
+  process: [hulling and husking, shelling, harvesting]
+  mode: broken shells and shell pieces
+  synonyms: [cracked shells, loose shell fragments]
+  feature_type: [edge, whole]
+  mechanism: Impact in harvesting, hulling and conveying fractures shells and leaves loose fragments in the lot.
+  visual_descriptors: shell with a missing piece or fracture exposing the kernel; loose shell fragments among the pieces
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [in-shell almonds, in-shell pistachios]
+  source: {key: usda_almond_inshell, locator: "51.2089(c) Broken shells"}
+- id: fam.prod.chipped_scratched
+  process: [shelling, hulling and husking]
+  mode: chipped and scratched kernels
+  synonyms: [chips, scratches, nicks]
+  feature_type: [surface, edge]
+  mechanism: Mechanical shelling and conveying chip and scrape the skin and flesh of kernels.
+  visual_descriptors: light-coloured scraped or chipped areas where the skin is removed, contrasting with the darker skin
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [shelled almonds, kernels]
+  source: {key: usda_almond_shelled, locator: "51.2127(a) and 51.2128(a): chipped and scratched kernels"}
+- id: fam.prod.broken_kernels
+  process: [shelling, hulling and husking]
+  mode: split and broken kernels
+  synonyms: [brokens, halves, chips]
+  feature_type: [whole]
+  mechanism: Impact and shear in shelling and husking break kernels into pieces of less than full length.
+  visual_descriptors: kernels shorter than whole ones, split halves and fragments in the lot
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: length
+  examples: [shelled almonds, husked and milled rice, walnut kernels]
+  source: {key: codex_rice, locator: "4.1.1-4.1.5: head rice, large, medium and small broken kernels, chips"}
+- id: fam.prod.shrivelled
+  process: [growing, drying of produce]
+  mode: shrivelled or immature
+  synonyms: [shrivel, undeveloped, immature, thin kernels]
+  feature_type: [whole]
+  mechanism: Incomplete development in the field or excessive drying leaves thin, wrinkled, light pieces.
+  visual_descriptors: thin, wrinkled, shrunken pieces much smaller or flatter than normal ones
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [almonds, walnuts, raisins, pistachios]
+  source: {key: usda_almond_shelled, locator: "51.2128(d): shriveling"}
+- id: fam.prod.kernel_spotting
+  process: [growing]
+  mode: kernel spotting and brown spot
+  synonyms: [brown spot, spotting]
+  feature_type: [surface]
+  mechanism: Feeding by insects in the field and disease leave dark spots on the kernel.
+  visual_descriptors: dark brown or dark grey spots on the kernel or its skin
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [pistachios, almonds]
+  source: {key: usda_pistachio, locator: "51.2547(e)(1)(ii): kernel spotting"}
+- id: fam.prod.dark_kernel
+  process: [drying of produce, storage of produce, growing]
+  mode: dark or off-colour kernels
+  synonyms: [off colour, amber kernels, skin discoloration]
+  feature_type: [surface]
+  mechanism: Heat in drying, long or warm storage and field conditions darken kernel skin beyond the colour class.
+  visual_descriptors: kernels darker than the target shade, from light amber to dark brown or black stains
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [walnut kernels, almonds]
+  source: {key: usda_walnut_shelled, locator: "51.2281-51.2283: colour classifications and off colour"}
+- id: fam.prod.rancidity
+  process: [storage of produce, drying of produce]
+  mode: rancidity
+  synonyms: [rancid kernels, off-flavour]
+  feature_type: [whole]
+  mechanism: Oxidation of kernel oils during warm or long storage gives a rancid taste.
+  visual_descriptors: no visible sign
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "taste panel or oxidation test on a sample", measures: "rancid taste", source: {key: usda_pistachio, locator: "51.2547(e)(2)(iv): rancidity distinctly rancid to taste"}}
+  examples: [almonds, walnuts, pistachios]
+  source: {key: usda_almond_shelled, locator: "51.2121 Rancidity"}
+- id: fam.prod.decay_rot
+  process: [storage of produce, harvesting, growing]
+  mode: decay and soft rot
+  synonyms: [rot, wet breakdown, decomposition]
+  feature_type: [surface, whole]
+  mechanism: Pathogens entering through wounds or freezing injury decompose tissue in storage.
+  visual_descriptors: soft, wet, dark or slimy areas, collapsed or leaking tissue
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [potatoes, fresh produce, nut kernels]
+  source: {key: usda_potato, locator: "51.1563 Soft rot or wet breakdown"}
+- id: fam.prod.bruise
+  process: [harvesting, storage of produce]
+  mode: bruising and pressure bruises
+  synonyms: [bruises, flattened areas, impact damage]
+  feature_type: [surface]
+  mechanism: Impacts in harvesting and handling and load in storage piles crush tissue under the skin.
+  visual_descriptors: flattened or depressed area, sometimes faint discoloration; internal blackening hidden under skin
+  render_class: local_surface
+  detectability: other_imaging
+  shape: area
+  check_with: {method: "cut or peel samples; NIR or hyperspectral imaging under the skin", measures: "discoloured tissue under the skin", source: {key: usda_potato, locator: "51.1564: cutting may be required to determine extent; Table IV pressure bruises"}}
+  examples: [potatoes, apples, fresh produce]
+  source: {key: usda_potato, locator: "51.1564 Table III: Bruises; Table IV: flattened or depressed areas"}
+- id: fam.prod.greening
+  process: [growing, storage of produce]
+  mode: greening
+  synonyms: [green skin, light exposure greening]
+  feature_type: [surface]
+  mechanism: Exposure to light in the field or in storage turns the skin and flesh green.
+  visual_descriptors: green patches on skin of a normally non-green product
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [potatoes]
+  source: {key: usda_potato, locator: "51.1564 Table III: Greening"}
+- id: fam.prod.sprouting
+  process: [storage of produce]
+  mode: sprouting
+  synonyms: [sprouts, sprout growth]
+  feature_type: [protrusion]
+  mechanism: Dormancy ends in long or warm storage and buds grow out.
+  visual_descriptors: pale shoots growing out of eyes or buds on the surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [potatoes, onions]
+  source: {key: usda_potato, locator: "51.1564 Table III: Sprouts"}
+- id: fam.prod.growth_cracks
+  process: [growing]
+  mode: growth cracks and surface cracks
+  synonyms: [growth cracks, air cracks, cracking]
+  feature_type: [surface]
+  mechanism: Uneven growth from irregular water supply splits the skin and flesh while the crop is in the field.
+  visual_descriptors: healed or open splits and shallow cracks running across the skin
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [potatoes, tomatoes]
+  source: {key: usda_potato, locator: "51.1564 Table III: Growth cracks, Surface cracks; Table V"}
+- id: fam.prod.sunburn_damage
+  process: [growing, harvesting, drying of produce]
+  mode: sunburn, scars and mechanical injury
+  synonyms: [sunburn, scars, damaged pieces]
+  feature_type: [surface]
+  mechanism: Sun exposure in the field and handling injury leave scars and damaged areas that spoil appearance.
+  visual_descriptors: discoloured, scarred or torn areas on the skin
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [raisins, potatoes, fresh fruit]
+  source: {key: codex_raisins, locator: "3.2.3(d) Damaged raisins"}
+- id: fam.prod.internal_defects
+  process: [growing, storage of produce]
+  mode: hollow heart and internal discoloration
+  synonyms: [hollow heart, internal browning, vascular browning, internal black spot]
+  feature_type: [whole]
+  mechanism: Fast or uneven growth and storage disorders form cavities and dark tissue inside the piece.
+  visual_descriptors: not visible from outside; inside a cavity or brown to black discoloured tissue
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "cut samples, or X-ray or transmission imaging", measures: "internal cavity and discoloured area", source: {key: usda_potato, locator: "51.1565: internal defects cannot be detected without cutting"}}
+  examples: [potatoes, fresh produce]
+  source: {key: usda_potato, locator: "51.1565 Table VII Internal Defects"}
+- id: fam.prod.sugared
+  process: [drying of produce, storage of produce]
+  mode: sugaring
+  synonyms: [sugared fruit, sugar crystals]
+  feature_type: [surface]
+  mechanism: Sugars crystallise inside or on the surface of dried fruit during drying and storage.
+  visual_descriptors: white grainy sugar crystals on the skin or inside the dried piece
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [raisins, dried fruit]
+  source: {key: codex_raisins, locator: "3.2.3(e) Sugared raisins"}
+- id: fam.prod.residual_peel
+  process: [peeling]
+  mode: residual peel and peeling damage
+  synonyms: [unpeeled areas, skin remnants, over-peeling]
+  feature_type: [surface]
+  mechanism: Too mild a treatment leaves skin attached, while heat or lye peeling removes flesh, softens and discolours the outer layer.
+  visual_descriptors: patches of skin left on the peeled surface, or a soft, damaged, discoloured outer layer
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [peeled tomatoes, peeled kiwifruit, peeled potatoes]
+  source: {key: giancaterino2023, locator: "Table 1 peelability scale (areas fail to peel off); Section 3.3 colour and hardness"}

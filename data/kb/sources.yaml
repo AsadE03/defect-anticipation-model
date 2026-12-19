@@ -1,0 +1,194 @@
+# Sources cited by knowledge-base entries.
+# quality: standard (a published standard or its official abstract), regulation (legal text), manufacturer
+# (an equipment or material maker's technical manual), peer_reviewed, textbook, secondary (trade article or
+# lecture notes, used only where no primary source was accessible; flagged for checking).
+astm_f788:
+  cite: "ASTM F788/F788M-20, Standard Specification for Surface Discontinuities of Bolts, Screws, Studs, and Rivets. ASTM International."
+  locator: "Scope and abstract: discontinuity types crack, burst, seam, fold, thread lap, void, tool marks, gouge and nick. Metric limits for 4 to 24 mm stated as essentially identical to ISO 6157-1."
+  url: "https://store.astm.org/f0788-20.html"
+  quality: standard
+iso_6157_1:
+  cite: "ISO 6157-1:1988, Fasteners - Surface discontinuities - Part 1: Bolts, screws and studs for general requirements."
+  locator: "Scope; limits per discontinuity type (full text to be checked by the author)."
+  url: "https://www.iso.org/standard/12401.html"
+  quality: standard
+iso_6157_2:
+  cite: "ISO 6157-2:1995, Fasteners - Surface discontinuities - Part 2: Nuts."
+  locator: "Scope (full text to be checked by the author)."
+  url: "https://www.iso.org/standard/12402.html"
+  quality: standard
+cjwinter_rolling:
+  cite: "CJWinter, Top 10 Thread Rolling Problems (thread rolling die manufacturer)."
+  locator: "Crest problems (concave and scuffed crests), slivers and flakes, poor form."
+  url: "https://www.cjwinter.com/top-10-thread-rolling-problems/"
+  quality: manufacturer
+fabricator_stamping:
+  cite: "S. Keeler, Dissecting defects, Part I. The Fabricator."
+  locator: "Splits, cracks and edge cracking in stamped parts."
+  url: "https://www.thefabricator.com/article/stamping/dissecting-defects---part-i"
+  quality: secondary
+banner_orientation:
+  cite: "Banner Engineering, Part orientation application note (nuts leaving a vibratory bowl must face the correct side up)."
+  locator: "Application description."
+  url: "https://www.bannerengineering.com/be/en/solutions/quality-control/part-orientation.html"
+  quality: manufacturer
+rna_feeder:
+  cite: "RNA Automation, Vibratory bowl feeder part orientation: why stable feeding does not guarantee accuracy."
+  locator: "Worn tooling, wrong amplitude or friction changes let misoriented parts pass reject gates."
+  url: "https://www.rnaautomation.com/insight/vibratory-bowl-feeder-part-orientation/"
+  quality: manufacturer
+emhart_glass:
+  cite: "Emhart Glass (Bucher Emhart Glass), Glass container defects: causes and remedies, BEG BR0060 Rev A."
+  locator: "Sections 1 to 5 (finish, neck, shoulder, sidewall and body, base and bottom); page numbers given per entry."
+  url: "https://emhartglass.com/sites/default/files/publications/2024-07/BEG_BR0060RevA-Defect_Guide-WEB.pdf"
+  quality: manufacturer
+eu_1284_2002:
+  cite: "Commission Regulation (EC) No 1284/2002 laying down the marketing standard for hazelnuts in shell (adopts the UNECE standard)."
+  locator: "Annex, sections II (minimum requirements) and IV (tolerances); Appendix II, definitions of terms and defects."
+  url: "https://faolex.fao.org/docs/pdf/eur36679.pdf"
+  quality: regulation
+dks_2992:
+  cite: "DKS 2992:2023, Raw and roasted hazelnut kernels - Specification (Kenya Bureau of Standards, based on UNECE DDP-04)."
+  locator: "Clause 3 (definitions: damage/defects, other defects, split, broken, foreign matter); Annex A (tolerances)."
+  url: "https://members.wto.org/crnattachments/2024/TBT/KEN/24_00723_00_e.pdf"
+  quality: standard
+hd_308:
+  cite: "CENELEC HD 308 S2, Identification of cores in cables and flexible cords (as summarised by Nexans and Prysmian)."
+  locator: "Brown, black, grey for line conductors; blue for neutral; green-yellow for protective earth."
+  url: "https://uk.prysmian.com/media/news/understanding-core-colours"
+  quality: secondary
+cable_extrusion:
+  cite: "Australian Energy Regulator, XLPE cable technical review; Jicable 2019 paper E7-22 on insulation surface topography."
+  locator: "Extrusion defects: voids, foreign inclusions, thickness faults and eccentricity, scorch, surface scratches."
+  url: "https://aer.gov.au/system/files/REFCL2.10%20XLPE%20cable%20review%20v1.0.pdf"
+  quality: secondary
+igus_cable:
+  cite: "igus, Unharnessed cables: dictionary of defects."
+  locator: "Core rupture from broken strand wires; corkscrew deformation."
+  url: "https://igus.co.uk/info/unharnessed-cables-dictionary-of-defects"
+  quality: manufacturer
+capsugel_qa:
+  cite: "Capsugel, Quality assurance and quality control view point on pharmaceutical preparations in hard gelatin capsules."
+  locator: "Defects such as holes, splits, cuttings, double caps and telescoped capsules."
+  url: "https://www.capsugel.com/cpsl-web/kc/library/quality-assurance-quality-control-view-point-on-pharmaceutical-preparations-in-hard-gelatin-capsules.pdf"
+  quality: manufacturer
+lachman:
+  cite: "L. Lachman, H. A. Lieberman and J. L. Kanig, The Theory and Practice of Industrial Pharmacy, 3rd ed. Lea & Febiger, 1986, ch. 11 (Tablets)."
+  locator: "Tablet processing problems: capping, lamination, chipping, cracking, picking, sticking, mottling, double impression."
+  url: ""
+  quality: textbook
+ipc_a_610_nasa:
+  cite: "IPC-A-610, Acceptability of Electronic Assemblies, as illustrated in NASA Workmanship Standards, through-hole component mounting."
+  locator: "Component orientation (polarity), lead forming and damage, body damage, lead protrusion and clinching."
+  url: "https://workmanship.nasa.gov/lib/insp/2%20books/links/sections/files/610.pdf"
+  quality: standard
+cirp_toothbrush:
+  cite: "Deep-learning inspection of toothbrush bristles, Procedia CIRP (2023), Politecnico di Torino repository."
+  locator: "Defects of bristle stapling (tufting) cause scrap and rework."
+  url: "https://iris.polito.it/retrieve/handle/11583/3001083/d837146a-3586-49bc-b0f5-a2d41b727c95/1-s2.0-S2212827123004110-main.pdf"
+  quality: peer_reviewed
+brush_patent:
+  cite: "US Patent 6,893,100, Methods and apparatus for automated brush assembly."
+  locator: "Defective or missing tufts; optical inspection of tuft carriers."
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6893100"
+  quality: secondary
+moulding_defects:
+  cite: "Xometry, Injection molding defects and how to prevent them."
+  locator: "Short shot, flash, sink marks, burn marks, weld lines, warpage."
+  url: "https://www.xometry.com/resources/injection-molding/defects-in-injection-molding/"
+  quality: secondary
+zipper_inspection:
+  cite: "Fibre2Fashion, How to identify faulty zippers with your naked eyes; Racklify, Button and zipper check failures."
+  locator: "Missing, crooked and mismeshed teeth; deformed teeth from moulding or handling; tape fraying."
+  url: "https://fibre2fashion.com/industry-article/7994/how-to-identify-faulty-zippers-with-your-naked-eyes"
+  quality: secondary
+astm_d2050:
+  cite: "ASTM D2050, Standard Terminology Relating to Fasteners and Closures Used with Textiles."
+  locator: "Names of zipper parts (elements/teeth, tape, slider, stops)."
+  url: "https://store.astm.org/d2050-13.html"
+  quality: standard
+pharmaguideline_capsules:
+  cite: "Pharmaguideline forum, Defects in hard gelatin capsules (summarising US Federal Standard No. 285A, 1976)."
+  locator: "Major defects: cracks, breaks, pinholes, splits. Minor: pits, dents, thin areas, specks, spots, blemishes."
+  url: "https://ask.pharmaguideline.com/t/defects-in-hard-gelatin-capsules/866"
+  quality: secondary
+capsugel_sigma:
+  cite: "Capsugel, Reduced risk and faster time to market with Sigma quality hard capsules."
+  locator: "Sensitivity to minor visual and print defects."
+  url: "https://www.capsugel.com/cpsl-web/files/Reduced-Risk-and-Faster-Time-to-Market-with-Sigma-Quality-Hard-Capsules.pdf"
+  quality: manufacturer
+astm_e1444:
+  cite: "ASTM E1444/E1444M-22a, Standard Practice for Magnetic Particle Testing. ASTM International."
+  locator: "Scope: magnetic particle testing to detect cracks and other discontinuities on or near the surface of ferromagnetic materials."
+  url: "https://store.astm.org/e1444_e1444m-22a.html"
+  quality: standard
+iso_898_1:
+  cite: "ISO 898-1:2013, Mechanical properties of fasteners made of carbon steel and alloy steel - Part 1: Bolts, screws and studs with specified property classes."
+  locator: "Test methods: decarburization test (hardness and microscopic methods); clause to be checked by the author."
+  url: "https://www.iso.org/standard/60542.html"
+  quality: standard
+candlescience:
+  cite: "CandleScience (candle wax and supplies maker), Soy wax troubleshooting guide; support articles on surface flaws and wet spots."
+  locator: "Sinkholes, frosting, surface cracks and holes from trapped air, wet spots."
+  url: "https://www.candlescience.com/wax/soy-wax-trouble-shooting-guide/"
+  quality: manufacturer
+candle_guides:
+  cite: "Candle supply troubleshooting guides (Supplies for Candles UK; Eroma), wick and pouring problems."
+  locator: "Wick not centred or leaning; uneven burn (to be checked)."
+  url: "https://www.suppliesforcandles.co.uk/trouble-shooting/"
+  quality: secondary
+gelita_leakers:
+  cite: "GELITA (gelatin maker), Softgel manufacturer survey reveals extent of leakage issues."
+  locator: "Leakers occur when softgel seams are not properly sealed; causes include machine speed, processing temperature, shell raw materials and fill."
+  url: "https://www.gelita.com/en/knowledge/blog/softgel-manufacturer-survey-reveals-extent-leakage-issues"
+  quality: manufacturer
+softgel_patent:
+  cite: "US Patent 9,433,559, Method and apparatus for the manufacture of softgels."
+  locator: "Background: poor sealing strength and crooked sealing; dimples in the shell and bubbles in the fill found at inspection."
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9433559"
+  quality: secondary
+asean_cashew:
+  cite: "ASEAN Standard for Cashew Kernels (ASEAN Stan, 2011), referencing UNECE Standard DDP-17."
+  locator: "Grades and defects: scorched kernels, butts, splits and pieces, spotted kernels, insect damage, minimum requirements."
+  url: "https://bafs.da.gov.ph/bafs_admin/admin_page/ASEANStandards/20%20ASEAN%20STANDARD%20FOR%20CASHEW%20KERNERLS%20(2011).pdf"
+  quality: standard
+iso_6477:
+  cite: "ISO 6477:1988, Cashew kernels - Specification."
+  locator: "Definitions of kernel grades and defects (full text to be checked)."
+  url: "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+6477-1988.pdf"
+  quality: standard
+gum_coating_patent:
+  cite: "Canadian Patent CA 2170498 C, Chewing gum pellet having a hard coating containing erythritol."
+  locator: "Background: problems of hard pellet coatings such as chipping, flaking and cracking (to be checked)."
+  url: "https://patents.google.com/patent/CA2170498C/en"
+  quality: secondary
+xylitol_patent:
+  cite: "US Patent 11,166,474, Tempered xylitol coating for chewing gums."
+  locator: "Background: xylitol crystallises quickly, giving a bumpy or pitted coating surface (to be checked)."
+  url: "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11166474"
+  quality: secondary
+ingredion_snacks:
+  cite: "Ingredion (starch and ingredient maker), Troubleshooting extruded snacks: expert article."
+  locator: "Stickiness after extrusion from excess moisture or starch degradation; shape and cutting defects."
+  url: "https://www.ingredion.com/na/en-us/solving-a-challenge/resource-library/troubleshooting-extruded-snacks-expert-article.html"
+  quality: manufacturer
+massey_pellets:
+  cite: "Massey University thesis on third-generation extruded snack pellets (drying and pellet checking)."
+  locator: "Pellet checking controlled by fibre addition and staged drying with a pre-drying step."
+  url: "https://mro.massey.ac.nz/bitstreams/5c758173-fc19-4cf8-8890-11373897699e/download"
+  quality: peer_reviewed
+codex_rcp67:
+  cite: "Codex Alimentarius CAC/RCP 67-2009, Code of practice for the reduction of acrylamide in foods."
+  locator: "Frying: temperature and time control, colour as an indicator, removal of dark pieces."
+  url: "https://www.fao.org/fao-who-codexalimentarius/"
+  quality: standard
+epa_ap42_pasta:
+  cite: "US EPA, AP-42 Section 9.9.5, Pasta manufacturing (1995)."
+  locator: "Drying: the surface dries faster than the inside; if dried too quickly the pasta will crack."
+  url: "https://gaftp.epa.gov/ap42/ch09/s095/final/c9s095_aug1995.pdf"
+  quality: secondary
+frontiers_pasta:
+  cite: "Review of pasta production and quality, Frontiers in Food Science and Technology (2024), doi:10.3389/frfst.2024.1416654."
+  locator: "Specks, discoloration and white spots; drying, bubbles and breakage (to be checked)."
+  url: "https://www.frontiersin.org/articles/10.3389/frfst.2024.1416654"
+  quality: peer_reviewed

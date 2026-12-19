@@ -1,0 +1,54 @@
+# Part marks: each part outlined once on one good photo of the product (good_0.png, 448 x 448 pixels), as simple
+# shapes a person would click: circle [cx, cy, r], ellipse [cx, cy, rx, ry], box [x0, y0, x1, y1], or another part
+# ({part: name}). A part is the union of its shapes, minus any 'minus' shapes, kept only where it also lies in an
+# 'and' shape. Only good photos are marked; no defect is shown.
+#
+# align: image    - the product is always framed the same way, so marks scale with the photo
+# align: object   - marks follow the object's position, size and rotation (its principal axes); if the object could
+#                   be either way round, the orientation that matches the marked photo best is used
+# align: register - each photo is shifted onto the marked photo (cross-correlation of blurred photos), for a product that is framed
+#                   the same way but moves a little in the frame
+#
+# A product photographed from more than one viewpoint can list several marked photos under 'views:' (each with its
+# own ref, size, align, object and parts); each new photo uses the view it resembles most.
+#
+# Used in place of the card layout and the detector for the parts listed here.
+cable:
+  ref: good_0.png
+  size: [448, 448]
+  align: register
+  object: [{circle: [221, 223, 193]}]
+  parts:
+    conductor: [{circle: [232, 164, 40]}, {circle: [154, 282, 40]}, {circle: [295, 279, 40]}]
+    core insulation:
+      shapes: [{circle: [228, 144, 70]}, {circle: [158, 265, 67]}, {circle: [295, 272, 67]}]
+      minus: [{part: conductor}]
+    outer sheath:
+      shapes: [{part: object}]
+      minus: [{circle: [228, 144, 70]}, {circle: [158, 265, 67]}, {circle: [295, 272, 67]}]
+capsule:
+  size: [448, 448]
+  align: object
+  object: [{box: [92, 160, 352, 283]}, {circle: [92, 221, 61]}, {circle: [351, 221, 61]}]
+  parts:
+    capsule cap:
+      shapes: [{part: object}]
+      and: [{box: [0, 0, 230, 448]}]
+    capsule body:
+      shapes: [{part: object}]
+      and: [{box: [230, 0, 448, 448]}]
+    joint:
+      shapes: [{part: object}]
+      and: [{box: [220, 0, 240, 448]}]
+    printed text: [{box: [240, 207, 352, 250]}, {box: [103, 241, 221, 275]}]
+toothbrush:
+  ref: good_0.png
+  size: [448, 448]
+  align: register
+  object: [{ellipse: [223, 212, 83, 190]}, {box: [186, 390, 262, 448]}]
+  parts:
+    bristle field: [{ellipse: [220, 214, 70, 182]}]
+    brush head: [{ellipse: [223, 212, 83, 190]}]
+    handle:
+      shapes: [{box: [186, 390, 262, 448]}]
+      minus: [{ellipse: [223, 212, 83, 182]}]

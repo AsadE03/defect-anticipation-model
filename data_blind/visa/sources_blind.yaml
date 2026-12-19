@@ -1,0 +1,184 @@
+candlescience_soy:
+  cite: CandleScience. Soy Wax Trouble Shooting Guide. CandleScience (candle supply manufacturer), web guide.
+  locator: 'Headings: Sink Holes; Pull away or wet spots; Cracks on the surface; Rough, uneven surface; Air bubbles in melted wax; Off-center wick; Wax Discoloring'
+  url: https://candlescience.com/wax/soy-wax-trouble-shooting-guide/
+  quality: manufacturer
+candleshack_paraffin:
+  cite: 'Candle Shack. Working with Paraffin Wax: Tips & Fixes. Candle Shack (candle supplies), blog.'
+  locator: Dipping wax section (centre contracts most on cooling); Jump lines section; Single pour method step 3 (cool on a flat surface for a smooth top)
+  url: https://candle-shack.co.uk/blogs/all-blogs/working-with-paraffin-waxes
+  quality: manufacturer
+terre_wick:
+  cite: Terre de Bougies. Problems with candle wicks. terre-de-bougies.com blog.
+  locator: Wick placed too far to the side or leaning; wick inserted too loosely topples
+  url: https://www.terre-de-bougies.com/en/blogs/news/problems-candle-wick
+  quality: manufacturer
+banner_us5200191:
+  cite: Banner Gelatin Products Corp. US 5,200,191 A, Softgel manufacturing process.
+  locator: 'Background: dimples in the shell and bubbles in the fill found at inspection; drying at 21-24 C and 20-40% RH'
+  url: https://patents.google.com/patent/US5200191
+  quality: manufacturer
+gelita_leakers:
+  cite: Pfoehler, J. Softgel Manufacturer Survey Reveals Extent of Leakage Issues. GELITA AG blog.
+  locator: Leakers depend on fill system; seam thickness; machine speed and drying time/temperature adjustments; leakers found during or after drying in tumblers and trays; leaks also in storage, transport,
+    packaging
+  url: https://www.gelita.com/en/knowledge/blog/softgel-manufacturer-survey-reveals-extent-leakage-issues
+  quality: manufacturer
+pharmtech_softgel_testing:
+  cite: 'Freeman, C.; Freeman, C. Best Practice: Testing Softgel Capsules. Pharmaceutical Technology, 4 April 2016.'
+  locator: Seal strength by wide compression probe; 2 mm penetration probe rupture point; hardness and elasticity vs brittleness; bursting during packaging and transport
+  url: https://pharmtech.com/view/best-practice-testing-softgel-capsules
+  quality: secondary
+ruida_softgel:
+  cite: Ruida Packing Machinery Co. Ltd. Softgel sticking and drying article. DirectIndustry trends page.
+  locator: Sticking caused by residual surface moisture from inadequate drying/cooling; seam split in storage
+  url: https://trends.directindustry.com/ruida-packing-machinery-co-ltd/project-4617288-1184412.html
+  quality: manufacturer
+linkedin_capsule_defects:
+  cite: Karim, H. Defects in capsules, industrial pharmacy. LinkedIn post.
+  locator: Excess moisture makes capsules soft, sticky and deformed
+  url: https://pk.linkedin.com/in/hira-karim
+  quality: secondary
+kimmyfarm_afi:
+  cite: Kimmy Farm VN. AFI standards and export specifications for cashew kernels. 28 July 2021.
+  locator: 'Definitions: scorched, spotted, speckled, insect damage, mould, adhering testa (>2 mm), whole, foreign material (shell fragments), blemish/discoloured (>3 mm), rancidity'
+  url: https://kimmyfarm.com/en/afi-standards-and-export-specifications-for-cashew-kernels
+  quality: secondary
+tanzania_wto_cashew:
+  cite: Tanzania Bureau of Standards. Tanzania Standard for cashew kernels, draft notified to the WTO TBT committee (attachment 18_2996_00_e, 2018).
+  locator: Aflatoxin limits (B1 5 ppb, total 10 ppb); storage insect control
+  url: https://members.wto.org/crnattachments/2018/TBT/TZA/18_2996_00_e.pdf
+  quality: standard
+agri_institute_cashew:
+  cite: Agriculture Institute. Preventing quality deterioration of cashew kernels. agriculture.institute.
+  locator: Kernels hygroscopic, dry to 3-5% moisture; peroxide value export limit 5 meq/kg; FFA 1.5%; roasted kernels at 11% moisture mould in 10 days
+  url: https://agriculture.institute/post-harvest-mgt-value-addition/preventing-quality-deterioration-cashew-kernels
+  quality: secondary
+wiki_pasta_processing:
+  cite: Wikipedia contributors. Pasta processing. Wikipedia.
+  locator: 'Extrusion: vacuum removes air, otherwise bubbles decrease strength and breakage hours to days after drying, oxidised pigments give white chalky appearance; Drying: too fast cracks, too slow
+    moulds'
+  url: https://en.wikipedia.org/wiki/Pasta_processing
+  quality: secondary
+usda_cid_pasta:
+  cite: 'USDA Agricultural Marketing Service. Commercial Item Description: Pasta Products, Enriched and Whole Wheat.'
+  locator: 'Defects: black specks, distorted units, cracks, rough surface, pock marks; not more than 10 percent by weight'
+  url: https://www.ams.usda.gov/sites/default/files/media/CID%20Pasta%20Products%2C%20Enriched%20and%20Whole%20Wheat.pdf
+  quality: regulation
+caprotti_pasta:
+  cite: Caprotti, G. Pasta manufacturing notes (compiled 6 May 2021, updated 14 September 2024). giuseppecaprotti.it.
+  locator: Black, red or white spots from impure semolina; poor mixing gives discoloration or spots; too-dry dough cracks at extrusion; fast drying fractures gluten mesh
+  url: https://www.giuseppecaprotti.it/?p=109149
+  quality: secondary
+gomc_panning:
+  cite: The Manufacturing Confectioner. Panning technical article (PDF 200408039).
+  locator: Slow-drying charge makes pieces stick as doubles; fast drying makes surface rough; more dusting powder weakens shell; flat-sided centres tend to form doubles
+  url: https://www.gomc.com/firstpage/200408039.pdf
+  quality: secondary
+hartel_panning:
+  cite: 'Hartel, R.W.; von Elbe, J.H.; Hofberger, R. Panning. In: Confectionery Science and Technology, Springer, 2018, ch. 13. doi:10.1007/978-3-319-61742-8_13'
+  locator: Hard-panned shell is highly crystalline, hard and brittle
+  url: https://dx.doi.org/10.1007/978-3-319-61742-8_13
+  quality: textbook
+cornell_crystal_coating:
+  cite: Cornell Maple Program. Crystal coating (sugar-panned maple candy) fact sheet, 2023.
+  locator: Uncontrolled syrup gives uneven or mottled colour; drying conditions cause uneven drying and crystallisation
+  url: https://blogs.cornell.edu/cornellmaple/files/2023/09/CrystalCoating_FactSheet_webaccessible.pdf
+  quality: secondary
+warner_us5135760:
+  cite: Warner-Lambert Co. US 5,135,760 A, Reducing sugar lumps by dual gum base injection in a corotating twin screw extruder.
+  locator: 'Background: incomplete mixing results in agglomerations of powdered gum base and/or sugar; visible agglomerations'
+  url: https://patents.google.com/patent/US5135760
+  quality: manufacturer
+gum_forming_patent:
+  cite: Intercontinental Great Brands LLC. US 11,122,815 B2, System and method for forming and cooling chewing gum.
+  locator: 'Conventional line: rolled to reduced thickness and scored; roller-formed thickness variance; powder dusting to prevent sticking'
+  url: https://patents.google.com/patent/US11122815
+  quality: manufacturer
+sheeted_gum_patent:
+  cite: US 5,538,742, Multi-phase sheeted chewing gum and method and apparatus for making.
+  locator: Sheeting machines score the sheet along length and width; sticks produced by breaking along score lines
+  url: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5538742
+  quality: manufacturer
+coated_confection_patent:
+  cite: US 8,048,470, Coated confectionary product.
+  locator: Hard shells brittle, may chip off or break in packaging
+  url: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8048470
+  quality: manufacturer
+fritolay_us7931928:
+  cite: Frito-Lay North America Inc. US 7,931,928 B2, Pellet drying process.
+  locator: 'Surface-only moisture loss: pellets will not puff or expand properly; case hardening; stress cracks from internal pressure; dried to 5-15% moisture'
+  url: https://patents.google.com/patent/US7931928
+  quality: manufacturer
+potatopro_pellets:
+  cite: PotatoPro. Snackpellets. potatopro.com, updated 27 May 2026.
+  locator: 'Moisture absorption reduces expansion; expansion depends on starch, moisture, thickness; deep frying increases fat; (search excerpt: small deviations in hydration, extrusion temperature or drying
+    cause poor expansion, blistering, oil uptake, colour defects)'
+  url: https://www.potatopro.com/nl/about/snackpellets
+  quality: secondary
+davis_standard_pellet:
+  cite: Davis-Standard. Troubleshooting Common Pellet Quality Issues. Blog, 14 June 2021.
+  locator: Issues 6/13 long or irregular length (knife speed, frozen die holes, uneven die heating); Issue 5 tails; Issues 1/3 twins and chains; Issue 2 fines
+  url: https://davis-standard.com/custom_blog/troubleshooting-common-pellet-quality-issues/
+  quality: manufacturer
+ufs_safoi_frying:
+  cite: University of the Free State / SAFOI. Frying tips.
+  locator: Fines carbonise and give burnt flavour; degraded oil foams; poor quality oil gives greasy food
+  url: https://www.ufs.ac.za/natagri/departments-and-divisions/microbiology-and-biochemistry-home/microbialunlisted-pages/safoi-frying-tips
+  quality: secondary
+jafc_acrylamide_frying:
+  cite: Reduction of acrylamide level in french fries by employing a temperature program during frying. J. Agric. Food Chem. (PubMed 18624439).
+  locator: 'Abstract: lowering oil temperature in the final frying stage roughly halves acrylamide'
+  url: https://pubmed.ncbi.nlm.nih.gov/18624439/
+  quality: peer_reviewed
+chainvey_breakage:
+  cite: MPE Chain-Vey. Reducing Product Breakage in Snack Food Production with Chain-Vey Conveyors.
+  locator: Breakage results from impact, vibration and uncontrolled movement at transfers and drops
+  url: https://www.mpechicago.com/reducing-product-breakage-in-snack-food-production-with-chain-vey-conveyors/
+  quality: manufacturer
+altium_assembly_defects:
+  cite: Dunn, T. Common PCB Assembly Defects You Should Know. Altium Resources, 20 Nov 2023 (updated 12 June 2026).
+  locator: 'Headings: Solder Bridging; Tombstoning; Insufficient Solder; Component Misalignment; Solder Balls; Cold Solder Joints; Lifted or Missing Pads; Missing Components; Wrong Components / Polarity;
+    Warped or Bent Components'
+  url: https://resources.altium.com/p/common-pcb-assembly-defects-you-should-know
+  quality: secondary
+jlcpcb_joint_inspection:
+  cite: 'JLCPCB. Solder Joint Inspection in PCB Manufacturing: A Complete Guide to Catching Defects Early. JLCPCB blog.'
+  locator: How 3D AOI works; Layered inspection strategy (3D AOI, ICT/flying probe); X-ray inspection (hidden joints, voids, barrel fill); Types of defects (cold joint grainy; head-in-pillow)
+  url: https://jlcpcb.com/blog/pcb-solder-joint-inspection
+  quality: manufacturer
+jlcpcb_receiving:
+  cite: JLCPCB. PCBA customer receiving and unpacking guide. JLCPCB help centre.
+  locator: Hold by edges; do not grip ICs or through-hole parts; stacking knocks off SMD parts and scratches solder mask; ESD shielding bags
+  url: https://jlcpcb.com/help/article/pcba-customer-receiving-unpacking-guide
+  quality: manufacturer
+bme_stencil:
+  cite: MECA courses (Budapest University of Technology and Economics, Dept. of Electronics Technology). 3.3 Troubleshooting stencil printing failures.
+  locator: Insufficient paste transfer leads to open joints; paste bleeding under stencil leads to bridging; smearing reduced by lower squeegee pressure
+  url: https://www.ett.bme.hu/meca/Courses/AIT/3_3.html
+  quality: textbook
+bme_wave:
+  cite: MECA courses (Budapest University of Technology and Economics, Dept. of Electronics Technology). 6.3 Troubleshooting wave soldering defects.
+  locator: Insufficient hole fill; icicles/bridging; solder balling; skips/open joints; cosmetic appearance (excess flux, ineffective cleaning)
+  url: https://www.ett.bme.hu/meca/Courses/AIT/6_3.html
+  quality: textbook
+epectec_hole_fill:
+  cite: 'Epec Engineered Technologies. Wave Soldering Defects: Inconsistent or Poor Hole Fill.'
+  locator: 'Causes: preheat too low, poor flux penetration, missed wave, legend contamination, thin solder leveling'
+  url: https://www.epectec.com/pcb/wave-soldering-defects/inconsistent-or-poor-hole-fill.html
+  quality: manufacturer
+bestpcbs_mask:
+  cite: Best Technology (bestpcbs). Solder mask defects. Blog, August 2026.
+  locator: Peeling/blistering causes; registration shift; exposed copper from handling and rework; mask on pads reduces solderable area
+  url: https://www.bestpcbs.com/blog/2026/08/solder-mask-defects/?format=md
+  quality: manufacturer
+allpcb_visual:
+  cite: 'ALLPCB. The Beginner''s Guide to Visual PCB Inspection: Identifying Common Defects.'
+  locator: Section 3 manufacturing errors (delamination bubbles); Section 4 contamination (flux residue brownish sticky film); Section 5 scratches/cracks
+  url: https://www.allpcb.com/allelectrohub/the-beginners-guide-to-visual-pcb-inspection-identifying-common-defects
+  quality: manufacturer
+allpcb_ipc600_checklist:
+  cite: 'ALLPCB. The Ultimate IPC-A-600 Inspection Checklist: Ensuring PCB Quality.'
+  locator: 'Silkscreen: reference designators and polarity marks clear, legible and correctly positioned'
+  url: https://www.allpcb.com/allelectrohub/the-ultimate-ipc-a-600-inspection-checklist-ensuring-pcb-quality
+  quality: manufacturer

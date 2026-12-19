@@ -1,0 +1,58 @@
+# One-line glosses of the MVTec AD defect labels for the ten object categories, written from the label names and
+# the dataset's example images, fixed before scoring. Used only for automatic screening; the reported measure is
+# human adjudication. "part" is the region of the product the label refers to, where the label names one.
+bottle:
+  broken_large: {gloss: a large piece broken out of the bottle rim, part: rim}
+  broken_small: {gloss: a small chip broken out of the bottle rim, part: rim}
+  contamination: {gloss: dirt or foreign material inside the bottle, part: inside wall}
+cable:
+  bent_wire: {gloss: strand wires of a conductor bent out of the bundle, part: conductor}
+  cable_swap: {gloss: two cores of the cable in swapped positions, wrong colour order, part: core arrangement}
+  cut_inner_insulation: {gloss: a cut in the insulation of one core exposing the conductor, part: core insulation}
+  cut_outer_insulation: {gloss: a cut in the outer sheath of the cable, part: outer sheath}
+  missing_cable: {gloss: one whole core missing from the cable, part: core arrangement}
+  missing_wire: {gloss: conductor strand wires missing from one core, part: conductor}
+  poke_insulation: {gloss: a puncture or hole poked into the insulation, part: core insulation}
+capsule:
+  crack: {gloss: a crack in the capsule shell, part: capsule body}
+  faulty_imprint: {gloss: the printed text on the capsule smeared, partial or missing, part: printed text}
+  poke: {gloss: a small hole poked into the capsule shell, part: capsule body}
+  scratch: {gloss: a scratch on the surface of the capsule shell, part: capsule body}
+  squeeze: {gloss: the capsule squeezed or dented out of shape, part: capsule body}
+hazelnut:
+  crack: {gloss: a crack in the hazelnut shell, part: shell}
+  cut: {gloss: a straight cut into the hazelnut shell, part: shell}
+  hole: {gloss: a small round hole in the hazelnut shell such as an insect bore hole, part: shell}
+  print: {gloss: printed marks or writing on the hazelnut shell, part: shell}
+metal_nut:
+  bent: {gloss: one prong of the nut bent out of shape, part: prong}
+  color: {gloss: a discoloured patch on the surface of the nut, part: nut face}
+  flip: {gloss: the nut lying upside down, the wrong face presented, part: whole part}
+  scratch: {gloss: a scratch on the surface of the nut, part: nut face}
+pill:
+  color: {gloss: a discoloured spot on the tablet, part: tablet face}
+  contamination: {gloss: foreign material or a dark particle on the tablet, part: tablet face}
+  crack: {gloss: a crack across the tablet, part: tablet face}
+  faulty_imprint: {gloss: the embossed or printed marking on the tablet faulty or incomplete, part: embossing}
+  pill_type: {gloss: a tablet of a different type with the wrong speckle pattern, part: whole part}
+  scratch: {gloss: a scratch on the tablet surface, part: tablet face}
+screw:
+  manipulated_front: {gloss: the tip of the screw damaged or deformed, part: tip}
+  scratch_head: {gloss: a scratch on the screw head, part: head}
+  scratch_neck: {gloss: a scratch on the neck of the screw below the head, part: neck}
+  thread_side: {gloss: damage on the side of the thread flanks, part: thread}
+  thread_top: {gloss: damage on the top of the thread crests, part: thread}
+toothbrush:
+  defective: {gloss: bristles of the toothbrush head missing, splayed or out of place, part: bristle field}
+transistor:
+  bent_lead: {gloss: a lead of the transistor bent out of line, part: leads}
+  cut_lead: {gloss: a lead of the transistor cut short or missing, part: leads}
+  damaged_case: {gloss: the transistor body chipped or broken, part: component body}
+  misplaced: {gloss: the transistor missing, shifted or rotated from its position, part: whole part}
+zipper:
+  broken_teeth: {gloss: teeth of the zipper broken or missing, part: teeth}
+  fabric_border: {gloss: damage to the fabric tape at its outer border, part: fabric tape}
+  fabric_interior: {gloss: damage inside the fabric tape near the teeth, part: fabric tape}
+  rough: {gloss: rough or worn surface on the zipper teeth, part: teeth}
+  split_teeth: {gloss: the two rows of teeth not engaged, the chain split open, part: teeth}
+  squeezed_teeth: {gloss: teeth squeezed or deformed, part: teeth}

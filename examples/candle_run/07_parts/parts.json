@@ -1,0 +1,35 @@
+{
+ "parts": [
+  "candle rim",
+  "candle top",
+  "wick"
+ ],
+ "report": {
+  "object": {
+   "score": 0.558,
+   "area": 0.0887
+  },
+  "candle rim": {
+   "fallback": true,
+   "reason": "part not smaller than the object",
+   "score": 0.69,
+   "area": 0.0887,
+   "source": "object"
+  },
+  "candle top": {
+   "fallback": true,
+   "reason": "part not smaller than the object",
+   "score": 0.669,
+   "area": 0.0887,
+   "source": "object"
+  },
+  "wick": {
+   "fallback": true,
+   "reason": "part not smaller than the object",
+   "score": 0.77,
+   "area": 0.0887,
+   "source": "object"
+  }
+ },
+ "how": "object: None; candle rim: object; candle top: object; wick: object"
+}

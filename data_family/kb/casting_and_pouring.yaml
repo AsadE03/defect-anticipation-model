@@ -1,0 +1,264 @@
+- id: fam.cast.gas_porosity
+  process: [die casting, resin casting]
+  mode: gas porosity
+  synonyms: [gas porosity, gas holes, blowholes, pores, entrapped air]
+  feature_type: [whole, surface]
+  mechanism: Gas dissolved in the melt or entrapped during filling is expelled during solidification and stays as round pores.
+  visual_descriptors: inside the part, invisible from above; round smooth-walled holes appear only where a pore breaks a surface or a machined face
+  render_class: not_visual
+  detectability: other_imaging
+  shape: spot
+  check_with: {method: "X-ray radiography or X-ray micro-computed tomography; metallographic sections", measures: "pore size, shape (sphericity) and distribution", source: {key: nourian_2020_hpdc, locator: "Sections 3.1-3.2 and Figure 6: metallography and micro-CT defect evaluation, gas vs shrinkage pore shape"}}
+  examples: [die-cast housings, brackets, resin castings]
+  source: {key: nourian_2020_hpdc, locator: "Section 1 Introduction: gas porosity from reaction of water vapour and melt, expelled during solidification"}
+- id: fam.cast.shrinkage_porosity
+  process: [die casting]
+  materials: [metal]
+  mode: shrinkage porosity
+  synonyms: [shrink porosity, shrinkage cavity, sponge, shrink holes]
+  feature_type: [whole]
+  mechanism: Metal contracting as thick or isolated sections solidify cannot be fed, leaving irregular cavities, worst with non-uniform walls and abrupt section changes.
+  visual_descriptors: internal irregular branched cavities, not visible from above unless cut or machined open; open shrinkage can show as a sunken spot on a heavy section
+  render_class: not_visual
+  detectability: other_imaging
+  shape: spot
+  check_with: {method: "X-ray radiography / micro-CT or metallographic sectioning", measures: "shrinkage pore size and location", source: {key: nourian_2020_hpdc, locator: "Sections 3.1-3.2 and Figure 6: shrinkage pores as dendritic cavities"}}
+  examples: [die-cast housings, engine and transmission parts, heat sinks]
+  source: {key: dynacast_defects, locator: "'Shrink porosity': voids from shrinkage during solidification; non-uniform wall thickness and abrupt section transitions"}
+- id: fam.cast.cold_shut
+  process: [die casting]
+  materials: [metal]
+  mode: cold shut
+  synonyms: [cold shut, cold lap, unfused flow fronts]
+  feature_type: [surface, edge]
+  mechanism: Two fronts of liquid metal meet but do not fuse in the mould cavity because the metal or die is too cold or flow is too slow.
+  visual_descriptors: thin line or seam with rounded edges on the surface where two flows met, sometimes a visible gap
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [die-cast housings, thin-walled castings, decorative castings]
+  source: {key: wiki_casting_defect, locator: "'Pouring metal defects': cold shuts occur when two fronts of liquid metal do not fuse properly (Rao 1999)"}
+- id: fam.cast.misrun
+  process: [die casting, wax pouring, resin casting]
+  mode: misrun / non-fill
+  synonyms: [misrun, non-fill, short pour, incomplete casting]
+  feature_type: [edge, protrusion, whole]
+  mechanism: Material freezes or runs out before it fills the whole mould cavity, leaving part of the shape missing.
+  visual_descriptors: part incomplete, with rounded or missing edges, thin sections or features at the far end of the cavity
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [die-cast parts, moulded candles, resin castings]
+  source: {key: wiki_casting_defect, locator: "'Pouring metal defects': a misrun occurs when the liquid metal does not completely fill the mould cavity"}
+- id: fam.cast.flash
+  process: [die casting, resin casting, wax pouring]
+  mode: flash
+  synonyms: [flash, fin, flange, parting-line fin]
+  feature_type: [edge]
+  mechanism: Material escapes between mould halves because of insufficient clamping tonnage, worn or misaligned dies, or poor process settings.
+  visual_descriptors: thin fin or flange projecting from the parting line or around cores
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [die-cast parts, resin castings, moulded candles]
+  source: {key: dynacast_defects, locator: "'Flash': excess metal escapes between mold halves forming thin fins or flanges"}
+- id: fam.cast.soldering
+  process: [die casting]
+  materials: [metal]
+  mode: soldering (die sticking)
+  synonyms: [soldering, die soldering, sticking, drag]
+  feature_type: [surface]
+  mechanism: Localized hot spots, uneven cooling and poor flow erode or dissolve the die and let the casting weld to it, so metal tears on ejection.
+  visual_descriptors: rough, torn or built-up patch on the casting surface where it stuck to the die
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [die-cast housings, cores and bosses]
+  source: {key: dynacast_defects, locator: "'Soldering': thin metal layer on casting surface; die erosion from uneven cooling, hot spots, poor metal flow"}
+- id: fam.cast.flow_marks
+  process: [die casting]
+  materials: [metal]
+  mode: flow marks
+  synonyms: [flow lines, cold flow, swirl marks]
+  feature_type: [surface]
+  mechanism: Metal flow paths during filling, set by part geometry and gating and runner design, leave visible patterns on the surface.
+  visual_descriptors: visible streaks, swirls or lines on the surface tracing the metal flow
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [die-cast covers, decorative and plated castings]
+  source: {key: dynacast_defects, locator: "'Flow marks (cold flow, non-fill, etc.)': lines or streaks from metal flow; part geometry and gating"}
+- id: fam.cast.cracks
+  process: [die casting]
+  materials: [metal]
+  mode: cracks / hot tears
+  synonyms: [cracks, hot tears, hot cracking, shrink cracks]
+  feature_type: [surface, edge, joint]
+  mechanism: Stress concentration, rapid cooling and uneven thermal gradients crack the casting, especially while it is still hot and weak.
+  visual_descriptors: jagged, branched or straight cracks, often at corners, section changes or bosses
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [die-cast brackets, housings, frames]
+  source: {key: dynacast_defects, locator: "'Cracks': stress concentration, rapid cooling, uneven thermal gradients"}
+- id: fam.cast.blister
+  process: [die casting]
+  materials: [metal]
+  mode: blister
+  synonyms: [blister, surface blister, blowhole near surface]
+  feature_type: [surface]
+  mechanism: Large gas bubbles trapped just under the skin form raised blisters at the surface.
+  visual_descriptors: small rounded raised bump on the surface, sometimes burst open
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [die-cast housings, plated or painted castings]
+  source: {key: wiki_casting_defect, locator: "'Gas porosity': larger gas bubbles are called blowholes or blisters"}
+- id: fam.cast.oxide_inclusions
+  process: [die casting]
+  materials: [metal]
+  mode: oxide films and inclusions
+  synonyms: [oxide films, dross, inclusions, bifilms]
+  feature_type: [whole]
+  mechanism: Oxide films formed by surface turbulence during filling, or dross and oxides from the crucible, are trapped inside the casting.
+  visual_descriptors: not visible on an as-cast surface; seen only on fracture or polished sections as films or particles
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "metallographic sectioning or fracture surface examination", measures: "presence and size of oxide films and inclusions", source: {key: nourian_2020_hpdc, locator: "Section 3.1 Defect evaluation using metallography"}}
+  examples: [aluminium die castings, structural castings]
+  source: {key: nourian_2020_hpdc, locator: "Section 1 Introduction: oxide films formed during mould filling by surface turbulence or from the crucible"}
+- id: fam.cast.wax_sinkhole
+  process: [wax pouring]
+  materials: [wax]
+  mode: sinkhole / void near the wick
+  synonyms: [sink hole, sinkhole, cavity, hole by the wick]
+  feature_type: [surface, opening]
+  mechanism: Air trapped in the wax is released on cooling, and the surface sets before it can escape, leaving a void or collapsed area.
+  visual_descriptors: small hole, crater or collapsed area in the top surface, often next to the wick
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [container candles, pillar candles, wax melts]
+  source: {key: golden_wax_guide, locator: "'Sink holes': small hole next to wick once candle cools; air trapped in wax"}
+- id: fam.cast.wax_wet_spots
+  process: [wax pouring]
+  materials: [wax]
+  mode: pull-away / wet spots
+  synonyms: [wet spots, pull away, adhesion loss]
+  feature_type: [surface]
+  mechanism: Wax contracts as it cools, especially when pour or cooling temperature drops too fast, and separates from the container wall.
+  visual_descriptors: patches on the container side that look wet where wax has pulled away from the glass; not seen from above
+  render_class: photometric
+  detectability: other_imaging
+  shape: area
+  check_with: {method: "side view through the container wall", measures: "areas where wax has separated from the container", source: {key: candlescience_soy, locator: "'Pull away (wet spots)': areas on the jar sides that look wet"}}
+  examples: [container candles in glass]
+  source: {key: golden_wax_guide, locator: "'Pull-away or wet spots': wax contracts as it cools; air bubble voids; temperatures drop too quickly"}
+- id: fam.cast.wax_cracks
+  process: [wax pouring]
+  materials: [wax]
+  mode: surface cracks in wax
+  synonyms: [cracking, crack, shrink crack]
+  feature_type: [surface]
+  mechanism: Cooling that is too fast or too slow, and air bubbles in the wax, crack the surface as the wax shrinks.
+  visual_descriptors: thin or thick cracks in the top surface, often around the wick or in a ring
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [container candles, pillar candles]
+  source: {key: golden_wax_guide, locator: "'Cracking': thin or thick cracks, can be around the wick; cooling rate and air bubbles"}
+- id: fam.cast.wax_rough_surface
+  process: [wax pouring]
+  materials: [wax]
+  mode: rough or mottled surface
+  synonyms: [rough candle surface, mottling, bumpy top, pitted top]
+  feature_type: [surface]
+  mechanism: Pour or cooling temperatures that drop too quickly, or too much fragrance, give an uneven solidified surface.
+  visual_descriptors: mottled, bumpy or pitted top surface instead of a smooth one
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [container candles, wax melts]
+  source: {key: golden_wax_guide, locator: "'Rough candle surface': mottled or bumpy surface; temperatures drop too quickly, too much fragrance"}
+- id: fam.cast.wax_frosting
+  process: [wax pouring]
+  materials: [wax]
+  mode: frosting (surface crystal bloom)
+  synonyms: [frosting, bloom, white coating]
+  feature_type: [surface]
+  mechanism: Wax crystals grow on the surface of plant-based wax, faster after over-agitation, too hot a pour or too quick cooling.
+  visual_descriptors: whitish, chalky film or crystalline patches on top and sides
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [soy and plant-wax candles, wax melts]
+  source: {key: candlescience_soy, locator: "1 'White, chalky coating (frosting)'"}
+- id: fam.cast.wick_off_centre
+  process: [wax pouring]
+  materials: [wax]
+  mode: off-centre wick
+  synonyms: [off-center wick, misplaced wick, leaning wick]
+  feature_type: [protrusion, arrangement]
+  mechanism: The wick is not centred or held taut while the wax cools.
+  visual_descriptors: wick away from the centre of the top surface or tilted
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  examples: [container candles, pillar candles]
+  source: {key: candlescience_soy, locator: "17 'Off-center wick': not centered or held taut while cooling"}
+- id: fam.cast.resin_bubbles
+  process: [resin casting]
+  materials: [polymer]
+  mode: bubbles in cast resin
+  synonyms: [air bubbles, outgassing bubbles, pinholes, voids]
+  feature_type: [surface, whole]
+  mechanism: Air whipped in during mixing, or air released from porous inserts and surfaces as they warm (outgassing), is trapped as the resin gels.
+  visual_descriptors: round clear bubbles inside clear resin or small pinholes and craters on the surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [clear resin castings, encapsulated objects, resin coatings]
+  source: {key: west_system_faq, locator: "10 'Bubbles in Epoxy Coating': outgassing; 11 'Pinholes'"}
+- id: fam.cast.resin_uncured
+  process: [resin casting]
+  materials: [polymer]
+  mode: uncured or tacky resin
+  synonyms: [soft cure, sticky resin, undercure, tacky spots]
+  feature_type: [surface, whole]
+  mechanism: Off-ratio resin and hardener, poor mixing or low temperature stop the resin from fully curing.
+  visual_descriptors: little visible from above; sometimes glossy wet-looking or smeared patches
+  render_class: not_visual
+  detectability: not_visual
+  shape: area
+  check_with: {method: "touch / tack check of the cured surface", measures: "soft or sticky spots", source: {key: artresin_troubleshooting, locator: "'Uncured, Sticky Resin': sticky spots from poor mixing or wrong ratio"}}
+  examples: [resin castings, resin coatings, encapsulations]
+  source: {key: west_system_faq, locator: "1 'Epoxy Didn't Cure': off ratio, low temperature, poor blending"}
+- id: fam.cast.resin_cloudy
+  process: [resin casting]
+  materials: [polymer]
+  mode: cloudiness in clear resin
+  synonyms: [cloudy resin, haze, milky cure]
+  feature_type: [surface, whole]
+  mechanism: Moisture from condensation or humidity reacts with the hardener, and trapped fine air adds haze.
+  visual_descriptors: milky or hazy areas in what should be clear resin
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [clear resin castings, coatings]
+  source: {key: west_system_faq, locator: "3 'Clear Coating Turned Cloudy': moisture reacting with hardener, trapped air"}
+- id: fam.cast.amine_blush
+  process: [resin casting]
+  materials: [polymer]
+  mode: amine blush (waxy surface film)
+  synonyms: [amine blush, waxy film, blushing]
+  feature_type: [surface]
+  mechanism: Under certain cure conditions the amine hardener reacts at the surface and leaves a water-soluble waxy by-product.
+  visual_descriptors: dull, greasy or waxy film on the cured surface
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [epoxy castings, epoxy coatings]
+  source: {key: west_system_faq, locator: "4 'Waxy Film (Amine Blush)'"}

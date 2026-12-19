@@ -1,0 +1,251 @@
+- id: fam.dose.capping
+  process: [tablet compression, granulation]
+  mode: capping
+  synonyms: [cap separation, top splitting]
+  feature_type: [surface, edge]
+  mechanism: Air entrapped in the compact during compression expands on ejection and splits the upper or lower crown off horizontally, worse with weak or overly dry granules and missing precompression.
+  visual_descriptors: crown of the unit partly or fully detached as a cap, leaving a flat broken step or a ring crack just below the face
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: outline
+  examples: [compressed tablets, convex tablets, effervescent tablets]
+  source: {key: rana2013, locator: "CAPPING: definition and Reason (air-entrapment, expansion on ejection)"}
+- id: fam.dose.lamination
+  process: [tablet compression, granulation]
+  mode: lamination
+  synonyms: [laminating, layer separation]
+  feature_type: [edge, whole]
+  mechanism: Air released on ejection and over-compression separate the compact into horizontal layers, exaggerated by high turret speed.
+  visual_descriptors: one or more horizontal splits running around the side band, unit separating into stacked layers
+  render_class: structural
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "side-view camera on the band, or tumbling in a friability drum then inspection", measures: "cleaved or layered units after mechanical stress", source: {key: fda_q4b_annex9, locator: "Annex 9 friability test interchangeability; loss of mass not more than 1.0 percent"}}
+  examples: [compressed tablets, biconvex tablets]
+  source: {key: rana2013, locator: "LAMINATION: definition and Reason"}
+- id: fam.dose.chipping
+  process: [tablet compression]
+  mode: edge chipping
+  synonyms: [chipped edge, broken edge]
+  feature_type: [edge]
+  mechanism: Very dry granules, excess binder, sticking punch faces or a mis-set ejection take-off break pieces off the edge as the unit leaves the press or in later handling.
+  visual_descriptors: small missing piece along the rim or band, a bright rough notch breaking the smooth outline
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [compressed tablets, scored tablets]
+  source: {key: rana2013, locator: "CHIPPING: definition, causes related to formulation and machine"}
+- id: fam.dose.cracking
+  process: [tablet compression, granulation]
+  mode: cracking
+  synonyms: [surface cracks, crown cracking]
+  feature_type: [surface]
+  mechanism: Rapid elastic expansion on ejection, large or too dry or too cold granules and deep concave punches open fine cracks on the face.
+  visual_descriptors: small fine hairline cracks across the centre of the upper or lower face, rarely on the side
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [deep concave tablets, compressed tablets]
+  source: {key: rana2013, locator: "CRACKING: definition, causes related to formulation and machine"}
+- id: fam.dose.sticking
+  process: [tablet compression, granulation]
+  mode: sticking and filming
+  synonyms: [filming, punch face adhesion]
+  feature_type: [surface]
+  mechanism: Moist or poorly lubricated granules adhere to the punch faces and die wall, and compression heat makes the build-up worse.
+  visual_descriptors: dull, rough or pitted face instead of a smooth glossy one, with a matte film or torn patches
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [compressed tablets, chewable tablets]
+  source: {key: rana2013, locator: "STICKING: definition, filming, Reason (improperly dried or lubricated granules)"}
+- id: fam.dose.picking
+  process: [tablet compression, granulation]
+  mode: picking
+  synonyms: [logo picking, embossing pick-out]
+  feature_type: [marking, surface]
+  mechanism: Material from the face sticks to engraved punch tips and is pulled out of the unit, growing worse as material accumulates on the punch.
+  visual_descriptors: letters or logo with missing filled-in centres, small craters at the engraving, blurred embossing
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [embossed tablets, debossed tablets]
+  source: {key: rana2013, locator: "PICKING: definition and Reason (engraved punch tips, improperly dried granules)"}
+- id: fam.dose.binding
+  process: [tablet compression]
+  mode: binding in the die
+  synonyms: [die binding, sidewall scoring]
+  feature_type: [edge]
+  mechanism: Moist granules, poor lubrication or worn dies make the unit seize in the die, so ejection drags and tears the side band.
+  visual_descriptors: scored, rough or cracked side band, crumbling edge
+  render_class: local_surface
+  detectability: other_imaging
+  shape: edge
+  check_with: {method: "side-view or ring-light camera on the band; press ejection force monitoring", measures: "scored or cracked side surfaces", source: {key: rana2013, locator: "BINDING: definition (tablet sides cracked) and Reason"}}
+  examples: [compressed tablets]
+  source: {key: rana2013, locator: "BINDING: definition and Reason"}
+- id: fam.dose.mottling
+  process: [granulation, tablet compression]
+  mode: mottling
+  synonyms: [colour mottling, speckling, uneven colour]
+  feature_type: [surface]
+  mechanism: Coloured drug unlike the excipients, poor mixing of a coloured binder, dirt on punches or oily lubricant leave uneven colour.
+  visual_descriptors: light and dark spots or patches spread over a face that should be one even colour
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [coloured tablets, uncoated tablets]
+  source: {key: rana2013, locator: "MOTTLING: definition and causes I-IV"}
+- id: fam.dose.double_impression
+  process: [tablet compression]
+  mode: double impression
+  synonyms: [ghost embossing, double imprint]
+  feature_type: [marking]
+  mechanism: An engraved punch that rotates freely during ejection presses the logo a second time at a different angle.
+  visual_descriptors: embossed mark doubled or smeared, two overlapping rotated copies of the logo
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [embossed tablets]
+  source: {key: rana2013, locator: "DOUBLE IMPRESSION: definition, cause (free rotation of punch)"}
+- id: fam.dose.weight_variation
+  process: [tablet compression, granulation, capsule filling and joining]
+  mode: weight variation
+  synonyms: [fill weight variation, content variation]
+  feature_type: [whole]
+  mechanism: Changing powder density and particle size, poor flow, worn tooling and badly set fill cams vary the amount of material per unit.
+  visual_descriptors: no visible sign; units look normal
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "individual unit weighing (checkweigher) against specification", measures: "unit mass deviation", source: {key: kirsch2015, locator: "Specifying fill cams; Correcting feeding and flow problems"}}
+  examples: [compressed tablets, filled hard capsules]
+  source: {key: rana2013, locator: "Tablet weight: Sources of variation"}
+- id: fam.dose.low_hardness
+  process: [tablet compression, granulation]
+  mode: low hardness or fractured compact
+  synonyms: [soft tablets, fractured tablets]
+  feature_type: [whole]
+  mechanism: Short dwell time, wrong turret or feeder speed or excessive precompression leave the compact weak or internally fractured.
+  visual_descriptors: usually no visible sign until the unit breaks in handling
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "hardness (breaking force) test and friability test", measures: "breaking force; mass loss after tumbling not more than 1.0 percent", source: {key: fda_q4b_annex9, locator: "Annex 9: loss of mass not more than 1.0 percent"}}
+  examples: [compressed tablets]
+  source: {key: kirsch2015, locator: "Adjusting press parameters: Precompression and rotation speed (fractured tablets, insufficient hardness)"}
+- id: fam.dose.capsule_dent
+  process: [capsule filling and joining]
+  mode: dented capsule
+  synonyms: [dented ends, dome dent]
+  feature_type: [surface]
+  mechanism: Excessive closing pressure from machine set-up or an overfilled body pushes in the dome of the cap or body.
+  visual_descriptors: shallow inward dimple on the rounded end of the cap or body, seen as a shading change on the dome
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [hard gelatin capsules, HPMC capsules]
+  source: {key: kumar2018, locator: "Dented capsules"}
+- id: fam.dose.telescoping_split
+  process: [capsule filling and joining]
+  mode: telescoping and split capsule
+  synonyms: [telescoped capsule, split, cap tuck, fold]
+  feature_type: [joint, whole]
+  mechanism: Misaligned cap and body edges collide during closing, from out-of-round shells, worn tooling or a high counter-closing gap, so one part splits or slides over the other.
+  visual_descriptors: body edge split and folded over the cap, cap pushed too far or crooked, wrong closed length, fill showing at the joint
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: length
+  examples: [hard gelatin capsules]
+  source: {key: lee2010, locator: "Splits, telescoped capsules, folds and cap tucks; causes"}
+- id: fam.dose.capsule_popping
+  process: [capsule filling and joining]
+  mode: popped or open capsule
+  synonyms: [popping, elongated capsule, poor closure]
+  feature_type: [joint]
+  mechanism: Excessive locking pressure or overfilling makes the joined capsule spring open or lengthen after filling.
+  visual_descriptors: cap and body partly separated, capsule longer than normal, gap at the joint
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: length
+  examples: [hard gelatin capsules, HPMC capsules]
+  source: {key: kumar2018, locator: "Popping"}
+- id: fam.dose.shell_holes_cracks
+  process: [hard capsule manufacture, capsule filling and joining]
+  mode: shell crack, split or pinhole
+  synonyms: [pinholes, cracked shell, broken capsule]
+  feature_type: [surface]
+  mechanism: Thin or brittle shell walls from dipping, or mechanical stress in handling and closing, open holes and cracks that break integrity.
+  visual_descriptors: small hole or thin crack in the shell wall, sometimes with powder leaking out
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [hard gelatin capsules]
+  source: {key: pharmaguideline_caps, locator: "Item 2: cracks, breaks, pinholes or splits (M)"}
+- id: fam.dose.shell_blemishes
+  process: [hard capsule manufacture]
+  mode: shell blemishes, specks and thin areas
+  synonyms: [specks, spots, embedded particles, pits, thin spots]
+  feature_type: [surface]
+  mechanism: Contamination, bubbles or uneven film thickness in the dipping and drying of the shell leave marks, particles and thin areas in the wall.
+  visual_descriptors: dark or light specks, embedded particles, pits, small spots or uneven gloss on cap and body
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [hard gelatin capsules, coloured capsules]
+  source: {key: pharmaguideline_caps, locator: "Item 4 (surface spots, embedded particles, M) and item 7 (pits, dents, thin areas, specks, m)"}
+- id: fam.dose.brittle_capsule
+  process: [hard capsule manufacture, capsule filling and joining]
+  mode: brittle shell
+  synonyms: [brittleness, low shell moisture]
+  feature_type: [whole]
+  mechanism: Shell moisture falling below about 12.5 to 13 percent from poor storage or a hygroscopic fill makes the gelatin brittle, so it cracks in filling.
+  visual_descriptors: no visible sign before failure; looks like a normal shell
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "loss on drying of the shells", measures: "shell moisture against a 13 to 16 percent specification", source: {key: stegemann2014, locator: "Results: Loss on Drying; Discussion (brittle below about 13% moisture)"}}
+  examples: [hard gelatin capsules]
+  source: {key: kumar2018, locator: "Brittleness"}
+- id: fam.dose.softgel_leaker
+  process: [rotary die encapsulation, soft capsule drying]
+  mode: leaking softgel
+  synonyms: [leakers, seam leak, poor seal]
+  feature_type: [joint]
+  mechanism: A thin or contaminated seam from machine speed, gel mass, low-molecular-weight gelatin or difficult fills opens during drying and storage.
+  visual_descriptors: oily wet film or droplet on the capsule, often at the seam, deflated or flat capsule
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [soft gelatin capsules, fish oil capsules]
+  source: {key: gelita_survey, locator: "Survey results: leakers found during or after drying; process and fill causes"}
+- id: fam.dose.softgel_dimple_bubble
+  process: [rotary die encapsulation, soft capsule drying]
+  mode: dimples in shell and bubbles in fill
+  synonyms: [dimpled softgel, air bubble]
+  feature_type: [surface]
+  mechanism: Shrinkage stress during drying and air trapped in the fill leave dents in the shell and bubbles inside.
+  visual_descriptors: shallow dimple on the shell surface; round gas bubble seen inside a clear shell
+  render_class: local_surface
+  detectability: other_imaging
+  shape: spot
+  check_with: {method: "transmitted (back) light inspection of clear shells", measures: "bubbles inside the fill and shell dimples", source: {key: us5200191, locator: "Background section 3: dimples in shell, bubbles in fill"}}
+  examples: [soft gelatin capsules]
+  source: {key: us5200191, locator: "Background section 3 'Problems and Objects'"}
+- id: fam.dose.softgel_sticking_crosslink
+  process: [soft capsule drying, rotary die encapsulation]
+  mode: sticking together and shell cross-linking
+  synonyms: [clumping, adhesiveness, pellicle formation]
+  feature_type: [arrangement, whole]
+  mechanism: Hygroscopic plasticiser, wrong final moisture and heat make shells tacky so they stick together, while aldehydes and storage cross-link the gelatin and slow dissolution.
+  visual_descriptors: capsules stuck together in pairs or clumps; cross-linking itself shows no visible change
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  check_with: {method: "dissolution or rupture test", measures: "delayed shell rupture from cross-linking", source: {key: damian2021, locator: "Section 8: Effect of cross-linking on dissolution"}}
+  examples: [soft gelatin capsules]
+  source: {key: naharros2024, locator: "Sections 5.2.1 (glycerin sticking) and 5.3.1 (final moisture, adhesiveness)"}

@@ -1,0 +1,55 @@
+candleshack_paraffin:
+  cite: Candle Shack, Working with Paraffin Wax (supplier technical guide)
+  locator: Paraffin shrinkage on cooling, dips at the centre, single and double pour methods, pour and vessel temperatures
+  url: https://candle-shack.co.uk/blogs/all-blogs/working-with-paraffin-waxes
+  quality: manufacturer
+candlescience_soy_ts:
+  cite: CandleScience, Soy Wax Troubleshooting Guide (supplier technical guide)
+  locator: Off-centre wicks, sinkholes, cracks, rough or uneven tops, frosting, wet spots, air bubbles
+  url: https://www.candlescience.com/soy-wax-trouble-shooting-guide
+  quality: manufacturer
+hansawax_ts:
+  cite: Hansa Wax, Problembehandlung / troubleshooting (wax manufacturer guide)
+  locator: Bubbles, cracks, pits, undissolved pigment haze, colour stains, fading, pigment clogging the wick and sooting
+  url: https://hansawax.de/en/pages/problembehandlung
+  quality: manufacturer
+wsp_dye_specks:
+  cite: Wholesale Supplies Plus, Why do I have specks of dye in the bottom of my candle? (supplier help article)
+  locator: Cause of dye specks in poured candles
+  url: https://help.wholesalesuppliesplus.com/en_us/why-do-i-have-specks-of-dye-in-the-bottom-of-my-candle-Hyp542evGl.md
+  quality: manufacturer
+terre_de_bougies_wick:
+  cite: Terre de Bougies, Candle wick problems (supplier guide)
+  locator: Loosely set, leaning and off-centre wicks; effects of wick too short or too thin
+  url: https://www.terre-de-bougies.com/en/blogs/news/problems-candle-wick
+  quality: manufacturer
+eurofins_candle_qc:
+  cite: Eurofins Assurance, Mastering candle quality control - a guide for industry professionals
+  locator: On-site inspection for cracks, bubbles, uneven surfaces and misaligned wicks; measurement of height, diameter and wick length; burn tests (page returned 403, read only via search summary)
+  url: https://www.eurofins.com/en/assurance-inspection-services/articles-news/mastering-candle-quality-control-a-guide-for-industry-professionals/
+  quality: secondary
+racklify_shipping:
+  cite: Racklify, How to Ship Candles - Packaging, Costs and Damage Prevention
+  locator: Compression protection and stack tests, scratch prevention, heat softening and deformation of wax
+  url: https://racklify.com/encyclopedia/how-to-ship-candles-packaging-costs-damage-prevention/
+  quality: secondary
+tealight_line_indiamart:
+  cite: IndiaMART supplier listing, Tea Light Candle Production Line / Tea Light Machine
+  locator: Line stages - rotary pressing, aluminium cup sorting, wick cutting and clamping, wick tab insertion, conveyors (seen only in search snippet)
+  url: https://m.indiamart.com/city/greater-noida/production-machinery.html
+  quality: secondary
+us6604940:
+  cite: US Patent 6,604,940, Assembling candle wick in sustainer
+  locator: Bonding the wick into the sustainer with a sealant injected into its bottom (seen only in search snippet)
+  url: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6604940
+  quality: secondary
+bsi_en15426:
+  cite: CEN, EN 15426:2018 Candles - Specification for sooting behaviour (BSI Knowledge listing)
+  locator: Scope and soot-index test method for single-wick indoor candles up to 100 mm diameter
+  url: https://knowledge.bsigroup.com/products/candles-specification-for-sooting-behaviour
+  quality: standard
+astm_f2417:
+  cite: ASTM International, ASTM F2417-17 Standard Specification for Fire Safety for Candles
+  locator: Scope 1.1 minimum safety requirements for candles; 1.3 fire-test response methods (flame height and secondary ignition limits not read in full text)
+  url: https://store.astm.org/f2417-17.html
+  quality: standard

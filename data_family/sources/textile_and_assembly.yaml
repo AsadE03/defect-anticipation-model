@@ -1,0 +1,55 @@
+muralidhar_woven:
+  cite: "Muralidhar, B. A., Woven fabric defects, Chapter 12 in Textile Manufacturing and Testing (e-PG Pathshala, INFLIBNET)"
+  locator: "Section 3.4 defect list: missing ends, broken pick, floats, hang pick, cut weft, defective selvedge, gout, stains, reed marks, bar"
+  url: "https://ebooks.inflibnet.ac.in/hsp08/chapter/woven-fabric-defects"
+  quality: textbook
+natarajan_knitted:
+  cite: "Natarajan, S., Knitted fabric defects, Chapter 17 in Textile Manufacturing and Testing (e-PG Pathshala, INFLIBNET)"
+  locator: "2.1 Cracks or Holes, 2.2 Drop Stitches, 2.5 Vertical Stripes, 2.7 Barriness, 2.8 Colour Fly, 2.10 Spirality, 2.11 Stains"
+  url: "https://ebooks.inflibnet.ac.in/hsp08/chapter/knitted-fabric-defects/"
+  quality: textbook
+babu_apparel:
+  cite: "Ramesh Babu, V., Apparel quality analysis: common defects in spreading, cutting, bundling, sewing, pressing and finishing, Chapter 38 in Textile Manufacturing and Testing (e-PG Pathshala, INFLIBNET)"
+  locator: "3 Sewing defects (3.1 needle damage, seam slippage; 3.3 skipped stitches; 3.5 broken stitches; 3.6 seam grin; 3.7 seam pucker); assembly defects and quality standards for zips, snaps, buttons"
+  url: "https://ebooks.inflibnet.ac.in/hsp08/chapter/apparel-quality-analysis-common-defects-in-spreading-cutting-bundling-sewing-pressing-and-finishing-quality-control-in-apparel-production/"
+  quality: textbook
+astm_d3990:
+  cite: "ASTM D3990, Standard Terminology Relating to Fabric Defects (editions -12, -12(2016), -12(2020); definitions seen in catalog excerpts)"
+  locator: "Terms: broken end, float, hole, mispick, double pick"
+  url: "https://standards.iteh.ai/catalog/standards/astm/7bd664cb-4584-4990-9e74-7f93f19b6c1a/astm-d3990-12-2016"
+  quality: standard
+astm_d2061:
+  cite: "ASTM D2061-07(2021), Standard Test Methods for Strength Tests for Zippers"
+  locator: "Sections 9-16 Strength of Chains and Elements; 17-24 Holding Strength of Stops; 72-81 Resistance to Pull-Off of Slider Pull; 92-100 Holding Strength of Slider Lock"
+  url: "https://store.astm.org/d2061-07r21.html"
+  quality: standard
+ykk_testing:
+  cite: "YKK Americas, Product Testing Methods"
+  locator: "Zipper tests: chain crosswise strength, top and bottom stop holding strength, slider lock strength, slider tab pull-off; snap, rivet and button direct pull strength"
+  url: "https://www.ykkamericas.com/sustainability/governance/product-testing-methods/"
+  quality: manufacturer
+mil_dtl_81543c:
+  cite: "MIL-DTL-81543C, Container Assemblies, Inflatable Life Raft, U.S. Department of Defense"
+  locator: "Table II Defects, Components and assembly, item h: slide fastener part bent, broken, or slider movement interfered with (Major)"
+  url: "https://marinelifesavingdivingequipment.emilspec.com/MIL-DTL-81543/page8.html"
+  quality: standard
+iso_20126:
+  cite: "ISO 20126:2005, Dentistry - Manual toothbrushes - General requirements and test methods (preview)"
+  locator: "4.2 Physical inspection; 4.3 Tuft retention (tuft removal force not less than 15 N); 5.4 Tuft retention test"
+  url: "https://cdn.standards.iteh.ai/samples/35288/e4ffb6ed78264cddb5969eca6763e37a/ISO-20126-2005.pdf"
+  quality: standard
+britannica_floorcovering:
+  cite: "Encyclopaedia Britannica, Floor covering - Selection and preparation of design (tufted carpet finishing)"
+  locator: "Statement that missing pile is the most common fault, repaired with a tufting gun, followed by shearing to level pile"
+  url: "https://www.britannica.com/technology/floor-covering/Selection-and-preparation-of-design"
+  quality: secondary
+ipc_whma_a620f:
+  cite: "IPC/WHMA-A-620F, Requirements and Acceptance for Cable and Wire Harness Assemblies, 2025 (table of contents)"
+  locator: "3.2 Strand Damage; 5.1 Stamped and Formed - Open Barrel (5.1.2 Insulation Clearance, 5.1.3 Conductor Crimp, 5.1.4 Crimp Bellmouth, 5.1.5 Conductor Brush, 5.1.6 Carrier Cutoff Tab); 19.4.1.1 Crimp Height; 19.4.1.2 Pull Force"
+  url: "https://www.electronics.org/TOC/IPC-WHMA-A-620F-TOC.pdf"
+  quality: standard
+coats_thread:
+  cite: "Coats Group plc, Thread Production (info hub page on thread breakage and twist)"
+  locator: "Thread Breakage: most breaks caused by synthetic thread melting in the needle eye; twist faults"
+  url: "https://www.coats.com/en/?p=12755"
+  quality: manufacturer

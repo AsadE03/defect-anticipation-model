@@ -1,0 +1,55 @@
+rana2013:
+  cite: "Rana AS, Hari Kumar SL. Manufacturing defects of tablets - a review. Journal of Drug Delivery & Therapeutics 2013;3(6):200-206. doi:10.22270/jddt.v3i6.722"
+  locator: "Defects of the tabletting process (capping, lamination, cracking, chipping, sticking, picking, binding, mottling, double impression), tablet weight sources of variation, tablet coating defects"
+  url: "https://jddtonline.info/index.php/jddt/article/download/722/425"
+  quality: peer_reviewed
+kirsch2015:
+  cite: "Kirsch D (Natoli Engineering Company). Fixing Tableting Problems. Pharmaceutical Technology 2015;39(5), published 2 May 2015"
+  locator: "Weight variation (fill cams, feeding and flow), insufficient hardness (press parameters), capping/laminating and fractured tablets (precompression), sticking and picking (upper punch penetration)"
+  url: "https://www.pharmtech.com/view/fixing-tableting-problems"
+  quality: manufacturer
+fda_q4b_annex9:
+  cite: "U.S. FDA / ICH. Q4B Evaluation and Recommendation of Pharmacopoeial Texts for Use in the ICH Regions, Annex 9(R1): Tablet Friability General Chapter. Guidance for Industry, 2017"
+  locator: "Interchangeability of Ph. Eur. 2.9.7, JP and USP <1216> friability tests; loss of mass not more than 1.0 percent"
+  url: "https://www.fda.gov/media/77008/download"
+  quality: regulation
+kumar2018:
+  cite: "Kumar K (AlfaCaps). Back Page: Troubleshooting Common Capsule Defects. Tablets & Capsules, 11 January 2018"
+  locator: "Lumpy or misshaped capsules, improper rectification, failure to separate, dented capsules, telescoping, popping, brittleness"
+  url: "https://www.tabletscapsules.com/3641-Technical-Articles/591826-Back-Page-Troubleshooting-Common-Capsule-Defects/"
+  quality: manufacturer
+lee2010:
+  cite: "Lee S (CapsCanada Corp). Eliminating Mechanical Defects in Capsule Closing. SupplySide Supplement Journal, 28 January 2010"
+  locator: "Splits, telescoped capsules, folds and cap tucks at the closing station; causes in tooling wear and set-up"
+  url: "https://supplysidesj.com/manufacturing/eliminating-mechanical-defects-in-capsule-closing"
+  quality: manufacturer
+pharmaguideline_caps:
+  cite: "Pharmaguideline community forum. Defects in hard gelatin capsules (major/minor defect list for inspection of filled capsules)"
+  locator: "Manufacturing-stage items 1-10 and filling-stage items 11-14 with major (M) / minor (m) classification"
+  url: "https://ask.pharmaguideline.com/t/defects-in-hard-gelatin-capsules/866"
+  quality: secondary
+stegemann2014:
+  cite: "Stegemann S, Connolly P, Matthews W, et al. Application of QbD Principles for the Evaluation of Empty Hard Capsules as an Input Parameter in Formulation Development and Manufacturing. AAPS PharmSciTech 2014;15(3):542-549. doi:10.1208/s12249-014-0094-y"
+  locator: "Results (weight, dimension, loss on drying 13-16%) and Discussion (brittleness below about 13% moisture, dimensional variation causes machine stops)"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4037476"
+  quality: peer_reviewed
+gelita_survey:
+  cite: "Pfoehler J (GELITA). Softgel Manufacturer Survey Reveals Extent of Leakage Issues. GELITA knowledge blog (undated)"
+  locator: "Survey of 20 softgel manufacturers: all report leakers, mostly found during or after drying; causes fill type, machine speed, gel mass, drying, storage"
+  url: "https://www.gelita.com/en/knowledge/blog/softgel-manufacturer-survey-reveals-extent-leakage-issues"
+  quality: manufacturer
+naharros2024:
+  cite: "Naharros-Molinero A, Caballo-Gonzalez MA, de la Mata FJ, Garcia-Gallego S. Shell Formulation in Soft Gelatin Capsules: Design and Characterization. Advanced Healthcare Materials 2024;13(1):2302250. doi:10.1002/adhm.202302250"
+  locator: "Sections 1, 3.2, 3.3.2, 5.2.1, 5.3.1, 5.4.2: sticking, brittleness, sealing, cross-linking of softgel shells"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11468233"
+  quality: peer_reviewed
+damian2021:
+  cite: "Damian F, Harati M, Schwartzenhauer J, Van Cauwenberghe O, Wettig SD. Challenges of Dissolution Methods Development for Soft Gelatin Capsules. Pharmaceutics 2021;13(2):214. doi:10.3390/pharmaceutics13020214"
+  locator: "Section 2 (sticking, leakage), Section 3.3 (poor seals), Section 6.5 (brittleness, seam integrity), Section 8 (cross-linking)"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7913951"
+  quality: peer_reviewed
+us5200191:
+  cite: "US Patent 5,200,191 A. Softgel manufacturing process. Banner Gelatin Products Corp., published 6 April 1993"
+  locator: "Background, section 3 'Problems and Objects': dimples in the shell and bubbles in the fill after drying"
+  url: "https://patents.google.com/patent/US5200191"
+  quality: secondary

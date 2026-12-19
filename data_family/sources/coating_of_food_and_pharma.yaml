@@ -1,0 +1,30 @@
+colorcon_ts:
+  cite: "Colorcon. Film Coating Troubleshooting Guide (online troubleshooting chart), Colorcon Resource Center"
+  locator: "12 defects with core, formulation and process causes: peeling, breakage, logo bridging, edge erosion, spray drying (logo filling), surface erosion, tablet-to-tablet colour variation, twinning, colour variation, film cracking, orange peel roughness, picking and sticking"
+  url: "https://colorcon.com/resource-center/trouble-shooting-chart"
+  quality: manufacturer
+rana2013:
+  cite: "Rana AS, Hari Kumar SL. Manufacturing defects of tablets - a review. Journal of Drug Delivery & Therapeutics 2013;3(6):200-206. doi:10.22270/jddt.v3i6.722"
+  locator: "Problems and remedies for tablet coating: blistering, cratering, picking, pitting, blooming, blushing, colour variation, infilling, orange peel, cracking/splitting, bridging"
+  url: "https://jddtonline.info/index.php/jddt/article/download/722/425"
+  quality: peer_reviewed
+zaid2020:
+  cite: "Zaid AN. A Comprehensive Review on Pharmaceutical Film Coating: Past, Present, and Future. Drug Design, Development and Therapy 2020;14:4613-4623. doi:10.2147/DDDT.S277439"
+  locator: "FC Troubleshooting section and Table 2 (twinning, cracking, mottling/colour variation, orange peel)"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605601"
+  quality: peer_reviewed
+canaan2024:
+  cite: "Canaan (coating machine maker). How to Overcome 8 Sugar Coating Serious Issues in the Process? Company blog, 13 December 2024"
+  locator: "Sugar coating issues: chipping, cracking, non-drying, twinning, uneven colouring, uneven subcoat, blooming and sweating, marbling"
+  url: "https://www.chinacanaan.com/blog/coating/8-sugar-coating-serious-issues/"
+  quality: manufacturer
+callebaut_bloom:
+  cite: "Callebaut. Fat bloom (free tutorial / troubleshooting page)"
+  locator: "Appearance of fat bloom and causes: poor tempering, fat migration from fillings, warm or fluctuating storage"
+  url: "https://www.callebaut.com/en/learning/free-tutorials/fat-bloom"
+  quality: manufacturer
+koch2011:
+  cite: "Koch P (Sollich KG). Enrobing. The Manufacturing Confectioner, June 2011, p. 51"
+  locator: "Purpose of an enrober: full coverage, free of voids or holes and tails, controlled uniform thickness; bottom wave, licking and de-tailing rod"
+  url: "https://www.gomc.com/firstpage/201106051.pdf"
+  quality: manufacturer

@@ -1,0 +1,269 @@
+- id: fam.elec.bridging
+  process: [solder paste printing, surface mount placement, reflow soldering, wave and through-hole soldering]
+  mode: solder bridging
+  synonyms: [solder short, solder bridge, webbing]
+  feature_type: [joint, lead]
+  mechanism: Excess or slumped paste, paste bleed under the stencil, too deep wave immersion or poor flux drainage leaves solder that does not separate between adjacent conductors.
+  visual_descriptors: bright solder filament or mass joining two neighbouring leads or pads across the gap that should be bare
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [fine-pitch integrated circuits, connectors, through-hole headers, printed circuit assemblies]
+  source: {key: ipc_a610h, locator: "5.2 Soldering Anomalies - Bridging (p. 5-12); also AIM SMT Troubleshooting 'Bridging' (cold slump, hot slump, excess paste)"}
+
+- id: fam.elec.solder_balls
+  process: [solder paste printing, reflow soldering, wave and through-hole soldering]
+  mode: solder balls and splashes
+  synonyms: [solder balling, solder beading, solder spatter, webbing, splashes]
+  feature_type: [surface, joint]
+  mechanism: Oxidised or slumped paste, slow or too rapid ramp, paste under the stencil or outgassing plated holes throw small spheres of solder off the joint.
+  visual_descriptors: small shiny round solder spheres or splashes on the board surface beside joints or under component edges
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [chip resistors and capacitors, fine-pitch packages, wave-soldered boards]
+  source: {key: aim_smt_ts, locator: "'Solder Balling' and 'Solder Beading' slides (recognized by tiny balls along flux residue; single large bead beside discrete component)"}
+
+- id: fam.elec.tombstoning
+  process: [surface mount placement, reflow soldering]
+  mode: tombstoning
+  synonyms: [Manhattan effect, drawbridging, chip lift]
+  feature_type: [arrangement, joint]
+  mechanism: Unequal wetting forces at the two ends of a small two-terminal part, from uneven heating, marginal solderability or offset placement, pull one end up off its pad.
+  visual_descriptors: small rectangular component standing on one end with one terminal lifted clear of its pad
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: angle
+  examples: [chip resistors, chip capacitors, small two-terminal surface mount parts]
+  source: {key: ipc_a610h, locator: "8 Surface Mount Assemblies - Tombstoning (p. 8-30); causes per AIM SMT Troubleshooting 'Tombstoning'"}
+
+- id: fam.elec.misalignment
+  process: [surface mount placement, reflow soldering, component insertion]
+  mode: component misalignment
+  synonyms: [side overhang, end overhang, skew, placement offset, shifted component]
+  feature_type: [arrangement]
+  mechanism: Placement offset, board support or nozzle errors, or the part swimming on molten solder leaves its terminations partly off the lands.
+  visual_descriptors: component body rotated or shifted so a termination overhangs the side or end of its pad
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  examples: [chip components, gull-wing integrated circuits, cylindrical end-cap parts]
+  source: {key: ipc_a610h, locator: "8 Surface Mount Assemblies - Side Overhang (A) (p. 8-9) and End Overlap (J) (p. 8-14)"}
+
+- id: fam.elec.billboarding
+  process: [surface mount placement]
+  mode: component mounted on side
+  synonyms: [billboarding, on-edge component]
+  feature_type: [arrangement]
+  mechanism: The pick-and-place nozzle picks or releases the part rotated 90 degrees so it lands on its side face.
+  visual_descriptors: chip component lying on its narrow side, marking face turned sideways, terminations only partly on the pads
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: angle
+  examples: [chip resistors, chip capacitors]
+  source: {key: ipc_a610h, locator: "8 Surface Mount Assemblies - Mounting on Side (Billboarding) (p. 8-26)"}
+
+- id: fam.elec.wrong_or_missing_part
+  process: [surface mount placement, component insertion]
+  mode: missing, reversed or wrong component
+  synonyms: [missing part, wrong polarity, reversed orientation, wrong value]
+  feature_type: [arrangement, marking]
+  mechanism: Feeder, programme or operator error places no part, the wrong part, or a polarised part turned the wrong way.
+  visual_descriptors: empty pads, or a polarity mark, notch or pin-1 dot pointing the opposite way to the board legend
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [diodes, electrolytic capacitors, integrated circuits, connectors]
+  source: {key: ipc_a610h, locator: "1 General - Missing Parts and Components (p. 1-6); 7.1.1 Orientation (p. 7-2)"}
+
+- id: fam.elec.insufficient_solder
+  process: [solder paste printing, reflow soldering, wave and through-hole soldering]
+  mode: insufficient solder or open joint
+  synonyms: [opens, insufficient fillet, starved joint, lifted lead]
+  feature_type: [joint, lead]
+  mechanism: Scooped, clogged or under-filled stencil apertures, stiff paste or solder wicking up the lead leaves too little solder to bond lead and pad.
+  visual_descriptors: thin or missing fillet, lead or termination resting on pad with bare gap and no solder meniscus
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [gull-wing leads, chip terminations, through-hole joints]
+  source: {key: aim_smt_ts, locator: "'Opens or Insufficient Fillet' slides (scooping, foreign body in aperture, squeegee speed, viscosity, wicking)"}
+
+- id: fam.elec.excess_solder
+  process: [solder paste printing, reflow soldering, wave and through-hole soldering]
+  mode: excess solder
+  synonyms: [bulbous joint, excessive fillet, solder ball joint]
+  feature_type: [joint]
+  mechanism: Too much paste from stencil thickness, aperture size or bleed out, or slow wave drainage, overfills the joint.
+  visual_descriptors: bulbous convex solder mound hiding the outline of the lead
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [through-hole joints, gull-wing leads, chip terminations]
+  source: {key: ipc_a610h, locator: "5.2 Soldering Anomalies - Excess Solder (p. 5-10); AIM SMT 'Excess Solder on Fillet'"}
+
+- id: fam.elec.nonwetting
+  process: [bare board fabrication, reflow soldering, wave and through-hole soldering]
+  mode: nonwetting and dewetting
+  synonyms: [poor wetting, solderability failure, dewet]
+  feature_type: [joint, surface]
+  mechanism: Oxidised, contaminated or poorly plated pads and leads, or weak flux activation, stop molten solder from spreading or make it retract into droplets.
+  visual_descriptors: solder sitting as beads with high contact angle, exposed dull base metal or thin tinned film with droplets on the pad
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [printed board pads, component leads, plated through holes]
+  source: {key: ipc_a610h, locator: "5.2 Soldering Anomalies - Nonwetting (p. 5-8), Dewetting (p. 5-9); causes per AIM SMT 'Non-Wetting', 'Dewetting'"}
+
+- id: fam.elec.voids
+  process: [solder paste printing, reflow soldering]
+  mode: solder voids
+  synonyms: [voiding, gas entrapment, BGA voids]
+  feature_type: [joint]
+  mechanism: Flux volatiles or air trapped in the molten joint by profile errors (low peak, short time above liquidus, long or hot soak, fast ramp) remain as bubbles.
+  visual_descriptors: no surface sign from above; internal round gas pockets inside hidden or bottom-terminated joints
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "X-ray inspection or cross-section", measures: "void area percentage per joint", source: {key: aim_smt_ts, locator: "'Voiding' slide: commonly found through X-ray or cross inspection"}}
+  examples: [ball grid arrays, bottom-terminated components, power devices]
+  source: {key: ipc_a610h, locator: "5.2 Pin Holes/Blow Holes/Voids (p. 5-6); 8 Ball Grid Array - Voids (p. 8-90)"}
+
+- id: fam.elec.head_in_pillow
+  process: [reflow soldering]
+  mode: head-in-pillow
+  synonyms: [HiP, ball-and-socket, non-coalesced joint]
+  feature_type: [joint]
+  mechanism: Package warpage during reflow lifts the ball off the paste; on cooling they touch again but oxide prevents coalescence.
+  visual_descriptors: hidden under the package; ball resting on a separate reflowed paste deposit with a seam between them
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "X-ray inspection or cross-sectioning", measures: "separation between ball and paste deposit", source: {key: indium_hip, locator: "'What is Head-in-Pillow?': difficult to detect visually, needs X-ray or cross-section"}}
+  examples: [ball grid arrays, chip-scale packages]
+  source: {key: indium_hip, locator: "'What is Head-in-Pillow?' (BGA warpage is the main cause)"}
+
+- id: fam.elec.pin_holes
+  process: [wave and through-hole soldering, bare board fabrication]
+  mode: pin holes and blow holes
+  synonyms: [blowholes, outgassing holes, eruptions]
+  feature_type: [joint, opening]
+  mechanism: Moisture, flux or gas trapped in voids of the plated hole wall expands during soldering and erupts through the freezing fillet.
+  visual_descriptors: small round holes or craters opening in the surface of the solder fillet around a lead
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [through-hole joints, plated through holes, vias]
+  source: {key: aim_wave_ts, locator: "'Pin Holes' definition and causes (PTH voids trap flux and gas; top of PTH solidifying prematurely)"}
+
+- id: fam.elec.icicles
+  process: [wave and through-hole soldering]
+  mode: solder icicles and projections
+  synonyms: [icicling, flags, solder spikes, solder projections]
+  feature_type: [joint, lead]
+  mechanism: Poor drainage from low flux activity or low pot temperature leaves solder drawn into a point as the board leaves the wave.
+  visual_descriptors: conical or flag-shaped solder spike sticking out from the fillet or lead end
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [wave-soldered through-hole boards, connectors]
+  source: {key: aim_wave_ts, locator: "'Icycling' definition and causes"}
+
+- id: fam.elec.disturbed_joint
+  process: [reflow soldering, wave and through-hole soldering]
+  mode: disturbed or cold joint
+  synonyms: [cold solder connection, grainy joint, fractured solder]
+  feature_type: [joint]
+  mechanism: Vibration or movement while the solder is still liquid, or too little heat, leaves a joint with little intermetallic bond.
+  visual_descriptors: dull, rough, grainy or cracked solder surface on an alloy that is normally bright and smooth
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [through-hole joints, surface mount joints]
+  source: {key: ipc_a610h, locator: "5.2 Soldering Anomalies - Disturbed Solder (p. 5-14), Fractured Solder (p. 5-16); cause per AIM SMT 'Disturbed or Cold Joint'"}
+
+- id: fam.elec.insufficient_hole_fill
+  process: [wave and through-hole soldering]
+  mode: insufficient vertical hole fill
+  synonyms: [poor barrel fill, incomplete hole fill]
+  feature_type: [joint, opening]
+  mechanism: Too little preheat, contact time or flux, or heat sinking by planes, lets solder freeze before rising up the plated hole.
+  visual_descriptors: from the component side the hole shows a sunken or absent top fillet; depth of fill is hidden
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "X-ray or cross-section of plated through hole", measures: "percentage vertical solder fill of the barrel", source: {key: ipc_a610h, locator: "7 Through-Hole Technology - Vertical Fill (A) (p. 7-39)"}}
+  examples: [through-hole connectors, power components on thick boards]
+  source: {key: ipc_a610h, locator: "7 Through-Hole Technology - Vertical Fill (A) (p. 7-39)"}
+
+- id: fam.elec.lead_protrusion
+  process: [lead forming and cutting, component insertion]
+  mode: lead protrusion out of limits
+  synonyms: [long lead, short lead, insufficient lead protrusion, lead clinch error]
+  feature_type: [lead]
+  mechanism: Lead cutting before or after soldering, or wrong seating height, leaves lead ends too long or too short beyond the land.
+  visual_descriptors: lead tips sticking far out of the solder side, or not visible past the fillet
+  render_class: geometric
+  detectability: other_imaging
+  shape: geometric
+  dimension: length
+  check_with: {method: "side or solder-side view with gauge", measures: "lead length beyond the land", source: {key: ipc_a610h, locator: "7 Through-Hole Technology - Wire/Lead Protrusion (p. 7-33); Lead Cutting after Soldering (p. 7-50)"}}
+  examples: [axial and radial through-hole components, pin headers]
+  source: {key: ipc_a610h, locator: "7 Through-Hole Technology - Wire/Lead Protrusion (p. 7-33)"}
+
+- id: fam.elec.lead_damage
+  process: [lead forming and cutting, component insertion]
+  mode: lead and body damage from forming
+  synonyms: [nicked lead, cracked seal, bent lead, crushed lead]
+  feature_type: [lead, surface]
+  mechanism: Forming tools that bend too close to the body or nick the lead, or forced insertion, deform leads and crack bodies or seals.
+  visual_descriptors: nicks, kinks or flattened areas on leads, bends too close to the body, chips or cracks where the lead leaves the body
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [axial components, radial components, glass-sealed diodes]
+  source: {key: ipc_a610h, locator: "7.1 Component Mounting - Lead Forming (p. 7-5), Damage (p. 7-9); 9 Component Damage (p. 9-1)"}
+
+- id: fam.elec.measling
+  process: [bare board fabrication, reflow soldering, wave and through-hole soldering]
+  mode: measling and crazing
+  synonyms: [weave separation spots, laminate crazing]
+  feature_type: [surface]
+  mechanism: Thermal or mechanical stress separates glass fibres from resin at weave intersections inside the laminate.
+  visual_descriptors: small white spots or cross patterns below the board surface at the glass weave intersections
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: spot
+  examples: [glass-epoxy printed boards]
+  source: {key: ipc_a610h, locator: "10.2 Laminate Conditions - Measling and Crazing (p. 10-5)"}
+
+- id: fam.elec.blistering
+  process: [bare board fabrication, reflow soldering, wave and through-hole soldering]
+  mode: blistering and delamination
+  synonyms: [delamination, laminate blister, haloing, weave exposure]
+  feature_type: [surface, edge]
+  mechanism: Moisture or poor bonding in the laminate expands during soldering heat and separates layers.
+  visual_descriptors: raised light-coloured bubble or separated layer area on the board surface or along drilled and cut edges
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [multilayer printed boards, flexible circuits]
+  source: {key: ipc_a610h, locator: "10.2 Laminate Conditions - Blistering and Delamination (p. 10-7), Haloing (p. 10-10), Weave Texture/Weave Exposure (p. 10-9)"}
+
+- id: fam.elec.flux_residue
+  process: [reflow soldering, wave and through-hole soldering]
+  mode: flux residue and white haze
+  synonyms: [white residue, flux contamination, uncleaned residue]
+  feature_type: [surface, joint]
+  mechanism: Excess or incompatible flux, or incomplete cleaning, leaves residues that can whiten or stay sticky after soldering.
+  visual_descriptors: hazy white film or amber glossy patches around joints and across the board surface
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [wave-soldered boards, reworked assemblies]
+  source: {key: ipc_a610h, locator: "10.6 Cleanliness - Flux Residues (p. 10-37); AIM Wave guide 'White Haze'"}

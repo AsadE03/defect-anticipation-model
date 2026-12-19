@@ -1,0 +1,169 @@
+{
+ "product": "candle",
+ "photo": "photo.JPG",
+ "card": {
+  "product": "tealight-style candles with a central wick, four to a tray",
+  "material": "paraffin wax with a cotton wick",
+  "surface_finish": "smooth poured wax top",
+  "parts": [
+   "candle top",
+   "wick",
+   "candle rim"
+  ],
+  "imaging": "four candles seen from above on a dark background",
+  "handling": "cooled in trays of four and packed",
+  "process_steps": [
+   "wax melted",
+   "wick with sustainer inserted at the centre",
+   "candles cooled and packed in trays"
+  ]
+ },
+ "entries": [
+  {
+   "id": "d.candle.missing_wick",
+   "defect": "missing wick",
+   "also_called": [
+    "no wick",
+    "unwicked candle",
+    "wick not inserted"
+   ],
+   "where": [
+    "wick",
+    "wick hole"
+   ],
+   "cause": "A misfeed in the wicking machine's wick cutting, clamping or sustainer placement leaves a candle with no wick, or only an empty hole at the centre.",
+   "looks_like": "A plain wax top with no wick at the centre, sometimes with an empty hole where the wick should be."
+  },
+  {
+   "id": "d.candle.wick_off_centre",
+   "defect": "wick off-centre",
+   "also_called": [
+    "misaligned wick",
+    "eccentric wick",
+    "wick drift"
+   ],
+   "where": [
+    "wick",
+    "candle top"
+   ],
+   "cause": "A wick and sustainer not set firmly at the centre drifts sideways while the poured wax cools and shrinks.",
+   "looks_like": "Seen from above, the wick sits noticeably closer to one side of the rim instead of at the centre of the round top."
+  },
+  {
+   "id": "d.candle.sinkhole_at_wick",
+   "defect": "sinkhole around the wick",
+   "also_called": [
+    "dip",
+    "shrinkage cavity",
+    "centre crater",
+    "cave-in"
+   ],
+   "where": [
+    "candle top",
+    "wick"
+   ],
+   "cause": "Paraffin contracts as it solidifies and the candle cools from the outside in, so the last liquid at the centre draws down and leaves a dip or hole around the wick unless topped up.",
+   "looks_like": "A dark rounded depression or hole in the wax top centred on or beside the wick, breaking the flat smooth surface."
+  },
+  {
+   "id": "d.candle.heat_deformed_top",
+   "defect": "softened or misshapen wax from heat",
+   "also_called": [
+    "warping",
+    "sweating",
+    "slumped wax"
+   ],
+   "where": [
+    "candle top",
+    "wax surface"
+   ],
+   "cause": "Candles packed before fully set, or held above the wax softening point in storage or transport, soften and deform.",
+   "looks_like": "The wax top loses its flat smooth shape, showing slumped, glossy-wet or impressed areas."
+  },
+  {
+   "id": "d.candle.wick_leaning",
+   "defect": "wick bent or leaning",
+   "also_called": [
+    "crooked wick",
+    "wick curvature",
+    "tilted wick"
+   ],
+   "where": [
+    "wick"
+   ],
+   "cause": "A slack wick distorts as the wax sets, or the free wick end is bent over when candles are knocked together during tray packing.",
+   "looks_like": "The wick projects at an angle or lies over onto the wax top rather than standing upright as a small dot at the centre."
+  },
+  {
+   "id": "d.candle.surface_scratch",
+   "defect": "scratch or scuff on the wax top",
+   "also_called": [
+    "abrasion",
+    "scuff mark",
+    "rub mark",
+    "pressure mark"
+   ],
+   "where": [
+    "candle top"
+   ],
+   "cause": "Soft wax tops rub against tray parts, dividers or other candles during packing and transit, leaving scratch or scuff marks.",
+   "looks_like": "Thin straight or curved lines or dull rubbed patches on the otherwise smooth wax top."
+  },
+  {
+   "id": "d.candle.dye_speck",
+   "defect": "undissolved dye speck in the wax",
+   "also_called": [
+    "colour speck",
+    "pigment particle",
+    "inclusion"
+   ],
+   "where": [
+    "candle top"
+   ],
+   "cause": "Dye chips or blocks not fully melted and dispersed in the melter are poured with the wax and stay as discrete coloured particles.",
+   "looks_like": "Small darker or more saturated dots of colour embedded in or on the wax top."
+  },
+  {
+   "id": "d.candle.surface_crack",
+   "defect": "crack in the wax top",
+   "also_called": [
+    "fracture line",
+    "stress crack",
+    "surface split"
+   ],
+   "where": [
+    "candle top"
+   ],
+   "cause": "Cooling too quickly (for example in the cooling tunnel) or air trapped under a set skin builds shrinkage stress that relieves itself as a crack across the top.",
+   "looks_like": "A thin dark or bright line running across the smooth wax top, often radiating from the wick or towards the rim."
+  },
+  {
+   "id": "d.candle.loose_wick_sustainer",
+   "defect": "wick loose in sustainer or sustainer not seated",
+   "also_called": [
+    "wick pull-out",
+    "loose wick tab",
+    "unbonded wick"
+   ],
+   "where": [
+    "wick"
+   ],
+   "cause": "An insufficient crimp or bond between wick and sustainer, or a sustainer not pressed down into the cup, leaves a wick that pulls out or tips over in use.",
+   "looks_like": "Usually looks normal from above; only a pull or burn test reveals it."
+  },
+  {
+   "id": "d.candle.wick_length_wrong",
+   "defect": "wick too short, buried or too long",
+   "also_called": [
+    "drowned wick",
+    "short wick",
+    "untrimmed wick"
+   ],
+   "where": [
+    "wick"
+   ],
+   "cause": "Wrong wick cut length or sustainer seating depth leaves too little or too much wick standing above the wax.",
+   "looks_like": "From above the wick shows as only a tiny stub or nothing at all, or as an over-long strand; its height cannot be read from a top view."
+  }
+ ]
+}

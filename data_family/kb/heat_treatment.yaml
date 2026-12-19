@@ -1,0 +1,167 @@
+- id: fam.heat.quenchcrack
+  process: [hardening, case hardening]
+  materials: [metal]
+  mode: quench crack
+  synonyms: [hardening crack, quenching crack, heat-treat crack]
+  feature_type: [surface, edge, opening, thread]
+  mechanism: Volume change from austenite to martensite plus uneven cooling at sharp corners, section changes or holes builds stress beyond the as-quenched strength, worsened by overheating, harsh quenchant or delayed tempering.
+  visual_descriptors: fine, fairly straight or erratic dark crack running inward from the surface, often from a corner, hole or section change, sometimes open with scale inside
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "magnetic particle testing (fluorescent) or dye penetrant", measures: "presence, location and length of surface cracks", source: {key: astm_e1444, locator: "Scope: magnetic particle detection of cracks on or near the surface of ferromagnetic materials"}}
+  examples: [hardened bolts, gears, shafts, tool steel dies]
+  source: {key: pmpa_quenchcrack, locator: "Way 1: runs from surface toward centre in a fairly straight line, open at OD; bonus tip: scale inside the crack"}
+- id: fam.heat.distortion
+  process: [hardening, case hardening, metal annealing, tempering]
+  mode: distortion and warpage
+  synonyms: [warping, quench distortion, ovality, size change]
+  feature_type: [whole]
+  mechanism: Thermal gradients and phase-transformation strains during heating and quenching relieve and redistribute stress, permanently changing shape, most in long, thin or asymmetric parts.
+  visual_descriptors: part bent, bowed, out of round or out of flat; gaps and slots opened or closed; surface itself unmarked
+  render_class: geometric
+  detectability: not_visual
+  shape: geometric
+  dimension: outline
+  check_with: {method: "CMM, gauges or flatness/roundness measurement against pre-treatment dimensions", measures: "bow, ovality, gap and size change", source: {key: yan_2022_distortion, locator: "C-ring distortion measured after carburizing and quenching"}}
+  examples: [shafts, rings, gears, thin plates, springs]
+  source: {key: kintek_htdefects, locator: "Section 2: Distortion and warping"}
+- id: fam.heat.scale
+  process: [hardening, case hardening, metal annealing, tempering]
+  materials: [metal]
+  mode: oxidation scale
+  synonyms: [scaling, heat-treat scale, furnace scale, oxide skin]
+  feature_type: [surface]
+  mechanism: Hot steel reacts with oxygen in an unprotected furnace atmosphere and grows an iron-oxide layer.
+  visual_descriptors: dark grey to black, dull, sometimes flaking crust covering the surface, patchy where it has spalled
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [heat-treated forgings, springs, hardened fasteners]
+  source: {key: kintek_htdefects, locator: "Section 4: Oxidation (scaling) - thick, flaky layer of iron oxide"}
+- id: fam.heat.decarb
+  process: [hardening, case hardening, metal annealing]
+  materials: [metal]
+  mode: surface decarburization
+  synonyms: [decarb, carbon loss, soft skin]
+  feature_type: [surface, thread]
+  mechanism: At austenitizing temperature, carbon at the surface reacts with oxygen or water vapour in the furnace atmosphere and diffuses out, leaving a soft low-carbon layer.
+  visual_descriptors: no visible mark; the surface looks normal
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "metallographic section, microhardness traverse, or magnetic Barkhausen noise", measures: "decarburization depth", source: {key: li_2023_decarb, locator: "Section 1: metallography and microhardness measure decarburization depth; MBN as non-destructive alternative"}}
+  examples: [springs, bolts, bearing steel rods, gears]
+  source: {key: li_2023_decarb, locator: "Section 1 Introduction: heating to austenitizing temperature leads to loss of carbon and a surface decarburized layer"}
+- id: fam.heat.softspot
+  process: [hardening, case hardening]
+  materials: [metal]
+  mode: soft spots
+  synonyms: [spotty hardness, localized low hardness]
+  feature_type: [surface]
+  mechanism: Scale, oil or a vapour blanket insulates parts of the surface from the quenchant so they cool too slowly to harden fully.
+  visual_descriptors: usually no visible mark; at most faint mottled patches
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "hardness testing at several surface locations, or temper etch", measures: "local surface hardness below specification"}
+  examples: [hardened gears, cams, shafts, tools]
+  source: {key: kintek_htdefects, locator: "Section 5: Soft spots - contaminants or inconsistent quench, e.g. vapour bubbles"}
+- id: fam.heat.lowhardness
+  process: [hardening, tempering, case hardening]
+  materials: [metal]
+  mode: insufficient hardness (failure to harden)
+  synonyms: [under-hardened, soft part, over-tempered]
+  feature_type: [whole]
+  mechanism: Wrong or mixed steel, decarburization, too low austenitizing temperature, too short soak or too slow a quench prevent full martensite; too hot a temper softens it further.
+  visual_descriptors: no visible difference from a correctly hardened part
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "Rockwell or Vickers hardness test", measures: "hardness against specification", source: {key: pmpa_noharden, locator: "Summary: check time, temperature, quench and suitable steel"}}
+  examples: [fasteners, springs, machine parts, tools]
+  source: {key: pmpa_noharden, locator: "Causes 1-5: wrong steel, decarburization, insufficient temperature, insufficient soak, slow quench"}
+- id: fam.heat.overheat
+  process: [hardening, case hardening, metal annealing]
+  materials: [metal]
+  mode: overheating and grain coarsening
+  synonyms: [overheated structure, coarse grain, burning]
+  feature_type: [whole]
+  mechanism: Excessive austenitizing temperature or time coarsens the grains, deepening hardening and raising brittleness and quench-crack risk.
+  visual_descriptors: no visible mark on the surface; coarse, sparkly grain only seen on a fracture face or etched section
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "metallographic grain-size examination or fracture inspection", measures: "prior austenite grain size"}
+  examples: [hardened shafts, tool steel parts, forgings]
+  source: {key: pmpa_7causes, locator: "Cause 1: Overheating - excessive austenitizing temperature or dwell coarsens fine-grained steel"}
+- id: fam.heat.microstructure
+  process: [hardening, tempering, case hardening]
+  materials: [metal]
+  mode: unwanted microstructure (retained austenite, untempered martensite)
+  synonyms: [retained austenite, wrong structure, incomplete transformation]
+  feature_type: [whole]
+  mechanism: An incorrect heating, quench or tempering cycle leaves untransformed austenite or other unintended phases.
+  visual_descriptors: no visible mark; may later show as dimensional change or brittleness in service
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "X-ray diffraction or metallography", measures: "retained austenite fraction and phase structure"}
+  examples: [bearings, gauges, carburized gears]
+  source: {key: kintek_htdefects, locator: "Section 6: Unwanted microstructures - retained austenite or coarse grains"}
+- id: fam.heat.residualstress
+  process: [hardening, case hardening, metal annealing, tempering]
+  mode: harmful residual stress
+  synonyms: [locked-in stress, tensile residual stress]
+  feature_type: [whole]
+  mechanism: Uneven heating and cooling around sharp internal corners, deep holes or thickness changes locks in stress that later drives cracking or distortion.
+  visual_descriptors: no visible mark
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "X-ray diffraction stress measurement or hole drilling", measures: "residual stress magnitude and sign"}
+  examples: [welded and hardened assemblies, gears, shafts]
+  source: {key: kintek_htdefects, locator: "Section 7: Residual stress"}
+- id: fam.heat.casedepth
+  process: [case hardening]
+  materials: [metal]
+  mode: case depth out of specification
+  synonyms: [shallow case, deep case, effective case depth error]
+  feature_type: [surface, thread]
+  mechanism: Wrong carburizing time, temperature or carbon potential gives a hardened case thinner or thicker than specified.
+  visual_descriptors: no visible mark on the surface
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "microhardness traverse on a section", measures: "depth to the specified hardness limit (case-hardened depth)", source: {key: iso_2639, locator: "Scope: definition of case-hardened depth and methods of measurement"}}
+  examples: [carburized gears, camshafts, pins]
+  source: {key: iso_2639, locator: "Scope: carburized and carbonitrided cases, case-hardened depth at 450 HV 1"}
+- id: fam.heat.ctdistort
+  process: [case hardening]
+  materials: [metal]
+  mode: carburizing and quenching size change
+  synonyms: [growth, ovality after carburizing, ring opening]
+  feature_type: [whole, opening]
+  mechanism: The carbon gradient changes martensite start temperature and transformation volume through the case, so case and core transform at different times and the part grows or ovalises.
+  visual_descriptors: bores and rings out of round, gaps opened, teeth or splines shifted; no surface mark
+  render_class: geometric
+  detectability: not_visual
+  shape: geometric
+  dimension: outline
+  check_with: {method: "CMM or gauge measurement before and after treatment", measures: "gap, diameter and ovality change", source: {key: yan_2022_distortion, locator: "Experiments: measured C-ring distortion after carburizing and quenching"}}
+  examples: [ring gears, bearing rings, splined hubs]
+  source: {key: yan_2022_distortion, locator: "Section 1: thermal expansion experiments on steels of different carbon content give martensitic transformation parameters used to predict C-ring distortion"}
+- id: fam.heat.glassanneal
+  process: [glass annealing]
+  materials: [glass]
+  mode: inadequate annealing (residual strain)
+  synonyms: [poor anneal, strain, residual stress in glass, high temper number]
+  feature_type: [whole, base, edge]
+  mechanism: Cooling through the annealing range too fast or unevenly leaves permanent stress in the glass, which lowers strength and can cause later breakage.
+  visual_descriptors: no visible mark in ordinary light; coloured fringes only under crossed polarisers
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "polariscope or polarimeter", measures: "optical retardation and temper number", source: {key: astm_c148, locator: "Scope: relative optical retardation associated with the state of anneal; Methods A and B"}}
+  examples: [glass bottles, jars, tumblers, glass tubing]
+  source: {key: astm_c148, locator: "Scope and significance: evaluating the degree of annealing in quality control of glass containers"}

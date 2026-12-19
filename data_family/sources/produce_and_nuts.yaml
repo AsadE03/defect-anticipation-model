@@ -1,0 +1,40 @@
+usda_almond_shelled:
+  cite: "USDA Agricultural Marketing Service. United States Standards for Grades of Shelled Almonds (7 CFR 51.2105-51.2131), effective 24 March 1997"
+  locator: "51.2117-51.2131 definitions: whole, decay, rancidity, insect injury, doubles, split or broken kernels, injury, damage (chipped and scratched, mold, gum, shriveling, brown spot, skin discoloration), serious damage"
+  url: "https://www.ams.usda.gov/sites/default/files/media/Shelled_Almond_Standard%5B1%5D.pdf"
+  quality: standard
+usda_almond_inshell:
+  cite: "USDA Agricultural Marketing Service. United States Standards for Grades of Almonds in the Shell, effective 8 April 2013"
+  locator: "51.2089 Damage: shell discoloration, adhering hulls, broken shells, insect injury, mold, gum, skin discoloration, shriveling"
+  url: "https://www.ams.usda.gov/sites/default/files/media/Almonds_in_the_Shell_Standard%5B1%5D.pdf"
+  quality: standard
+usda_pistachio:
+  cite: "USDA Agricultural Marketing Service. United States Standards for Grades of Pistachio Nuts in the Shell, effective 23 December 2004"
+  locator: "51.2547 Definitions: external (shell) defects (non-split, not split on suture, adhering hull, light and dark stain), internal (kernel) defects (immature, kernel spotting, insect, mold, rancidity, decay), other defects (shell pieces, blanks)"
+  url: "https://www.ams.usda.gov/sites/default/files/media/Pistachio_Nuts_in_the_Shell_Standard%5B1%5D.pdf"
+  quality: standard
+usda_walnut_shelled:
+  cite: "USDA Agricultural Marketing Service. United States Standards for Grades of Shelled Walnuts (Juglans regia), 21 September 2017 (82 FR 39655)"
+  locator: "51.2281-51.2283 colour classifications (USDA Walnut Color Chart), off colour; 51.2292-51.2293 damage and serious damage (shriveling, mold)"
+  url: "https://www.ams.usda.gov/sites/default/files/media/ShelledWalnutStandards.pdf"
+  quality: standard
+usda_potato:
+  cite: "USDA Agricultural Marketing Service. United States Standards for Grades of Potatoes, effective 3 June 2011"
+  locator: "51.1549 skinning; 51.1558 seriously misshapen; 51.1563 soft rot; 51.1564 external defects Table III (bruises, cuts, greening, growth cracks, sprouts, sunburn, surface cracks); 51.1565 internal defects Table VII (hollow heart, internal discoloration)"
+  url: "https://www.ams.usda.gov/sites/default/files/media/Potato_Standard%5B1%5D.pdf"
+  quality: standard
+codex_raisins:
+  cite: "Codex Alimentarius. Standard for Raisins, CODEX STAN 67-1981 (CXS 67-1981)"
+  locator: "3.2.2 minimum quality requirements (moisture); 3.2.3 definitions of defects (stems, cap-stems, immature, damaged, sugared); 3.2.4 allowances"
+  url: "https://www.fao.org/input/download/standards/244/CXS_067e.pdf"
+  quality: standard
+codex_rice:
+  cite: "Codex Alimentarius. Standard for Rice, CODEX STAN 198-1995 (CXS 198-1995)"
+  locator: "2.1 paddy, husked, milled rice; 3.2.2 extraneous matter; 4.1 broken kernels and chips; 4.2 defective kernels (heat-damaged, damaged, immature, chalky, red, pecks)"
+  url: "https://www.fao.org/input/download/standards/61/CXS_198e.pdf"
+  quality: standard
+giancaterino2023:
+  cite: "Giancaterino M, Jaeger H. Impact of pulsed electric fields (PEF) treatment on the peeling ability of tomatoes and kiwi fruits. Frontiers in Food Science and Technology 2023;3. doi:10.3389/frfst.2023.1152111"
+  locator: "Section 2.2.4 / Table 1 visual peelability scale; Section 3.2 peeling losses; Section 3.3 texture and colour (damage to outer layer by heat and lye)"
+  url: "https://www.frontiersin.org/journals/food-science-and-technology/articles/10.3389/frfst.2023.1152111/full"
+  quality: peer_reviewed

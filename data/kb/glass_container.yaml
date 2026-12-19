@@ -1,0 +1,209 @@
+# Glass container forming (blow-and-blow or press-and-blow on an individual-section machine), annealing and handling.
+# All entries: Emhart Glass, Glass container defects: causes and remedies (source key emhart_glass).
+# Page numbers are the guide's printed page numbers from its table of contents.
+- id: glass.chipped_finish
+  process: [glass container forming]
+  mode: chipped finish
+  synonyms: [chip on the rim, chipped mouth]
+  feature_type: [finish, rim]
+  mechanism: a small section of the finish breaks off when neck rings close or open incorrectly, the take-out tongs close too hard or the glass is too cold
+  visual_descriptors: small piece of glass missing from the top or side of the rim, sharp bright edge
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: emhart_glass, locator: "Section 1, Chipped Finish, p. 32"}
+- id: glass.broken_finish
+  process: [glass container forming]
+  mode: broken finish
+  synonyms: [cracked finish, broken mouth]
+  feature_type: [finish, rim]
+  mechanism: cracks or pieces broken out of the finish, from plunger contact too long, cold finish equipment or misaligned take-out tongs
+  visual_descriptors: large piece broken out of the rim, cracks radiating from the break
+  render_class: structural
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: emhart_glass, locator: "Section 1, Broken Finish, p. 18"}
+- id: glass.split_finish
+  process: [glass container forming]
+  mode: split finish
+  synonyms: [vertical crack in finish]
+  feature_type: [finish]
+  mechanism: a crack across the top surface running down towards the neck, from cold glass, a poor shear cut or long plunger contact
+  visual_descriptors: thin crack across the top of the rim running downwards, visible only as a reflection
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "check detector: container rotated under focused light, reflections from the crack picked up", measures: "vertical splits in the finish", source: {key: emhart_glass, locator: "Split finish: seen when the finish is turned in light"}}
+  source: {key: emhart_glass, locator: "Section 1, Split Finish, p. 52"}
+- id: glass.checks_under_finish
+  process: [glass container forming]
+  mode: checks under finish
+  synonyms: [neck ring check]
+  feature_type: [finish, neck]
+  mechanism: surface cracks near the parting line between neck and finish, from worn mould holders or take-out tongs closing too fast
+  visual_descriptors: short shiny surface cracks just below the rim
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "check detector: container rotated under focused light", measures: "short surface checks below the finish", source: {key: emhart_glass, locator: "Checks: seen as reflections"}}
+  source: {key: emhart_glass, locator: "Section 1, Checks under Finish, p. 26"}
+- id: glass.unfilled_finish
+  process: [glass container forming]
+  mode: unfilled finish
+  synonyms: [short finish]
+  feature_type: [finish, rim]
+  mechanism: the top, bead or thread of the finish is not completely formed, from cold glass, low gob weight or insufficient settle blow
+  visual_descriptors: rim edge rounded or incomplete, missing glass at the top of the finish
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: emhart_glass, locator: "Section 1, Unfilled Finish, p. 62"}
+- id: glass.offset_finish
+  process: [glass container forming]
+  mode: offset finish
+  synonyms: [mismatched finish]
+  feature_type: [finish]
+  mechanism: the two halves of the finish do not line up, from misaligned neck ring halves
+  visual_descriptors: rim with a step at the parting line, uneven circle
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: emhart_glass, locator: "Section 1, Offset Finish, p. 44"}
+- id: glass.overpress
+  process: [glass container forming]
+  mode: overpress or wire edge
+  synonyms: [wire edge, fin on finish]
+  feature_type: [finish, rim]
+  mechanism: a thin fin of glass forced up between plunger and neck ring on the inside edge of the finish
+  visual_descriptors: thin sharp fin of glass on the inner edge of the rim
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: emhart_glass, locator: "Section 1, Overpress or Wire Edge, p. 48"}
+- id: glass.choked_neck
+  process: [glass container forming]
+  mode: choked neck or bore
+  synonyms: [choked bore]
+  feature_type: [neck, bore]
+  mechanism: excess glass in the neck partly or fully obstructs the bore
+  visual_descriptors: bore opening narrowed by a thick ridge of glass
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: width
+  source: {key: emhart_glass, locator: "Section 2, Choked Neck or Bore, p. 72"}
+- id: glass.stuck_particles
+  process: [glass container forming]
+  mode: stuck glass particles
+  synonyms: [loose glass inside, glass fragment inside]
+  feature_type: [inside wall, base inside]
+  mechanism: small glass particles stuck to the inside, from shears not cutting properly or the take-out set wrongly
+  visual_descriptors: small bright glass fragment stuck inside the container, catches the light
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: emhart_glass, locator: "Section 2, Stuck Glass Particles, p. 88"}
+- id: glass.stones
+  process: [glass melting]
+  mode: stones
+  synonyms: [refractory inclusion, unmelted batch]
+  feature_type: [finish, sidewall, base]
+  mechanism: small pieces of furnace refractory or unmelted batch carried into the glass
+  visual_descriptors: small opaque white or grey particle embedded in the glass, sometimes with fine cracks around it
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: emhart_glass, locator: "Section 1, Stones, p. 58"}
+- id: glass.seeds
+  process: [glass melting]
+  mode: seeds
+  synonyms: [small bubbles]
+  feature_type: [finish, sidewall, base]
+  mechanism: very small gas bubbles left in the glass by incomplete fining
+  visual_descriptors: cluster of tiny round bubbles inside the glass
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: emhart_glass, locator: "Section 1, Seeds, p. 50"}
+- id: glass.black_spots
+  process: [glass container forming]
+  mode: black spots
+  synonyms: [carbon specks, dark inclusions]
+  feature_type: [sidewall, base]
+  mechanism: small black specks from oil, rust, graphite or furnace droppings, foreign matter in the glass or dirty delivery equipment
+  visual_descriptors: small dark speck in the glass wall or base
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: emhart_glass, locator: "Section 4, Black Spots, p. 110"}
+- id: glass.dirty_ware
+  process: [glass container forming]
+  mode: dirty ware
+  synonyms: [carbon deposit, dirt on glass]
+  feature_type: [sidewall, base]
+  mechanism: carbon or dirty deposits on the ware, from excessive swabbing, dirty moulds or dirty delivery equipment
+  visual_descriptors: dark smudge or deposit on the glass surface or inside the base
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: emhart_glass, locator: "Section 4, Dirty Ware, p. 128"}
+- id: glass.base_spike
+  process: [glass container forming]
+  mode: base spike
+  synonyms: [glass spike in bottom]
+  feature_type: [base inside]
+  mechanism: a small projection of glass in the bottom, from a hot or dirty plunger or a glass particle falling into the hot container
+  visual_descriptors: small sharp glass point standing up from the inside of the base
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: emhart_glass, locator: "Section 5, Base Spikes, p. 164"}
+- id: glass.base_check
+  process: [glass container forming]
+  mode: bottom or base check
+  synonyms: [bottom crack]
+  feature_type: [base]
+  mechanism: small checks on or near the bottom contact surface, from cold glass, a wrongly set bottom plate or worn mould holders
+  visual_descriptors: short crack near the edge of the base, seen as a reflection
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "check detector on the base, container rotated under angled light", measures: "checks near the heel and base", source: {key: emhart_glass, locator: "Checks in the base: seen as reflections"}}
+  source: {key: emhart_glass, locator: "Section 5, Bottom or Base Check, p. 166"}
+- id: glass.bird_swing
+  process: [glass container forming]
+  mode: bird cage or bird swing
+  synonyms: [glass thread inside]
+  feature_type: [inside wall]
+  mechanism: a thin strand of glass joining two walls or a wall and the bottom inside the container
+  visual_descriptors: thin glass thread stretched across the inside of the container
+  render_class: structural
+  detectability: visible_as_configured
+  shape: line
+  source: {key: emhart_glass, locator: "Section 4, Bird Cage or Bird Swing, p. 106"}
+- id: glass.thin_ware
+  process: [glass container forming]
+  mode: thin ware
+  synonyms: [thin wall]
+  feature_type: [sidewall, shoulder]
+  mechanism: uneven glass distribution leaves areas of the wall too thin
+  visual_descriptors: no visible mark; wall thickness below specification
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "wall thickness gauge on the sidewall", measures: "glass thickness against the minimum specified", source: {key: emhart_glass, locator: "Thin bottle: wall below minimum thickness"}}
+  source: {key: emhart_glass, locator: "Section 4, Thin Ware, p. 150"}
+- id: glass.bruise_check
+  process: [glass container handling]
+  mode: bruise checks
+  synonyms: [impact check]
+  feature_type: [sidewall, shoulder]
+  mechanism: surface checks caused by impact against other ware or handling equipment
+  visual_descriptors: small crescent-shaped surface crack from an impact
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "check detector: container rotated under focused light", measures: "impact checks on the sidewall and shoulder", source: {key: emhart_glass, locator: "Bruise checks: seen as reflections"}}
+  source: {key: emhart_glass, locator: "Section 4, Bruise Checks, p. 118"}

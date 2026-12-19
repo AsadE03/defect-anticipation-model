@@ -1,0 +1,249 @@
+- id: fam.food.over_browned
+  process: [baking, frying, roasting]
+  mode: over-browned or dark colour
+  synonyms: [dark colour, overbaked, overfried, burnt]
+  feature_type: [surface, whole]
+  mechanism: Too high heat, too long a bake or fry and high sugar drive Maillard browning past the target colour.
+  visual_descriptors: surface darker brown than the normal golden colour, up to dark brown or black
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [bread, biscuits, cakes, fried potato products, crisps]
+  source: {key: g4g2021, locator: "Troubleshooting: Dark color / Dark-colored crust (oven too hot, overbaking, too much sugar)"}
+- id: fam.food.pale
+  process: [baking, frying, roasting]
+  mode: pale or under-browned colour
+  synonyms: [light crust, underbaked, pale colour]
+  feature_type: [surface, whole]
+  mechanism: Too low heat, short time, stiff dough or too little sugar or milk leaves the surface under-browned.
+  visual_descriptors: surface lighter and paler than the normal golden brown
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [bread, biscuits, muffins, cakes]
+  source: {key: g4g2021, locator: "Troubleshooting: Pale color / Light-colored crust"}
+- id: fam.food.dark_spots
+  process: [frying, baking]
+  mode: dark spots and discolorations
+  synonyms: [brown spots, discoloured areas, dark units]
+  feature_type: [surface]
+  mechanism: Local high sugar, bruised raw material or uneven heating brown parts of a piece more than the rest.
+  visual_descriptors: light-brown or dark-brown spots or areas on an otherwise even fried or baked surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [French fries, potato crisps, fried snacks]
+  source: {key: usda_fries, locator: "52.2400(b)-(e): light and dark brown surface discolorations by size"}
+- id: fam.food.carbon_specks
+  process: [frying]
+  mode: carbon specks
+  synonyms: [black specks, burnt particles]
+  feature_type: [surface]
+  mechanism: Charred crumbs and degraded material in the frying oil deposit on the product surface.
+  visual_descriptors: small black specks scattered on the fried surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [French fries, fried snacks]
+  source: {key: usda_fries, locator: "52.2400(g)(2) and (h)(2): carbon specks"}
+- id: fam.food.burnt_slivers
+  process: [sheeting and cutting, frying]
+  mode: burnt slivers and small pieces
+  synonyms: [slivers, burnt pieces, nubbins]
+  feature_type: [whole]
+  mechanism: Thin offcuts from cutting cook through far faster than full pieces and burn during frying.
+  visual_descriptors: small thin pieces much darker or black among normally coloured pieces
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [French fries, potato crisps]
+  source: {key: eu2017_2158, locator: "Annex I Part I(b) Recipe and Process design point 3: remove slivers to avoid burned pieces"}
+- id: fam.food.blisters
+  process: [dough mixing, sheeting and cutting, baking]
+  mode: blisters and irregular crust
+  synonyms: [blistering, rough crust]
+  feature_type: [surface]
+  mechanism: Too much liquid, wrong kneading or rolling and poor make-up trap gas that lifts the surface into blisters in the oven.
+  visual_descriptors: raised bubbles or rough, uneven patches on the crust
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [biscuits, bread rolls, crackers]
+  source: {key: g4g2021, locator: "Biscuits: Irregular crust (rough or blisters); Yeast breads: Irregular crust (blisters)"}
+- id: fam.food.irregular_shape
+  process: [sheeting and cutting, dough mixing, baking, frying]
+  mode: irregular shape and size
+  synonyms: [misshapen, poor symmetry, non-uniform size]
+  feature_type: [whole, edge]
+  mechanism: Dough not rolled to uniform thickness, improper cutting, too much liquid and uneven oven heat give pieces of uneven size and outline.
+  visual_descriptors: pieces of uneven outline, thickness or size, lopsided or distorted from the intended shape
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [biscuits, crackers, cakes, French fries]
+  source: {key: g4g2021, locator: "Biscuits: Irregular shape; Layer cakes: Poor symmetry"}
+- id: fam.food.cracked_crust
+  process: [baking]
+  mode: cracked crust
+  synonyms: [crust cracks, split top]
+  feature_type: [surface]
+  mechanism: Too hot an oven or too stiff a batter sets the crust before the interior finishes expanding, so it splits.
+  visual_descriptors: open cracks or splits across the top crust
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [cakes, muffins, bread]
+  source: {key: g4g2021, locator: "Layer cakes: Cracked crusts (oven too hot or batter too stiff)"}
+- id: fam.food.checking
+  process: [baking]
+  mode: checking
+  synonyms: [delayed cracking, hairline cracks]
+  feature_type: [surface]
+  mechanism: Moisture moving from the wetter centre to the drier edge after baking sets up stress that opens hairline cracks hours later.
+  visual_descriptors: fine hairline cracks, often radial, appearing after cooling or in storage; may be absent at the oven exit
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "inspect after cooling and storage time, or measure moisture gradient", measures: "crack appearance after equilibration", source: {key: garcia2016, locator: "Introduction: moisture migration and stress in biscuits"}}
+  examples: [biscuits, crackers]
+  source: {key: garcia2016, locator: "Introduction and abstract"}
+- id: fam.food.colour_streaks
+  process: [dough mixing, baking]
+  mode: colour streaks or spots
+  synonyms: [streaks, unmixed spots]
+  feature_type: [surface]
+  mechanism: Ingredients not mixed evenly or dough crusting during fermentation leave streaks of different colour.
+  visual_descriptors: streaks or spots of a different colour on the crust or cut surface
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [biscuits, muffins, bread]
+  source: {key: g4g2021, locator: "Troubleshooting: Color streaks or spots"}
+- id: fam.food.coarse_grain_tunnels
+  process: [dough mixing, baking]
+  mode: coarse grain and tunnels
+  synonyms: [uneven crumb, tunnels, holes in crumb]
+  feature_type: [whole]
+  mechanism: Overmixing, wrong leavening or too little liquid produce an uneven internal cell structure with long holes.
+  visual_descriptors: not visible on the outside; inside the crumb has large uneven cells or tunnels
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "cut sample and image the crumb cross-section, or X-ray", measures: "cell size uniformity and tunnels", source: {key: g4g2021, locator: "Muffins: Coarse or uneven grain, tunnels"}}
+  examples: [muffins, bread, cakes]
+  source: {key: g4g2021, locator: "Muffins and Yeast breads: Coarse or uneven grain"}
+- id: fam.food.oily_soggy
+  process: [frying]
+  mode: excessively oily or soggy texture
+  synonyms: [oily, soggy, poor crispness]
+  feature_type: [whole]
+  mechanism: Wrong frying temperature and time leave a surface that is not crisp, separates from the interior or carries too much oil.
+  visual_descriptors: little visible change; surface may look glossy or wet
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "texture evaluation after heating; fat content analysis", measures: "crispness, oiliness, sogginess", source: {key: usda_fries, locator: "52.2401 Texture"}}
+  examples: [French fries, fried snacks]
+  source: {key: usda_fries, locator: "52.2401 Texture (b)-(d)"}
+- id: fam.food.acrylamide
+  process: [frying, baking, roasting]
+  mode: high acrylamide
+  synonyms: [process contaminant]
+  feature_type: [whole]
+  mechanism: High reducing sugar and asparagine with high end-product temperature form acrylamide in the Maillard reaction.
+  visual_descriptors: not visible as such; darker colour is only an indicator
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "laboratory acrylamide analysis against benchmark levels; colour as an indicator", measures: "acrylamide content", source: {key: eu2017_2158, locator: "Annex I Part I(b): fry testing using colours as indicator; Annex IV benchmark levels"}}
+  examples: [potato crisps, French fries, bread, biscuits, roasted coffee]
+  source: {key: eu2017_2158, locator: "Annex I Parts I, III, V and X"}
+- id: fam.food.case_hardening
+  process: [drying of food products]
+  mode: case hardening
+  synonyms: [surface hardening, crust formation]
+  feature_type: [surface, whole]
+  mechanism: Rapid drying moves sugars to the surface and forms a hard, nearly impermeable case that traps moisture inside.
+  visual_descriptors: little visible change; outer layer hard while the interior stays moist
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "cut and test interior moisture or texture", measures: "moisture gradient between surface and core", source: {key: ubc_fnh200, locator: "8.2 Case hardening"}}
+  examples: [dried fruit pieces, dried vegetables, jerky]
+  source: {key: ubc_fnh200, locator: "8.2 Changes in Food during Dehydration: case hardening"}
+- id: fam.food.drying_shrinkage
+  process: [drying of food products]
+  mode: shrinkage and distortion on drying
+  synonyms: [shrivelling, warping, deformation]
+  feature_type: [whole]
+  mechanism: Cells shrink and lose elasticity as water leaves, so pieces shrink unevenly and distort.
+  visual_descriptors: pieces smaller than expected, curled, wrinkled or warped
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [dried fruit, dried vegetables, dried pasta]
+  source: {key: ubc_fnh200, locator: "8.2 Shrinkage"}
+- id: fam.food.drying_browning
+  process: [drying of food products]
+  mode: browning on drying
+  synonyms: [Maillard browning, non-enzymic browning, discoloration]
+  feature_type: [surface]
+  mechanism: Maillard reactions during dehydration develop brown colour not present in the fresh product.
+  visual_descriptors: pieces darker brown than normal, sometimes unevenly
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [dried fruit, dried vegetables, milk powder]
+  source: {key: ubc_fnh200, locator: "8.2 Browning (Maillard)"}
+- id: fam.food.scorching
+  process: [roasting]
+  mode: scorching and facing
+  synonyms: [scorch marks, facing, contact burn]
+  feature_type: [surface]
+  mechanism: Pieces touching overly hot metal, at hot spots or stuck to the drum wall, char locally.
+  visual_descriptors: small dark or black specks, or a charred patch on one side of the piece
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [roasted coffee beans, roasted nuts]
+  source: {key: loring2021, locator: "Scorching; Facing"}
+- id: fam.food.tipping
+  process: [roasting]
+  mode: tipping
+  synonyms: [burnt tips]
+  feature_type: [edge]
+  mechanism: Too much heat late in roasting burns the thin ends of the piece before the rest.
+  visual_descriptors: blackened spot on one tip of the piece
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [roasted coffee beans]
+  source: {key: loring2021, locator: "Tipping"}
+- id: fam.food.roast_development
+  process: [roasting]
+  mode: underdeveloped or baked roast
+  synonyms: [underdeveloped, baked, flat roast]
+  feature_type: [whole]
+  mechanism: Wrong start temperature, slow rate or stalled heating leaves the interior under-developed or flat in flavour.
+  visual_descriptors: outside colour may look normal; defect is internal and in flavour
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "roast colour meter on ground sample, cupping, or volatile marker analysis", measures: "roast degree and marker compounds", source: {key: yang2016, locator: "Section 2.1 roast profiles and Agtron colour"}}
+  examples: [roasted coffee beans]
+  source: {key: yang2016, locator: "Section 2.1 roast defect profiles (baked, underdeveloped)"}
+- id: fam.food.crushed_units
+  process: [frying, sheeting and cutting]
+  mode: crushed or broken units
+  synonyms: [broken pieces, crushed pieces]
+  feature_type: [whole, edge]
+  mechanism: Mechanical handling of fragile cut or fried pieces breaks and crushes them.
+  visual_descriptors: broken, crushed or fragmented pieces among whole ones
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [French fries, crisps, crackers]
+  source: {key: usda_fries, locator: "52.2400(a) General: crushed units among imperfections"}

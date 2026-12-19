@@ -1,0 +1,198 @@
+{
+ "pool": 270,
+ "entry_problems": [],
+ "product_card_top10": [
+  {
+   "id": "d.candle.missing_wick",
+   "mode": "missing wick",
+   "process": [
+    "wick insertion"
+   ],
+   "part": "wick",
+   "source": "tealight_line_indiamart"
+  },
+  {
+   "id": "d.candle.wick_off_centre",
+   "mode": "wick off-centre",
+   "process": [
+    "wick insertion"
+   ],
+   "part": "candle top",
+   "source": "candlescience_soy_ts"
+  },
+  {
+   "id": "d.candle.sinkhole_at_wick",
+   "mode": "sinkhole around the wick",
+   "process": [
+    "candle moulding"
+   ],
+   "part": "candle top",
+   "source": "candleshack_paraffin"
+  },
+  {
+   "id": "d.candle.heat_deformed_top",
+   "mode": "softened or misshapen wax from heat",
+   "process": [
+    "candle handling"
+   ],
+   "part": "candle top",
+   "source": "racklify_shipping"
+  },
+  {
+   "id": "d.candle.wick_leaning",
+   "mode": "wick bent or leaning",
+   "process": [
+    "wick insertion",
+    "candle handling"
+   ],
+   "part": "wick",
+   "source": "terre_de_bougies_wick"
+  },
+  {
+   "id": "d.candle.surface_scratch",
+   "mode": "scratch or scuff on the wax top",
+   "process": [
+    "candle handling"
+   ],
+   "part": "candle top",
+   "source": "racklify_shipping"
+  },
+  {
+   "id": "d.candle.dye_speck",
+   "mode": "undissolved dye speck in the wax",
+   "process": [
+    "candle moulding"
+   ],
+   "part": "candle top",
+   "source": "wsp_dye_specks"
+  },
+  {
+   "id": "d.candle.surface_crack",
+   "mode": "crack in the wax top",
+   "process": [
+    "candle moulding",
+    "candle handling"
+   ],
+   "part": "candle top",
+   "source": "hansawax_ts"
+  },
+  {
+   "id": "d.candle.loose_wick_sustainer",
+   "mode": "wick loose in sustainer or sustainer not seated",
+   "process": [
+    "wick insertion"
+   ],
+   "part": "wick",
+   "source": "us6604940"
+  },
+  {
+   "id": "d.candle.wick_length_wrong",
+   "mode": "wick too short, buried or too long",
+   "process": [
+    "wick insertion"
+   ],
+   "part": "wick",
+   "source": "terre_de_bougies_wick"
+  }
+ ],
+ "family_only_top10": [
+  {
+   "id": "fam.cast.wax_cracks",
+   "mode": "surface cracks in wax",
+   "process": [
+    "wax pouring"
+   ],
+   "part": "candle top",
+   "source": "golden_wax_guide"
+  },
+  {
+   "id": "fam.cast.wax_sinkhole",
+   "mode": "sinkhole / void near the wick",
+   "process": [
+    "wax pouring"
+   ],
+   "part": "candle top",
+   "source": "golden_wax_guide"
+  },
+  {
+   "id": "fam.cast.wick_off_centre",
+   "mode": "off-centre wick",
+   "process": [
+    "wax pouring"
+   ],
+   "part": "wick",
+   "source": "candlescience_soy"
+  },
+  {
+   "id": "fam.cast.wax_frosting",
+   "mode": "frosting (surface crystal bloom)",
+   "process": [
+    "wax pouring"
+   ],
+   "part": "candle top",
+   "source": "candlescience_soy"
+  },
+  {
+   "id": "fam.cast.wax_wet_spots",
+   "mode": "pull-away / wet spots",
+   "process": [
+    "wax pouring"
+   ],
+   "part": "candle top",
+   "source": "golden_wax_guide"
+  },
+  {
+   "id": "fam.hand.scuffing",
+   "mode": "scuffing and abrasion marks",
+   "process": [
+    "conveying",
+    "packaging",
+    "bulk handling"
+   ],
+   "part": "candle top",
+   "source": "inv_scuffing_2000"
+  },
+  {
+   "id": "fam.hand.static_contamination",
+   "mode": "dust and particle contamination",
+   "process": [
+    "vibratory bowl feeding",
+    "conveying",
+    "packaging",
+    "bulk handling"
+   ],
+   "part": "candle top",
+   "source": "keyence_static"
+  },
+  {
+   "id": "fam.cast.wax_rough_surface",
+   "mode": "rough or mottled surface",
+   "process": [
+    "wax pouring"
+   ],
+   "part": "candle top",
+   "source": "golden_wax_guide"
+  },
+  {
+   "id": "fam.cast.misrun",
+   "mode": "misrun / non-fill",
+   "process": [
+    "die casting",
+    "wax pouring",
+    "resin casting"
+   ],
+   "part": "wick",
+   "source": "wiki_casting_defect"
+  },
+  {
+   "id": "fam.hand.pack_puncture",
+   "mode": "punctured or torn packaging",
+   "process": [
+    "packaging",
+    "conveying"
+   ],
+   "part": "candle top",
+   "source": "jstd_033b"
+  }
+ ]
+}

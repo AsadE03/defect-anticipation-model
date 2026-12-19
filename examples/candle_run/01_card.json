@@ -1,0 +1,19 @@
+{
+ "key": "candle",
+ "summary": "Product: tealight-style candles with a central wick, four to a tray. Material: paraffin wax with a cotton wick. Surface: smooth poured wax top. Parts: candle top, wick, candle rim. Handling: cooled in trays of four and packed. Process route: 1. wax melted; 2. wick with sustainer inserted at the centre; 3. candles cooled and packed in trays.",
+ "processes": [
+  "candle moulding",
+  "wick insertion",
+  "candle handling"
+ ],
+ "defect_words": [],
+ "unknown_processes": [],
+ "unknown_parts": [],
+ "unknown_imaging_tags": [],
+ "families": [
+  "casting and pouring",
+  "handling and packaging",
+  "textile and assembly"
+ ],
+ "ok": true
+}

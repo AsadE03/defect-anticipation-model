@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defect-anticipation"
+version = "0.1.0"
+description = "Anticipate the defects of a new industrial product from how it is made and photos of good parts."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Muhammad Asad Ejaz"}]
+dependencies = ["pyyaml>=6", "numpy>=1.24", "pillow>=10", "scipy>=1.10", "openpyxl>=3.1", "matplotlib>=3.7",
+                "sentence-transformers>=2.6"]
+
+[project.optional-dependencies]
+gpu = ["torch>=2.2", "torchvision>=0.17", "transformers>=4.49,<4.56", "accelerate>=0.30", "diffusers>=0.27,<0.36", "peft>=0.11,<0.18"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+anticipate = "anticipate.cli:main"
+
+[tool.setuptools]
+packages = ["anticipate"]

@@ -1,0 +1,176 @@
+# Product metadata cards for the ten MVTec AD object categories.
+# Rules (Section 5.2 of the progress report): process and geometry only, no defect words; one line per operation;
+# every operation names the process key that the knowledge base is indexed by.
+bottle:
+  product: amber glass bottle, narrow neck, photographed from above into the mouth
+  material: soda-lime container glass, amber
+  materials: [soda-lime glass]
+  imaging_tags: [top view, ring light, light background]
+  surface_finish: as formed, uncoated
+  features: [rim, finish, bore, inside wall, base inside]
+  # photographed from above into the mouth: the dark disc is the base seen through the bore; the rest is the top of
+  # the finish, so the rim is the same ring as the finish (from above the finish shows only its top)
+  layout_kind: radial
+  part_layout: {base inside: [0.0, 0.47], bore: [0.4, 0.56], inside wall: [0.4, 0.6], finish: [0.47, 1.0], rim: [0.47, 1.0]}
+  handling: conveyed upright on line conveyors, packed in cartons
+  imaging: top-down view into the mouth, ring light
+  process_route:
+    - {op: batch melted and refined in a furnace, process: glass melting, equipment: regenerative furnace and forehearth}
+    - {op: gob formed by blow-and-blow on an individual-section machine, process: glass container forming, equipment: IS machine with blank and blow moulds}
+    - {op: annealed in a lehr, process: annealing, equipment: annealing lehr}
+    - {op: conveyed, inspected and packed, process: glass container handling, equipment: conveyors, inspection machines}
+  inspection_points: ["after lehr: camera inspection of finish and base"]
+cable:
+  product: three-core flexible power cable, cut end photographed end-on
+  material: stranded copper conductors, PVC core insulation, PVC outer sheath
+  materials: [copper, pvc]
+  imaging_tags: [end-on view, diffuse light]
+  surface_finish: extruded
+  features: [conductor, core insulation, outer sheath, core arrangement]
+  handling: cut to length from a drum, ends presented to the camera
+  imaging: end-on view of the cut cross-section, diffuse light
+  process_route:
+    - {op: copper wires bunched into flexible conductors, process: conductor stranding, equipment: buncher}
+    - {op: core insulation extruded in identification colours, process: insulation extrusion, equipment: single-screw extruder and crosshead}
+    - {op: cores laid up in the specified colour order, process: core laying-up, equipment: laying-up machine}
+    - {op: outer sheath extruded over the laid-up cores, process: insulation extrusion, equipment: extruder}
+    - {op: cable cut to length and ends prepared, process: cable handling, equipment: cutting station}
+  inspection_points: ["after extrusion: spark test and diameter gauge"]
+capsule:
+  product: two-piece hard capsule with printed text, filled
+  material: gelatin shell, coloured cap and body
+  materials: [gelatin]
+  imaging_tags: [top view, light background]
+  surface_finish: glossy
+  features: [capsule cap, capsule body, joint, printed text]
+  # cap and body swap ends between photos, so only the joint (mid-length) has a fixed position
+  part_layout: {joint: [0.42, 0.58]}
+  handling: fed and oriented on a capsule filling machine, bulk packed
+  imaging: single capsule lying on its side, top view
+  process_route:
+    - {op: cap and body shells formed by dipping pins and dried, process: capsule shell manufacture, equipment: capsule dipping machine}
+    - {op: shells stripped, trimmed and pre-joined, process: capsule joining, equipment: trimming and joining stations}
+    - {op: text printed on the cap and body, process: capsule printing, equipment: rotary capsule printer}
+    - {op: capsules separated, filled and closed, process: capsule filling, equipment: automatic capsule filler}
+  inspection_points: ["after filling: weight check and visual inspection"]
+hazelnut:
+  product: hazelnut in shell
+  material: hazelnut shell with kernel inside
+  materials: [hazelnut]
+  imaging_tags: [top view, dark background]
+  surface_finish: natural
+  features: [shell, tip, base scar]
+  handling: harvested, husked, dried, stored in bulk, sorted
+  imaging: single nut on a dark background, top view
+  process_route:
+    - {op: nuts grown in the orchard, process: growing, equipment: orchard}
+    - {op: nuts harvested from the ground, process: harvesting, equipment: harvester}
+    - {op: husks removed, process: husking, equipment: husker}
+    - {op: nuts dried to target moisture, process: drying, equipment: dryer}
+    - {op: nuts stored in bulk, process: storage of nuts, equipment: silo or bags}
+    - {op: nuts conveyed, sorted and packed, process: handling of nuts, equipment: conveyors and sorters}
+  inspection_points: ["before packing: visual sorting"]
+metal_nut:
+  product: stamped steel flange nut with four prongs and a threaded centre bore
+  material: low carbon steel sheet
+  materials: [steel]
+  imaging_tags: [top view, dark background]
+  surface_finish: plated
+  features: [prong, nut face, bore, edge]
+  layout_kind: radial
+  part_layout: {bore: [0.0, 0.3], nut face: [0.3, 0.72], prong: [0.72, 1.0], edge: [0.88, 1.0]}
+  handling: bulk handled and fed by vibratory bowl to assembly
+  imaging: single nut lying flat, top view, dark background
+  process_route:
+    - {op: blank cut from sheet strip, process: blanking, equipment: progressive die press}
+    - {op: prongs formed by bending, process: bending, equipment: progressive die}
+    - {op: centre formed and threaded, process: nut forming, equipment: forming and tapping station}
+    - {op: plated, process: plating, equipment: barrel plating line}
+    - {op: bulk handled and packed, process: bulk handling, equipment: bins and conveyors}
+    - {op: fed to assembly in a set orientation, process: vibratory bowl feeding, equipment: vibratory bowl feeder}
+  inspection_points: ["after forming: dimensional check"]
+pill:
+  product: white compressed tablet with coloured speckles and an embossed marking
+  material: tablet granulation with coloured particles
+  materials: [tablet granulation]
+  imaging_tags: [top view, dark background]
+  surface_finish: uncoated, embossed
+  features: [tablet face, tablet edge, embossing]
+  layout_kind: radial
+  part_layout: {embossing: [0.0, 0.6], tablet face: [0.0, 0.88], tablet edge: [0.85, 1.0]}
+  handling: bulk handled after compression, then strip packed
+  imaging: single tablet, top view
+  process_route:
+    - {op: powders granulated and dried, process: granulation, equipment: granulator and dryer}
+    - {op: tablets compressed with embossed punches, process: tablet compression, equipment: rotary tablet press}
+    - {op: tablets dedusted, conveyed and packed, process: tablet handling, equipment: deduster, conveyors, strip packing line}
+  inspection_points: ["during compression: weight and hardness sampling"]
+screw:
+  product: countersunk machine screw with cross recess
+  material: low carbon steel wire, cold heading quality
+  materials: [steel]
+  imaging_tags: [free pose, diffuse light, light background]
+  surface_finish: matte, uncoated
+  features: [head, drive recess, neck, shank, thread, tip]
+  handling: bulk fed, vibratory bowl feeder
+  imaging: free pose, light background, diffuse illumination
+  process_route:
+    - {op: wire drawn to size and straightened, process: wire drawing, equipment: wire drawing line}
+    - {op: wire cut to length and head formed in two blows, process: cold heading, equipment: two-die cold header}
+    - {op: thread rolled between flat dies, process: thread rolling, equipment: flat-die thread roller}
+    - {op: batch hardened and tempered, process: heat treatment, equipment: mesh-belt furnace}
+    - {op: washed, bulk handled and packed, process: bulk handling, equipment: bins and conveyors}
+    - {op: fed for inspection and packing, process: vibratory bowl feeding, equipment: vibratory bowl feeder}
+  inspection_points: ["after heading: head height gauge", "after heat treatment: hardness test"]
+  part_layout: {head: [0.0, 0.14], drive recess: [0.0, 0.08], neck: [0.12, 0.42], shank: [0.12, 0.42], thread: [0.4, 0.95], tip: [0.92, 1.0]}
+toothbrush:
+  product: manual toothbrush head with tufted bristles
+  material: polypropylene handle, nylon bristles
+  materials: [polypropylene, nylon]
+  imaging_tags: [top view, dark background]
+  surface_finish: moulded
+  features: [bristle field, brush head, handle]
+  handling: conveyed between moulding, tufting and packing
+  imaging: brush head from above, bristles facing the camera
+  process_route:
+    - {op: handle injection moulded, process: injection moulding, equipment: injection moulding machine}
+    - {op: bristle tufts inserted and anchored, process: tufting, equipment: tufting machine}
+    - {op: tufts trimmed and end-rounded, process: tufting, equipment: trimming and end-rounding station}
+    - {op: brushes conveyed and packed, process: brush handling, equipment: conveyors and packing line}
+  inspection_points: ["after tufting: visual inspection of the bristle field"]
+transistor:
+  product: through-hole transistor in a TO-92 style package mounted on a perforated board
+  material: moulded epoxy body, tinned copper leads
+  materials: [epoxy, copper, tin, electronic components]
+  imaging_tags: [top view]
+  surface_finish: moulded body with printed marking
+  features: [component body, leads]
+  handling: fed from tape or tube, inserted, leads formed and cut
+  imaging: board from above, component centred
+  process_route:
+    - {op: leads formed to the board pitch, process: lead forming, equipment: lead forming tool}
+    - {op: component inserted into the board, process: component insertion, equipment: insertion head or hand placement}
+    - {op: leads cut to length, process: lead cutting, equipment: lead cutter}
+    - {op: assemblies handled and conveyed, process: component handling, equipment: conveyors and trays}
+  inspection_points: ["after insertion: visual inspection of placement"]
+  # body always at the top of the photo; the spread leads make the bottom as wide as the body, so no wider-end rule
+  layout_kind: down
+  part_layout: {component body: [0.0, 0.45], leads: [0.42, 1.0]}
+zipper:
+  product: closed coil zipper chain with fabric tapes
+  material: polyester tapes, plastic elements
+  materials: [woven polyester tape, acetal]
+  imaging_tags: [top view]
+  surface_finish: dyed tape
+  features: [teeth, fabric tape]
+  # the chain runs top to bottom through the middle of the photo
+  layout_kind: across
+  part_layout: {teeth: [0.4, 0.6], fabric tape: [[0.0, 0.42], [0.58, 1.0]]}
+  handling: chain wound on reels, cut and assembled
+  imaging: straight section of closed chain, top view
+  process_route:
+    - {op: tapes woven, process: tape weaving, equipment: narrow-fabric loom}
+    - {op: elements formed onto the tape, process: element moulding, equipment: element forming machine}
+    - {op: two stringers joined into a chain, process: chain assembly, equipment: chain closing machine}
+    - {op: chain reeled, cut and handled, process: zipper handling, equipment: reels and cutters}
+  inspection_points: ["after chain assembly: visual inspection of element engagement"]

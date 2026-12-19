@@ -1,0 +1,246 @@
+- id: fam.mould.short_shot
+  process: [injection moulding, insert moulding, compression moulding, blow moulding]
+  mode: short shot (incomplete fill)
+  synonyms: [short shot, non-fill, incomplete filling, short moulding, under fill]
+  feature_type: [edge, protrusion, thread, whole]
+  mechanism: Too little melt is metered in, the cushion is lost, or melt or mould temperature is too low, so flow freezes before the cavity is full, mostly far from the gate or in thin walls.
+  visual_descriptors: part incomplete at the end of flow, with rounded, missing or underfilled edges, ribs, threads or corners
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [housings, caps and closures, bottle necks and handles, composite panels]
+  source: {key: basf_im_problems, locator: "Section 22 'Short shot' (pp. 60-61): description and causes"}
+- id: fam.mould.flash
+  process: [injection moulding, insert moulding, compression moulding, blow moulding]
+  mode: flash
+  synonyms: [flash, burr, fin, excess material at parting line]
+  feature_type: [edge]
+  mechanism: Melt penetrates gaps and joints in the mould parting surfaces when clamping force is too low or the mould is worn or misaligned.
+  visual_descriptors: thin raised fin of material projecting along the parting line or around inserts, vents and ejector pins
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [housings, closures, connectors, blow-moulded bottles]
+  source: {key: basf_im_problems, locator: "Section 9 'Flash' (pp. 28-29): description and causes (clamping force too low)"}
+- id: fam.mould.sink_mark
+  process: [injection moulding, insert moulding, compression moulding]
+  mode: sink mark
+  synonyms: [sink, sinks, depression, rib readout]
+  feature_type: [surface]
+  mechanism: Local extra volume shrinkage where the wall thickens (ribs, bosses) pulls the surface layer inwards, sometimes only after ejection.
+  visual_descriptors: shallow dish-shaped depression in a flat surface opposite a rib, boss or thick section, best seen as a distorted reflection
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [housings, panels, handles, knobs]
+  source: {key: basf_im_problems, locator: "Section 5 'Sink marks' (pp. 14-17): description"}
+- id: fam.mould.weld_line
+  process: [injection moulding, insert moulding, compression moulding]
+  mode: weld line / knit line
+  synonyms: [weld line, knit line, meld line, flow front junction]
+  feature_type: [surface, opening]
+  mechanism: Where two melt fronts meet during filling at too low temperature and pressure, the cooled skins do not fully fuse, leaving a notch and a weak zone.
+  visual_descriptors: thin scratch- or notch-like line on the surface where two flow fronts met, typically behind holes or between gates
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [housings, frames, parts with holes, glass-fibre reinforced parts]
+  source: {key: basf_im_problems, locator: "Section 1 'Weld line' (pp. 4-7): description"}
+- id: fam.mould.warpage
+  process: [injection moulding, insert moulding, compression moulding, blow moulding]
+  mode: warpage
+  synonyms: [warp, distortion, dimensional error, bow, twist]
+  feature_type: [whole]
+  mechanism: Uneven shrinkage from differences in cooling, wall thickness or fibre orientation leaves internal stresses that bend or twist the part after demoulding.
+  visual_descriptors: part bent, twisted or bowed so its outline or flatness differs from the nominal shape
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [flat covers, housings, panels, containers]
+  source: {key: basf_im_problems, locator: "Section 23 'Warpage' (pp. 62-65)"}
+- id: fam.mould.burn_mark
+  process: [injection moulding, insert moulding]
+  mode: burn mark / diesel effect
+  synonyms: [diesel effect, burning, scorch mark, charred spot]
+  feature_type: [surface, edge]
+  mechanism: Air trapped by the melt is compressed and heated until it burns the polymer at weld lines, flow ends or ribs.
+  visual_descriptors: local black or brown discoloured spot at the end of flow or at a weld line, sometimes with an unfilled patch
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [housings, ribs and bosses, thin-walled parts]
+  source: {key: basf_im_problems, locator: "Section 3 'Diesel effect / Burning' (pp. 10-11): description"}
+- id: fam.mould.moisture_streaks
+  process: [injection moulding, insert moulding]
+  mode: moisture (silver) streaks
+  synonyms: [splay, silver streaks, moisture streaks, splash marks]
+  feature_type: [surface]
+  mechanism: Residual moisture in the granules turns to steam bubbles during melting that burst at the flow front and are smeared onto the surface.
+  visual_descriptors: silvery elongated, parabolic streaks on the surface, their points facing the flow direction
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: line
+  examples: [housings, transparent covers, technical parts in hygroscopic resins]
+  source: {key: basf_im_problems, locator: "Section 16 'Moisture streaks' (pp. 46-47): description and cause"}
+- id: fam.mould.black_specks
+  process: [injection moulding, insert moulding, compression moulding]
+  mode: black specks (contamination or degraded material)
+  synonyms: [black specks, dark inclusions, contamination, dirt]
+  feature_type: [surface]
+  mechanism: Foreign matter in the material, or polymer thermally damaged in the barrel or hot runner, forms dark inclusions in the part.
+  visual_descriptors: small black or dark brown specks on the surface, or inside transparent parts
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [light-coloured housings, transparent parts, closures]
+  source: {key: basf_im_problems, locator: "Section 4 'Black specks' (pp. 12-13): description and causes"}
+- id: fam.mould.jetting
+  process: [injection moulding, insert moulding]
+  mode: jetting
+  synonyms: [jetting, snake flow, worm tracks]
+  feature_type: [surface]
+  mechanism: At very high flow rate into a large cross section the melt squirts from the gate as a free jet that folds and is later overrun, so it does not bond with the following melt.
+  visual_descriptors: snake-like, often rough or matt strand on the surface starting at the gate
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [flat parts gated into thick sections, covers, lenses]
+  source: {key: basf_im_problems, locator: "Section 7 'Jetting' (pp. 22-25): description"}
+- id: fam.mould.flow_marks
+  process: [injection moulding, insert moulding, compression moulding]
+  mode: flow marks (record grooves, tiger lines)
+  synonyms: [record grooves effect, tiger lines, flow lines, ripples, flow marks]
+  feature_type: [surface]
+  mechanism: A melt front that cools and hesitates, or pulsates in multiphase blends, leaves the solidified skin rippled or alternately glossy and matt.
+  visual_descriptors: concentric or parallel fluted rings, or alternating glossy and matt stripes, lying across the flow direction
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [housings, panels, blend parts]
+  source: {key: basf_im_problems, locator: "Section 14 'Record grooves effect' (pp. 42-43) and Section 19 'Tiger lines' (pp. 54-55)"}
+- id: fam.mould.gloss_variation
+  process: [injection moulding, insert moulding, compression moulding]
+  mode: gloss variation / dull spots
+  synonyms: [gloss differences, dull spots, halo, laking]
+  feature_type: [surface]
+  mechanism: Uneven replication of the cavity surface, high shear at gates and section changes, or low pressure in some areas give regions of different gloss.
+  visual_descriptors: patches or halos of different gloss on a surface that should look uniform, often around the gate
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [visible covers, textured housings, SMC panels]
+  source: {key: basf_im_problems, locator: "Section 8 'Gloss variations' (pp. 26-27) and Section 13 'Dull spots' (pp. 40-41)"}
+- id: fam.mould.ejector_marks
+  process: [injection moulding, insert moulding, compression moulding]
+  mode: ejector marks / demoulding damage
+  synonyms: [ejector pin marks, stress whitening, demolding problems, drag marks]
+  feature_type: [surface, edge]
+  mechanism: Ejection forces that are too high or badly applied deform the part, leaving pin marks, whitening or cracks.
+  visual_descriptors: round indentations or bumps at ejector pin positions, whitish patches, scuffs or small cracks from demoulding
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [housings, deep cups, parts with ribs]
+  source: {key: basf_im_problems, locator: "Section 6 'Demolding problems' (pp. 18-21): description"}
+- id: fam.mould.stress_crack
+  process: [injection moulding, insert moulding]
+  mode: stress cracking
+  synonyms: [stress cracks, environmental stress cracking, crazing]
+  feature_type: [surface, opening, joint]
+  mechanism: Local moulded-in stresses combined with external tensile load or aggressive chemicals start cracks below the tensile strength.
+  visual_descriptors: fine cracks or craze lines, often near holes, bosses, inserts or sharp corners, sometimes appearing after use
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [transparent housings, snap-fit parts, parts around metal inserts]
+  source: {key: basf_im_problems, locator: "Section 20 'Stress crack formation' (pp. 56-57): description"}
+- id: fam.mould.voids
+  process: [injection moulding, insert moulding, compression moulding]
+  mode: voids (internal shrinkage cavities)
+  synonyms: [voids, vacuum voids, internal bubbles, porosity]
+  feature_type: [whole]
+  mechanism: Volume shrinkage in the still-molten centre of thick sections pulls cavities or micro-cells in the middle of the wall during cooling.
+  visual_descriptors: no mark on opaque parts; bubbles inside the wall visible only in transparent parts
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "section or drill the part while holding it under water", measures: "whether water penetrates (void) or gas escapes (gas bubble)", source: {key: basf_im_problems, locator: "Section 12 'Voids' (pp. 38-39): drilling into the part under water distinguishes voids from gas bubbles"}}
+  examples: [thick-walled parts, bosses, knobs]
+  source: {key: basf_im_problems, locator: "Section 12 'Voids' (pp. 38-39): description"}
+- id: fam.mould.blister
+  process: [compression moulding]
+  mode: blister (surface delamination bulge)
+  synonyms: [blister, bulge, delamination]
+  feature_type: [surface]
+  mechanism: Gas under pressure in the substrate (from dry fibre, contamination or trapped air in the charge, or too little pressure during cure) forces the skin away from the reinforcement.
+  visual_descriptors: regular raised bulge on the surface, from a few millimetres to large areas, on painted or unpainted parts
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [SMC and BMC panels, enclosures, vehicle body parts]
+  source: {key: idi_bmc_smc, locator: "'Blisters' (p. 3): definition and probable causes"}
+- id: fam.mould.porosity
+  process: [compression moulding]
+  mode: surface porosity / non-fill in compression mouldings
+  synonyms: [porosity, non-fill, pits, pin holes]
+  feature_type: [surface, edge]
+  mechanism: Air trapped by the charge pattern, low pressure or incomplete flow leaves small open pores or unfilled areas at the surface.
+  visual_descriptors: clusters of small pits or pinholes on the surface, often at edges or far from the charge
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [SMC and BMC panels, electrical enclosures]
+  source: {key: idi_bmc_smc, locator: "'Porosity' (p. 27) and 'Non-Fill' (p. 25)"}
+- id: fam.mould.pinch_off
+  process: [blow moulding]
+  mode: weak or thin pinch-off weld
+  synonyms: [poor pinch off weld, thin bottom weld, thin parting line, weak weld]
+  feature_type: [base, joint, edge]
+  mechanism: Parison temperature, mould alignment and pinch-off settings that are wrong leave too little material or too weak a bond where the mould pinches the parison closed.
+  visual_descriptors: thin, notched or open seam line across the base or along the parting line of a hollow part
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [bottles, containers, canisters]
+  source: {key: teknor_ebm, locator: "Page 1 Part Defects: 'Poor Pinch Off Weld', 'Thin Bottom Weld', 'Thin Parting Line'"}
+- id: fam.mould.uneven_wall
+  process: [blow moulding]
+  mode: uneven wall thickness
+  synonyms: [uneven wall thickness, thin wall, wall distribution error, neck under fill]
+  feature_type: [whole, surface]
+  mechanism: Off-centre die and mandrel, parison sag or a poor parison programme distribute material unevenly so some walls or corners are thin.
+  visual_descriptors: little or nothing visible from above; thin areas may look more translucent on natural-coloured parts
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "wall-thickness measurement at set positions around the part", measures: "wall thickness distribution", source: {key: teknor_ebm, locator: "Page 1 'Uneven Wall Thickness' row; checks include die/mandrel centring and wall thickness"}}
+  examples: [bottles, jerry cans, tanks]
+  source: {key: teknor_ebm, locator: "Page 1 Part Defects: 'Uneven Wall Thickness'"}
+- id: fam.mould.dip_pinhole
+  process: [dip moulding]
+  mode: pinholes in dipped film
+  synonyms: [pinholes, holes, thin spots, leakers]
+  feature_type: [surface, whole]
+  mechanism: Air bubbles on the former or in the compound leave thin spots in the deposited film that open into holes.
+  visual_descriptors: tiny holes or thin spots in the film, usually too small to see without stretching or backlighting
+  render_class: not_visual
+  detectability: not_visual
+  shape: spot
+  check_with: {method: "water-leak test of the dipped article", measures: "holes that allow water leakage", source: {key: astm_d5151, locator: "Scope 1.1-1.2 and 3.1: detection of holes that leak water"}}
+  examples: [gloves, balloons, finger cots, condoms]
+  source: {key: learnbin_latex_dipping, locator: "Defects section: 'Pinholes' formed by air bubbles attached to the former"}
+- id: fam.mould.insert_shift
+  process: [insert moulding]
+  mode: insert shift / misplaced insert
+  synonyms: [insert displacement, insert float, misaligned insert]
+  feature_type: [arrangement, protrusion]
+  mechanism: An unsecured insert is pushed out of place by high-pressure melt during injection.
+  visual_descriptors: metal insert, contact or pin off its nominal position, tilted, or partly covered by plastic
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  examples: [threaded-insert housings, overmoulded contacts, connectors]
+  source: {key: fictiv_insert, locator: "'Unsecured injection molding inserts may shift under high-pressure plastic injection'"}

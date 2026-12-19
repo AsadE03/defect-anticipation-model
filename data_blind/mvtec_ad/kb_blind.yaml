@@ -1,0 +1,1432 @@
+# Blind defect knowledge base (b.*), built from process knowledge and web sources only.
+
+# ---------------- bottle: glass melting, glass container forming, annealing, glass container handling
+- id: b.glass.stone
+  process: [glass melting]
+  mode: stone (solid inclusion)
+  synonyms: [inclusion, refractory stone, unmelted batch, stone in base]
+  feature_type: [base inside, finish, inside wall]
+  mechanism: "Unmelted batch, devitrification or refractory wear particles in the furnace and forehearth are carried into the gob and frozen into the wall or base."
+  visual_descriptors: "small opaque white, grey or dark particle inside the glass, often with a halo or small cracks around it"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: gts_glass, locator: "Section 1 'Inclusions': causes include contaminated cullet, clumped batch, devitrification and wear or dripping from furnace refractories"}
+
+- id: b.glass.seed_blister
+  process: [glass melting, glass container forming]
+  mode: seeds and blisters (gas bubbles)
+  synonyms: [seed, blister, bubble, blister on upper finish]
+  feature_type: [finish, rim, inside wall, base inside]
+  mechanism: "Gas from batch reactions not removed in refining (or air trapped during forming) stays as bubbles in the glass; seeds are under about 1 mm, blisters larger."
+  visual_descriptors: "small round or elongated bright bubbles in the glass, broken blisters show a sharp-edged pit"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: gts_glass, locator: "Section 2 'Bubbles': seeds under 1 mm, blisters over 1 mm; causes include insufficient refining, air entrapment, sulphate reboil"}
+
+- id: b.glass.cord
+  process: [glass melting]
+  mode: cord (glassy inhomogeneity)
+  synonyms: [ream, striae, knot]
+  feature_type: [inside wall, base inside, finish]
+  mechanism: "Poorly homogenised glass of a different composition is drawn into threads in the container wall, creating local stress."
+  visual_descriptors: "faint wavy thread or streak inside the glass, seen best with transmitted or polarised light"
+  render_class: photometric
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "polariscope examination of the container for stress around inhomogeneities", measures: "retardation / apparent temper number", source: {key: astm_c148, locator: "Scope: polariscopic methods for evaluating residual stress (annealing quality) of soda-lime glass containers (to be checked)"}}
+  source: {key: berlin_body, locator: "Defect 'Cord': thread of a different glass type visible within the glass mass"}
+
+- id: b.glass.chipped_finish
+  process: [glass container forming, glass container handling]
+  mode: chipped finish
+  synonyms: [chip on finish, finish chip, broken finish]
+  feature_type: [rim, finish]
+  mechanism: "A fragment breaks off the finish because of cold feeder glass, neck-ring or blowhead faults during forming, or impact during conveying."
+  visual_descriptors: "notch or shell-shaped bright fracture missing from the top or edge of the finish ring"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: berlin_finish, locator: "Item 16 'Chipped Finish': small glass fragment chipped off the finish, sometimes not fully detached"}
+
+- id: b.glass.unfilled_finish
+  process: [glass container forming]
+  mode: unfilled finish
+  synonyms: [short finish, incomplete finish, bad finish]
+  feature_type: [finish, rim]
+  mechanism: "The gob does not fill the neck ring (low settle blow, cold glass), leaving the thread and top surface incompletely formed."
+  visual_descriptors: "irregular, missing or flattened section of the top surface of the finish ring"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: berlin_finish, locator: "Item 9 'Unfilled Finish': thread profile incompletely formed and glass missing from the top surface"}
+
+- id: b.glass.overpress
+  process: [glass container forming]
+  mode: overpress
+  synonyms: [over press, glass fin inside finish, lip]
+  feature_type: [rim, finish, bore]
+  mechanism: "Excess glass is forced up between the plunger/thimble and neck ring and projects from the inside edge of the finish."
+  visual_descriptors: "thin raised glass lip or fin on the inner edge of the rim"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: berlin_finish, locator: "Item 12 'Overpress': excess glass projecting upward from the inside edge of the finish, critical for all finish types"}
+
+- id: b.glass.finish_check
+  process: [glass container forming, annealing, glass container handling]
+  mode: check on the finish
+  synonyms: [finish check, crizzled finish, checks under finish]
+  feature_type: [finish, rim]
+  mechanism: "Thermal shock or contact with cold or misaligned tooling (or a knock while hot) starts small surface cracks in the finish."
+  visual_descriptors: "short bright crack or fine crazed lines on the finish surface that flash under the ring light"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: berlin_finish, locator: "Item 17 'Checks on the Finish' (crack visible when light reflects off it) and item 13 'Crizzled Finish'"}
+
+- id: b.glass.split_finish
+  process: [glass container forming, annealing]
+  mode: split finish
+  synonyms: [split, vertical crack in finish]
+  feature_type: [finish, rim]
+  mechanism: "A crack starts at the top of the finish and runs down through the wall, from forming stress or thermal shock."
+  visual_descriptors: "thin radial line across the finish ring, often faint because it does not reflect light"
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "finish check detector with rotating container and angled reflected light", measures: "presence of crack reflections around the finish", source: {key: berlin_finish, locator: "Item 15 'Split Finish' hard to detect as it does not reflect light; item 17 checks seen when the bottle is turned and light reflects"}}
+  source: {key: berlin_finish, locator: "Item 15 'Split Finish': small vertical crack from the top of the finish running down"}
+
+- id: b.glass.choked_bore
+  process: [glass container forming]
+  mode: choked neck (narrow bore)
+  synonyms: [choked neck, choke, tight bore, lump inside neck]
+  feature_type: [bore, finish]
+  mechanism: "Uneven or too-hot glass, a pointed gob or mistimed counterblow leaves excess glass inside the neck, reducing the bore."
+  visual_descriptors: "bore opening smaller or irregular compared with normal, glass bulge visible inside the mouth"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: width
+  source: {key: gts_glass, locator: "Section 7 'Choked neck': excess glass partly or fully blocks the bore; causes listed"}
+
+- id: b.glass.bird_swing
+  process: [glass container forming]
+  mode: bird swing
+  synonyms: [birdswing, bird cage, glass thread inside]
+  feature_type: [inside wall, base inside, bore]
+  mechanism: "A soft parison collapses or is pinched (too much cooling wind before final blow, low counterblow) and a glass strand is blown across the cavity."
+  visual_descriptors: "thin glass thread spanning the inside of the bottle, seen across the dark base through the mouth"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: gts_glass, locator: "Section 4 'Bird swing': thin strand across the inside; causes include too much cooling wind and insufficient counterblow"}
+
+- id: b.glass.out_of_round_finish
+  process: [glass container forming]
+  mode: out-of-round or offset finish
+  synonyms: [oval finish, offset finish, bent finish]
+  feature_type: [finish, rim, bore]
+  mechanism: "Neck ring wear, mismatch of mould halves or sagging of hot ware distorts or shifts the finish relative to the body axis."
+  visual_descriptors: "rim ring not circular or not concentric with the bore and base seen from above"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: berlin_finish, locator: "Item 20 'Out of Round Finish', item 11 'Offset Finish' (offset 0.3 mm or more), item 7 'Bent Finish'"}
+
+- id: b.glass.dirty_finish
+  process: [glass container forming]
+  mode: dirty finish or neck (swab marks)
+  synonyms: [dirty neck, swab dope, carbon marks]
+  feature_type: [finish, inside wall]
+  mechanism: "Mould lubricant (swabbing) or carbon residue is transferred onto the hot glass in the neck ring and blank."
+  visual_descriptors: "black grainy spots or smudges on the finish or neck"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: berlin_neck, locator: "'Dirty Neck': black spots with a grainy appearance"}
+
+- id: b.glass.base_spike
+  process: [glass container forming]
+  mode: spike or deformed bottom inside
+  synonyms: [spike, sunken punt, deformed bottom]
+  feature_type: [base inside]
+  mechanism: "Glass is drawn up or the base sags while forming, leaving a projection or deformation on the inside of the bottom."
+  visual_descriptors: "bright projection or uneven reflection on the base seen through the mouth"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: berlin_bottom, locator: "Bottom defects 'Spike' (projection of glass upward from the bottom inside) and 'Deformed Bottom' (to be checked)"}
+
+- id: b.glass.residual_stress
+  process: [annealing]
+  mode: poor annealing (residual stress)
+  synonyms: [strain, improper anneal, temper]
+  feature_type: [whole part, base inside, finish]
+  mechanism: "Too fast or uneven cooling in the lehr leaves permanent stress that lowers resistance to thermal and mechanical shock."
+  visual_descriptors: "nothing visible in normal light"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "polariscope or polarimeter examination", measures: "apparent / real temper number (retardation)", source: {key: astm_c148, locator: "Methods A (polariscope) and B (polarimeter) for evaluating the quality of annealing (to be checked)"}}
+  source: {key: astm_c148, locator: "Significance: test methods provided for evaluating the quality of annealing of glass containers (to be checked)"}
+
+- id: b.glass.handling_impact
+  process: [glass container handling]
+  mode: impact damage and scuffing from conveying
+  synonyms: [impact cone, butterfly wing chip, scuff, bruise]
+  feature_type: [rim, finish]
+  mechanism: "Bottle-to-bottle and bottle-to-guide contact on conveyors and in line pressure abrades the surface or knocks chips and cones into it."
+  visual_descriptors: "grey abraded band or small crescent and cone-shaped fractures on the rim edge"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: uspto_4371387, locator: "Background: contact between containers and with conveyor surfaces during handling abrades and checks the ware (to be checked)"}
+
+# ---------------- cable: conductor stranding, insulation extrusion, core laying-up, cable handling
+- id: b.cable.birdcaging
+  process: [conductor stranding, cable handling]
+  mode: birdcaging (strands out of lay)
+  synonyms: [birdcage, loose strands, splayed conductor]
+  feature_type: [conductor]
+  mechanism: "Uneven wire tension in the buncher or compression and untwisting at the cut end lets wires spring out of their lay."
+  visual_descriptors: "conductor wires spread apart or protruding beyond the round bundle in the cross-section"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: wirenet_birdcage, locator: "Book of wire and cable terms, 'Birdcage': strands separate from normal lay; often poor stranding technique or improper tensions (to be checked)"}
+
+- id: b.cable.missing_strands
+  process: [conductor stranding]
+  mode: broken or missing strands
+  synonyms: [short strand, strand break, popped strand]
+  feature_type: [conductor]
+  mechanism: "A wire breaks or runs out during bunching and the conductor continues with fewer wires, reducing the cross-section."
+  visual_descriptors: "fewer wire ends or a gap in the bundle of copper wire ends"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: cern_strands, locator: "Cable instability report: popping strands traced to excess lubricant; checks of incoming spools and residual strand lengths (to be checked)"}
+
+- id: b.cable.eccentric_insulation
+  process: [insulation extrusion]
+  mode: eccentric insulation or sheath
+  synonyms: [eccentricity, off-centre insulation, thin spot]
+  feature_type: [core insulation, outer sheath, conductor]
+  mechanism: "Crosshead tip and die not centred or conductor wandering in the die gives a wall that is thick on one side and thin on the other."
+  visual_descriptors: "conductor not centred in its insulation ring; wall visibly thinner on one side"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: width
+  source: {key: uspto_5094600, locator: "Background: an eccentric sleeve is of insufficient thickness in certain areas so the cable lacks the desired insulation characteristics (to be checked)"}
+
+- id: b.cable.thin_wall
+  process: [insulation extrusion]
+  mode: insulation or sheath below minimum thickness
+  synonyms: [undersize wall, thin insulation, thin sheath]
+  feature_type: [core insulation, outer sheath]
+  mechanism: "Low extruder output, high line speed or excessive draw-down gives a wall thinner than specified."
+  visual_descriptors: "narrow insulation or sheath ring in the end-on cross-section"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: width
+  source: {key: iec60227_1, locator: "Clause 6.2.3 'Thickness' of insulation (to be checked)"}
+
+- id: b.cable.voids
+  process: [insulation extrusion]
+  mode: voids and porosity in insulation
+  synonyms: [porosity, bubbles, cavities, microvoids]
+  feature_type: [core insulation, outer sheath]
+  mechanism: "Moisture or volatiles in the PVC compound, or entrapped air, form gas cavities in the extruded wall."
+  visual_descriptors: "small round holes or a spongy area in the cut face of the insulation or sheath"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: pttgc_wire, locator: "Troubleshooting sheet: cavities from moisture in the raw material; pre-dry and use hopper dryer (to be checked)"}
+
+- id: b.cable.lumps_scorch
+  process: [insulation extrusion]
+  mode: lumps, scorch and contamination
+  synonyms: [scorch particles, gels, foreign particles, burnt compound]
+  feature_type: [core insulation, outer sheath]
+  mechanism: "Degraded (scorched) compound from dead spots in the extruder, unmelted resin or foreign matter is carried into the wall."
+  visual_descriptors: "dark brown or black particles or a bump in the insulation cross-section"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: lyb_lumps, locator: "Technical tip: likely causes of lumps are insufficient melting, scorch and contamination; jagged lumps usually scorch (to be checked)"}
+
+- id: b.cable.pinhole
+  process: [insulation extrusion]
+  mode: pinhole or insulation fault
+  synonyms: [spark fault, insulation breakdown point, pinhole]
+  feature_type: [core insulation, outer sheath]
+  mechanism: "Contamination, voids or thin spots leave a point where the insulation does not withstand voltage, usually away from the cut end."
+  visual_descriptors: "not seen in the end-on cross-section"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "on-line spark test", measures: "insulation faults (sparks) per length at test voltage", source: {key: iec62230, locator: "Scope: spark-test method intended for detection of defects in insulation or sheathing layers (to be checked)"}}
+  source: {key: iec62230, locator: "Scope of the spark-test method for detecting defects in the insulation or sheath (to be checked)"}
+
+- id: b.cable.wrong_colour_order
+  process: [core laying-up]
+  mode: wrong core colour sequence
+  synonyms: [cores swapped, wrong colour order, core identification error]
+  feature_type: [core arrangement, core insulation]
+  mechanism: "Bobbins of insulated cores loaded in the wrong positions of the laying-up machine place the colours in the wrong order."
+  visual_descriptors: "core colours around the cross-section in a different order from the specified sequence"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  source: {key: iec60227_1, locator: "Clause 5.2 'Core identification by colours' (to be checked)"}
+
+- id: b.cable.wrong_core_colour
+  process: [insulation extrusion]
+  mode: wrong or uneven core insulation colour
+  synonyms: [colour error, off-shade core, colour streak]
+  feature_type: [core insulation]
+  mechanism: "Wrong masterbatch, poor colour dispersion or a colour change not purged from the extruder gives the wrong or streaky colour."
+  visual_descriptors: "core ring of an unexpected colour or with a two-tone streak"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: iec60227_1, locator: "Clause 5.2 'Core identification by colours' (to be checked)"}
+
+- id: b.cable.cut_end_deformation
+  process: [cable handling]
+  mode: crushed or deformed cut end
+  synonyms: [squashed end, oval cut, ragged cut, torn sheath]
+  feature_type: [outer sheath, core insulation, conductor, core arrangement]
+  mechanism: "A blunt or badly set cutting blade squeezes the cable before severing it, flattening the cross-section and tearing the sheath."
+  visual_descriptors: "oval or flattened cross-section, smeared insulation, ragged sheath edge"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: uspto_9906004, locator: "Background: too shallow an incision leaves the sheath torn; too deep damages the conductor (to be checked)"}
+
+- id: b.cable.conductor_damage_cut
+  process: [cable handling]
+  mode: nicked or smeared conductor at cut
+  synonyms: [nicked strands, cut strands, smeared copper]
+  feature_type: [conductor]
+  mechanism: "Cutting or stripping blades nick or shear strands, reducing the effective cross-section."
+  visual_descriptors: "strands cut short, flattened or smeared together at the end face"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: uspto_9906004, locator: "Background: recesses in strands lead to strand breakage during crimping or later, reducing cross-section (to be checked)"}
+
+# ---------------- capsule: capsule shell manufacture, capsule joining, capsule printing, capsule filling
+- id: b.capsule.pinhole
+  process: [capsule shell manufacture]
+  mode: pinhole in shell
+  synonyms: [hole, perforation, pin hole]
+  feature_type: [capsule cap, capsule body]
+  mechanism: "Air bubbles or dirt in the gelatin film on the dipping pin leave a hole after drying."
+  visual_descriptors: "tiny round hole or dark point in the shell wall"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: pharmaguideline_forum, locator: "Manufacturing-stage defect 2: cracks, breaks, pinholes or splits that lose integrity (major)"}
+
+- id: b.capsule.crack_split
+  process: [capsule shell manufacture, capsule joining, capsule filling]
+  mode: cracked or split shell
+  synonyms: [split, crack, broken capsule]
+  feature_type: [capsule cap, capsule body, joint]
+  mechanism: "Brittle (over-dried) shells or misaligned cap and body bushings crack or split the shell on joining and closing."
+  visual_descriptors: "line crack or open split in the cap or body, often near the cut edge"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: tabletscapsules_kumar, locator: "Defect 5 'Telescoping' (body splits) and defect 7 'Brittleness' from low moisture"}
+
+- id: b.capsule.dent
+  process: [capsule filling, capsule joining]
+  mode: dented capsule
+  synonyms: [dent, pressed-in shell, deformed capsule]
+  feature_type: [capsule cap, capsule body]
+  mechanism: "Excess closing pressure from incorrect machine setting or overfilling pushes in the shell wall."
+  visual_descriptors: "local depression with a distorted highlight on the glossy shell"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: tabletscapsules_kumar, locator: "Defect 4 'Dented capsules': excessive pressure from machine setup or overfilling"}
+
+- id: b.capsule.telescoped
+  process: [capsule filling, capsule joining]
+  mode: telescoped capsule
+  synonyms: [telescoping, body punched through cap, double cap]
+  feature_type: [joint, capsule cap, capsule body]
+  mechanism: "Cap and body misaligned in the closing bushings so the body is driven into or through the cap wall."
+  visual_descriptors: "capsule shorter than normal with crumpled or overlapping shell at the joint"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: length
+  source: {key: tabletscapsules_kumar, locator: "Defect 5 'Telescoping': cap and body misalign, body splits and partly covers the cap"}
+
+- id: b.capsule.popped_unlocked
+  process: [capsule filling]
+  mode: popped or not fully locked capsule
+  synonyms: [popping, loose cap, open capsule, long capsule]
+  feature_type: [joint]
+  mechanism: "Excessive locking pressure or overfilling makes the capsule open or elongate after closing."
+  visual_descriptors: "capsule longer than normal with a visible gap at the cap-body joint"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: length
+  source: {key: tabletscapsules_kumar, locator: "Defect 6 'Popping': capsules open or elongate after filling"}
+
+- id: b.capsule.thin_area
+  process: [capsule shell manufacture]
+  mode: thin area or bubble in shell
+  synonyms: [thin spot, bubble, weak spot]
+  feature_type: [capsule cap, capsule body]
+  mechanism: "Uneven gelatin pick-up or flow on the dipping pin leaves thin or bubbly areas in the film."
+  visual_descriptors: "lighter, more translucent patch or small bubble in the shell"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: pharmaguideline_forum, locator: "Manufacturing-stage defect 7: pits, dents, thin areas, specks, spots or blemishes (minor)"}
+
+- id: b.capsule.specks
+  process: [capsule shell manufacture]
+  mode: specks and embedded particles
+  synonyms: [black spot, foreign particle, inclusion]
+  feature_type: [capsule cap, capsule body]
+  mechanism: "Dirt or degraded gelatin in the dip pan is embedded in the film."
+  visual_descriptors: "dark or contrasting dot in or on the shell"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: pharmaguideline_forum, locator: "Manufacturing-stage defect 4: surface spots and embedded particles (major)"}
+
+- id: b.capsule.colour_variation
+  process: [capsule shell manufacture]
+  mode: colour variation
+  synonyms: [off-colour, uneven colour, opacity variation]
+  feature_type: [capsule cap, capsule body]
+  mechanism: "Poor dye dispersion or batch-to-batch colour differences in the gelatin solution."
+  visual_descriptors: "cap or body lighter, darker or patchier than standard"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: pharmaguideline_forum, locator: "Manufacturing-stage defect 3: colour variation and uneven appearance (major); defect 10 opacity (minor)"}
+
+- id: b.capsule.print_smear
+  process: [capsule printing]
+  mode: smeared or blurred print
+  synonyms: [smudged print, ink smear, double print]
+  feature_type: [printed text]
+  mechanism: "Wet or excess ink, roll pressure or capsule spinning against the print roll smears the text before it dries."
+  visual_descriptors: "blurred, doubled or smudged characters, ink outside the text area"
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  source: {key: pharmaguideline_aql, locator: "Section 5.10 classification of defects: wrong printing listed as critical for capsules (to be checked)"}
+
+- id: b.capsule.print_missing
+  process: [capsule printing]
+  mode: missing, incomplete or misplaced print
+  synonyms: [no print, partial print, off-register print]
+  feature_type: [printed text]
+  mechanism: "Capsule missing from the printer pocket, dry ink roll or misregistration leaves no, partial or shifted print."
+  visual_descriptors: "text absent, broken or shifted off the cap or body"
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  source: {key: pharmaguideline_aql, locator: "Section 5.10 classification of defects: printing defects in capsule inspection (to be checked)"}
+
+- id: b.capsule.misshapen
+  process: [capsule shell manufacture, capsule filling]
+  mode: misshapen or lumpy capsule
+  synonyms: [deformed shell, out of shape, lumpy capsule]
+  feature_type: [capsule cap, capsule body]
+  mechanism: "Poor storage or transport of empty shells (heat, humidity changes) deforms them before filling."
+  visual_descriptors: "irregular outline, oval or wavy shell"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: tabletscapsules_kumar, locator: "Defect 1 'Lumpy or misshaped capsules': poor transport or storage; keep 15-30 C, 40-65 % RH"}
+
+- id: b.capsule.brittleness
+  process: [capsule shell manufacture]
+  mode: brittle shells (low moisture)
+  synonyms: [brittleness, over-dried shell]
+  feature_type: [capsule shell]
+  mechanism: "Over-drying or dry storage lowers shell moisture so shells crack under handling and filling forces."
+  visual_descriptors: "no visible sign until the shell cracks"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "shell moisture content (loss on drying)", measures: "moisture content against about 12.5 % reference", source: {key: tabletscapsules_kumar, locator: "Defect 7 'Brittleness': low moisture, threshold about 12.5 %"}}
+  source: {key: tabletscapsules_kumar, locator: "Defect 7 'Brittleness': caused by low moisture, typically poor storage"}
+
+- id: b.capsule.fill_weight
+  process: [capsule filling]
+  mode: fill weight variation or empty capsule
+  synonyms: [underfill, overfill, empty capsule, weight variation]
+  feature_type: [capsule body]
+  mechanism: "Dosator or tamping settings, powder flow or a missed dose give wrong or no fill."
+  visual_descriptors: "not visible on an opaque closed capsule"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "individual capsule weighing / uniformity of dosage units", measures: "net fill weight of 10 capsules, acceptance value", source: {key: usp905, locator: "Weight variation procedure for hard capsules: weigh 10 capsules individually, remove contents (to be checked)"}}
+  source: {key: pharmaguideline_forum, locator: "Production-stage defect 11: empty capsules (major)"}
+
+# ---------------- hazelnut: growing, harvesting, husking, drying, storage of nuts, handling of nuts
+- id: b.hazel.split_shell
+  process: [growing, drying, handling of nuts]
+  mode: split or cracked shell
+  synonyms: [split shell, cracked shell, open shell]
+  feature_type: [shell, tip]
+  mechanism: "Kernel growth, fast drying or impacts in conveyors and dryers open a crack in the shell."
+  visual_descriptors: "dark line or open gap running across the shell"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: usda_filberts, locator: "Sec. 51.2002 'Split': crack open and conspicuous for more than one-fourth of the circumference (to be checked)"}
+
+- id: b.hazel.broken_shell
+  process: [husking, handling of nuts]
+  mode: broken shell
+  synonyms: [broken nut, shell fragment missing, chipped shell]
+  feature_type: [shell, tip]
+  mechanism: "Mechanical husking and drops in conveyors and sorters break pieces out of the shell."
+  visual_descriptors: "missing piece of shell with exposed kernel or inner surface"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: usda_filberts, locator: "U.S. No. 1: well formed, clean and bright, free from blanks and broken or split shells (to be checked)"}
+
+- id: b.hazel.stain
+  process: [harvesting, drying]
+  mode: shell stain or discolouration
+  synonyms: [stained shell, dark stain, discoloured shell]
+  feature_type: [shell]
+  mechanism: "Contact with wet ground, husk tannins or slow drying darkens patches of the shell."
+  visual_descriptors: "dark brown or black blotch differing from the normal shell colour"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: usda_filberts, locator: "Sec. 51.2003 'Damage': stains which are dark and materially affect the appearance of the shell (to be checked)"}
+
+- id: b.hazel.adhering_dirt
+  process: [harvesting, husking]
+  mode: adhering dirt or husk remnants
+  synonyms: [dirty shell, husk adhering, soil on shell]
+  feature_type: [shell, base scar]
+  mechanism: "Nuts picked from the ground carry soil, and incomplete husking leaves husk fragments stuck to the shell."
+  visual_descriptors: "matt brown or grey patches or fibrous husk pieces on the shell, often near the base scar"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: usda_filberts, locator: "Sec. 51.2000 'Clean and bright': practically free from adhering dirt and other foreign material (to be checked)"}
+
+- id: b.hazel.misshapen
+  process: [growing]
+  mode: misshapen nut
+  synonyms: [malformed, deformed shell, not well formed]
+  feature_type: [shell, whole part]
+  mechanism: "Growing conditions or pollination problems produce an irregular shell shape."
+  visual_descriptors: "outline flattened, twisted or with bulges compared with normal nuts"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: usda_filberts, locator: "Definition 'Well formed': the filbert shell is not materially misshapen (to be checked)"}
+
+- id: b.hazel.mould
+  process: [drying, storage of nuts]
+  mode: mould on shell
+  synonyms: [mold, fungal growth, mouldy nut]
+  feature_type: [shell, base scar, tip]
+  mechanism: "Slow or poor drying and damp storage let fungi grow on and through the shell."
+  visual_descriptors: "white, grey-green or black fuzzy or powdery patch on the shell"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: toxins_casu2026, locator: "Abstract and Discussion: drying is the decisive factor; bad drying gives markedly higher fungal loads"}
+
+- id: b.hazel.insect_hole
+  process: [growing]
+  mode: insect damage (holes in shell)
+  synonyms: [weevil hole, exit hole, insect injury]
+  feature_type: [shell, base scar]
+  mechanism: "Weevil feeding and oviposition punctures and larval exit holes pierce the shell in the orchard."
+  visual_descriptors: "small round hole or puncture mark in the shell"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: agronomy_weevil2022, locator: "Abstract: adult and larval feeding and oviposition punctures; larvae found mostly at the basal scar (to be checked)"}
+
+- id: b.hazel.blank
+  process: [growing]
+  mode: blank (no kernel)
+  synonyms: [empty nut, blank nut]
+  feature_type: [kernel, shell]
+  mechanism: "Failed fertilisation or embryo abortion leaves the shell empty or with a shrivelled kernel."
+  visual_descriptors: "no external sign on the shell"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "crack-out kernel examination of a sample (or X-ray sorting)", measures: "percent blanks and internal defects", source: {key: usda_filberts, locator: "Each filbert examined for shell defects before being cracked for kernel examination (to be checked)"}}
+  source: {key: usda_filberts, locator: "U.S. No. 1 tolerances: blanks limited to half the 10 % tolerance (to be checked)"}
+
+- id: b.hazel.aflatoxin
+  process: [drying, storage of nuts]
+  mode: aflatoxin contamination
+  synonyms: [mycotoxin, Aspergillus contamination]
+  feature_type: [kernel]
+  mechanism: "Slow drying and warm storage let Aspergillus section Flavi grow and produce aflatoxin inside the nut."
+  visual_descriptors: "usually no visible sign on the shell"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "laboratory aflatoxin analysis of sampled lots", measures: "AFB1 and total aflatoxins in ug/kg", source: {key: toxins_casu2026, locator: "Section 2.4 aflatoxin results: market lots with AFB1 above 450 ug/kg"}}
+  source: {key: toxins_casu2026, locator: "Section 2.4 and Discussion: badly dried in-shell lots stored at room temperature were heavily contaminated"}
+
+- id: b.hazel.kernel_rancid_decay
+  process: [storage of nuts]
+  mode: rancid, decayed or mouldy kernel
+  synonyms: [rancidity, decay, internal mould]
+  feature_type: [kernel]
+  mechanism: "Long or warm storage oxidises the kernel oil and damp storage lets internal decay develop."
+  visual_descriptors: "not visible through an intact shell"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "crack-out kernel inspection and odour/taste assessment", measures: "percent kernels with mould, rancidity, decay or insect injury", source: {key: cfr_982_101, locator: "Kernel tolerances for mold, rancidity, decay or insect injury (to be checked)"}}
+  source: {key: cfr_982_101, locator: "Grade requirements listing mold, rancidity, decay and insect injury of kernels (to be checked)"}
+
+# ---------------- metal_nut: blanking, bending, nut forming, plating, bulk handling, vibratory bowl feeding
+- id: b.mnut.burr
+  process: [blanking]
+  mode: burr on blanked edge
+  synonyms: [burr, sharp edge, rollover, die burr]
+  feature_type: [edge, prong]
+  mechanism: "Worn punch or die edges and wrong clearance leave a raised burr and large rollover along the sheared edge."
+  visual_descriptors: "thin bright ridge or ragged lip along the outer edge or prong tips"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: thefabricator_edge, locator: "Sheared edge quality: loose clearance gives large rollover and burr; burr height and burnish increase with tool wear (to be checked)"}
+
+- id: b.mnut.bend_crack
+  process: [bending]
+  mode: crack at bend
+  synonyms: [bend crack, outer fibre crack, orange peel at bend]
+  feature_type: [prong, bend]
+  mechanism: "Bending with too small a radius, parallel to the rolling direction or with the burr on the outside cracks the outer surface."
+  visual_descriptors: "fine dark line across the root of a prong"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: thefabricator_grain, locator: "Grain direction: outside radius more prone to cracking when bending parallel to grain; smaller radius worsens it (to be checked)"}
+
+- id: b.mnut.prong_angle
+  process: [bending]
+  mode: prong bend angle out of tolerance
+  synonyms: [springback, wrong bend angle, splayed prong]
+  feature_type: [prong]
+  mechanism: "Springback variation, sheet thickness or die wear changes the final prong angle."
+  visual_descriptors: "prongs look longer or shorter in top view, or unequal around the nut"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: angle
+  source: {key: xometry_angle, locator: "How to avoid an out-of-spec angle bend in sheet metal: springback and tooling causes (to be checked)"}
+
+- id: b.mnut.bent_missing_prong
+  process: [bending, bulk handling]
+  mode: bent, broken or missing prong
+  synonyms: [deformed prong, broken prong, missing tab]
+  feature_type: [prong]
+  mechanism: "Misfeed in the progressive die or impacts and tangling in bulk handling deform or break off a prong."
+  visual_descriptors: "one prong missing, shorter or pointing in a different direction from the others"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: automate_fastener, locator: "Bulk process steps such as heat treating and forming can lead to damage and dimensional changes; inspect while rotating the part (to be checked)"}
+
+- id: b.mnut.torn_thread
+  process: [nut forming]
+  mode: torn or incomplete thread in bore
+  synonyms: [torn threads, chipped thread, built-up edge]
+  feature_type: [bore, thread]
+  mechanism: "A worn tap, poor lubrication or chips trapped in the hole tear the thread flanks."
+  visual_descriptors: "rough, irregular thread edges or bright tears inside the bore"
+  render_class: local_surface
+  detectability: other_imaging
+  shape: area
+  check_with: {method: "GO / NO-GO thread plug gauge", measures: "thread acceptance in the bore", source: {key: xometry_threads, locator: "Four causes of non-conforming threads: tearing from dull or misaligned taps; GO gauge passing oversize (to be checked)"}}
+  source: {key: sandvik_tapping, locator: "Troubleshooting tapping, 'Chipping' and 'Built-up edge (BUE)': worn tap, missing lubricant, trapped chips"}
+
+- id: b.mnut.thread_size
+  process: [nut forming]
+  mode: oversize or undersize thread
+  synonyms: [thread out of tolerance, loose thread, tight thread]
+  feature_type: [bore, thread]
+  mechanism: "Wrong tap tolerance, tap wear, wrong hole size or axial feed error makes the thread too large or too small."
+  visual_descriptors: "not measurable from a top-view image"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "GO / NO-GO thread plug gauge", measures: "thread size against tolerance class", source: {key: xometry_threads, locator: "Oversized threads passing GO gauge; undersized threads from worn taps or small holes (to be checked)"}}
+  source: {key: sandvik_tapping, locator: "Troubleshooting tapping, 'Oversized thread' and 'Undersized thread' causes"}
+
+- id: b.mnut.plating_bare
+  process: [plating]
+  mode: unplated area (bare spot)
+  synonyms: [bare spot, skip plating, void, poor coverage]
+  feature_type: [nut face, prong, edge, bore]
+  mechanism: "Poor cleaning, parts nesting together in the barrel or gas pockets prevent deposition on part of the surface."
+  visual_descriptors: "dull grey or rusty patch with different reflectance from the bright plated surface"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: astm_b633, locator: "Workmanship: coating free of visible defects such as blisters, pits, roughness, nodules, burning, cracks or unplated areas (to be checked)"}
+
+- id: b.mnut.plating_burn_spots
+  process: [plating]
+  mode: burnt plating and dark spots
+  synonyms: [burning, barrel print-out, black spots, high-current-density burn]
+  feature_type: [nut face, prong, edge]
+  mechanism: "Excess current density, iron contamination and parts touching anodes through barrel holes give burnt or dark spotted deposit."
+  visual_descriptors: "dark, rough or powdery spots and patches, sometimes in the barrel hole pattern"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: pfonline_arcing, locator: "Arcing in a barrel: iron codeposits at high current density when parts align with anodes through perforations (to be checked)"}
+
+- id: b.mnut.plating_blister_rough
+  process: [plating]
+  mode: blisters, roughness or nodules in plating
+  synonyms: [blistering, rough plating, nodules, peeling]
+  feature_type: [nut face, prong]
+  mechanism: "Poor surface preparation or particles in the bath give blisters, nodules and rough deposit."
+  visual_descriptors: "small raised bubbles, grainy rough patches or flaking coating"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: astm_b633, locator: "Workmanship: blisters, pits, roughness, nodules named as visible coating defects (to be checked)"}
+
+- id: b.mnut.hydrogen_embrittlement
+  process: [plating]
+  mode: hydrogen embrittlement
+  synonyms: [delayed fracture, HE]
+  feature_type: [prong, bore, whole part]
+  mechanism: "Hydrogen absorbed during pickling and electroplating makes hardened areas crack under load later."
+  visual_descriptors: "no visible sign before failure"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "post-plate baking control and sustained-load embrittlement test as specified by the purchaser", measures: "fracture under sustained load", source: {key: astm_b633, locator: "Note on internal hydrogen embrittlement from pretreatment and plating (to be checked)"}}
+  source: {key: astm_b633, locator: "Hydrogen embrittlement note: pretreatment and plating can introduce hydrogen (to be checked)"}
+
+- id: b.mnut.handling_damage
+  process: [bulk handling, vibratory bowl feeding]
+  mode: nicks, scratches and coating wear from handling
+  synonyms: [handling damage, scuffing, nicks, coating wear]
+  feature_type: [nut face, edge, prong]
+  mechanism: "Parts tumbling against each other in bins and vibrating in the bowl scratch, nick and wear the plating."
+  visual_descriptors: "bright scratch lines, small dents on edges, worn dull areas of plating"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: assemblymag_coated, locator: "Avoid vibratory bowls for coated fasteners since parts rub against each other and damage the coating (to be checked)"}
+
+# ---------------- pill: granulation, tablet compression, tablet handling
+- id: b.pill.capping
+  process: [tablet compression]
+  mode: capping
+  synonyms: [cap separation, crown separation]
+  feature_type: [tablet face, tablet edge, embossing]
+  mechanism: "Air entrapped in the granules and elastic recovery on ejection separate the top or bottom crown from the tablet."
+  visual_descriptors: "top crown missing or partly lifted, with a rough fracture surface replacing the face"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: rana_jddt, locator: "Capping: partial or complete separation of top or bottom of tablet due to air entrapment (to be checked)"}
+
+- id: b.pill.lamination
+  process: [tablet compression]
+  mode: lamination
+  synonyms: [layering, splitting into layers]
+  feature_type: [tablet edge]
+  mechanism: "Entrapped air released on ejection or too high compression pressure splits the tablet into horizontal layers."
+  visual_descriptors: "horizontal split lines on the tablet band, mostly not visible from above"
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "friability tumbling test and side-view inspection", measures: "weight loss and presence of cracked, cleaved or broken tablets", source: {key: usp1216, locator: "Cracked, cleaved or broken tablets after tumbling fail the test"}}
+  source: {key: rana_jddt, locator: "Lamination: separation into two or more horizontal layers; remedies reduce turret speed and pressure (to be checked)"}
+
+- id: b.pill.chipping
+  process: [tablet compression, tablet handling]
+  mode: chipping of edges
+  synonyms: [chipped edge, edge break]
+  feature_type: [tablet edge]
+  mechanism: "Dry granules or worn die bores break the tablet edges at ejection, and impacts in dedusting and conveying chip them further."
+  visual_descriptors: "small bites missing from the round edge of the tablet"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: usp1216, locator: "Friability test determines resistance to chipping and surface abrasion; tablets meet handling stresses"}
+
+- id: b.pill.sticking
+  process: [tablet compression]
+  mode: sticking
+  synonyms: [filming, punch face sticking]
+  feature_type: [tablet face]
+  mechanism: "Excess moisture, low lubricant or low compaction force make granules adhere to the punch face, leaving the tablet surface rough."
+  visual_descriptors: "dull, rough or pitted patch on the normally smooth face"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: pharmtech_picking, locator: "Definitions and causes: moisture, insufficient compression force, low lubricant, punch surface damage"}
+
+- id: b.pill.picking
+  process: [tablet compression]
+  mode: picking of embossing
+  synonyms: [picking, logo picking, embossing fill]
+  feature_type: [embossing]
+  mechanism: "Material sticks inside the embossed characters of the punch (closed islands such as 0, 4, 6, 8, A, B) and is pulled out of the tablet."
+  visual_descriptors: "embossed characters with missing or torn centres, blurred or incomplete logo"
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  source: {key: pharmtech_picking, locator: "Picking: material adheres to embossed features; pre-picking and tapering of islands reduce it"}
+
+- id: b.pill.mottling
+  process: [granulation]
+  mode: mottling or uneven speckle distribution
+  synonyms: [mottling, colour non-uniformity, clustered speckles]
+  feature_type: [tablet face]
+  mechanism: "Poor mixing of the coloured particles or migration of dye during drying gives uneven colour or speckle distribution."
+  visual_descriptors: "speckles clustered, missing in areas, or light and dark patches on the face"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: rana_jddt, locator: "Mottling: unequal colour distribution; coloured drug or poor mixing of granules (to be checked)"}
+
+- id: b.pill.black_spots
+  process: [tablet compression, granulation]
+  mode: black spots and foreign specks
+  synonyms: [black specks, grease spots, contamination]
+  feature_type: [tablet face, tablet edge]
+  mechanism: "Punch lubricant, scorched material from worn tooling or grease from mixers and granulators gets into the tablet."
+  visual_descriptors: "dark grey or black dots unlike the intended coloured speckles"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: pharmtech_spots, locator: "Causes: over-lubricated upper punches, worn dust cups and bores, grease from mixers or granulators"}
+
+- id: b.pill.cracking
+  process: [tablet compression]
+  mode: cracking
+  synonyms: [crack, fissure]
+  feature_type: [tablet face]
+  mechanism: "Rapid expansion after compression, especially with deep concave punches, opens cracks in the face."
+  visual_descriptors: "fine dark crack line across the tablet face"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: rana_jddt, locator: "Cracking: rapid expansion of tablets when deep concave punches are used (to be checked)"}
+
+- id: b.pill.weight_variation
+  process: [tablet compression, granulation]
+  mode: weight variation
+  synonyms: [variable weight, content variation]
+  feature_type: [whole part]
+  mechanism: "Poor granule flow, wide size distribution or uneven die filling changes the mass of each tablet."
+  visual_descriptors: "not visible in a single top-view image"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "uniformity of dosage units by weight variation", measures: "individual tablet weights and acceptance value", source: {key: usp905, locator: "Weight variation procedure and acceptance value L1 15.0 (to be checked)"}}
+  source: {key: rana_jddt, locator: "Defect list includes variable weight (to be checked)"}
+
+- id: b.pill.soft_friable
+  process: [tablet compression, tablet handling]
+  mode: low hardness / high friability
+  synonyms: [soft tablets, friable tablets, erosion]
+  feature_type: [whole part, tablet edge]
+  mechanism: "Low compression force or poor binding lets tablets abrade and lose mass in dedusting and conveying."
+  visual_descriptors: "dusty, rounded or eroded edges at worst; usually not visible"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "tablet friability test (100 rotations)", measures: "weight loss not more than 1.0 %", source: {key: usp1216, locator: "Acceptance: mean weight loss of not more than 1.0 % acceptable for most products"}}
+  source: {key: rana_jddt, locator: "Defect list includes variable hardness (to be checked)"}
+
+# ---------------- screw: wire drawing, cold heading, thread rolling, heat treatment, bulk handling, vibratory bowl feeding
+- id: b.screw.seam
+  process: [wire drawing, cold heading]
+  mode: seam
+  synonyms: [rod seam, longitudinal seam, lap from rod]
+  feature_type: [shank, thread, head]
+  mechanism: "Inclusions or voids in the billet are rolled into longitudinal seams in the rod, carried through drawing and opened up by heading."
+  visual_descriptors: "fine straight line along the shank, sometimes opening into a split on the head"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: brahimi_md, locator: "Definition 'Seam': longitudinal surface discontinuity from billet inclusions or voids elongated in rod rolling"}
+
+- id: b.screw.head_burst
+  process: [cold heading]
+  mode: head burst or split head
+  synonyms: [burst, shear burst, head crack, split head]
+  feature_type: [head, head periphery]
+  mechanism: "Material without enough ductility for the upset ratio, or inclusions, opens a break at the head edge during heading."
+  visual_descriptors: "open crack or notch at the rim of the countersunk head, sometimes at 45 degrees"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: brahimi_md, locator: "Definitions 'Burst' and 'Shear burst' and their causes (ductility vs upset ratio, inclusions)"}
+
+- id: b.screw.recess_defect
+  process: [cold heading]
+  mode: malformed or shallow drive recess
+  synonyms: [shallow recess, off-centre recess, unfilled recess, broken recess]
+  feature_type: [drive recess, head]
+  mechanism: "Worn or broken recess punch, misalignment or underfill in the second blow forms a shallow, off-centre or incomplete cross recess."
+  visual_descriptors: "cross recess blurred, shallow, off-centre or with a missing wing"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: uspto_3945071, locator: "Apparatus for cold forming recesses in the heads of screw fasteners: background on recess forming (to be checked)"}
+
+- id: b.screw.head_fold
+  process: [cold heading]
+  mode: fold or tool marks at head underside
+  synonyms: [fold, gouge, tool mark]
+  feature_type: [head underside, neck, head]
+  mechanism: "Mismatch between heading blows or worn tooling folds metal over or scores the head and neck."
+  visual_descriptors: "circumferential line at the head-to-shank junction or score lines on head and shank"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: astm_f788, locator: "Discontinuity types listed: crack, burst, seam, fold, thread lap, void, tool marks, gouge and nick (to be checked)"}
+
+- id: b.screw.thread_lap
+  process: [thread rolling]
+  mode: thread lap
+  synonyms: [lap, fold in thread, flank lap]
+  feature_type: [thread flank, thread crest]
+  mechanism: "Mismatched dies, oversize blank or blank slipping between flat dies folds metal over on the flank or crest."
+  visual_descriptors: "thin line or seam along the thread crest or flank following the helix"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: astm_f788, locator: "Thread lap listed as a surface discontinuity of bolts and screws (to be checked)"}
+
+- id: b.screw.crest_unfilled
+  process: [thread rolling]
+  mode: thread crest not filled
+  synonyms: [incomplete crest, concave crest, underfilled thread]
+  feature_type: [thread crest, thread]
+  mechanism: "Blank diameter too small or thread too deep leaves the crest not fully formed."
+  visual_descriptors: "flat or split thread crests, thread silhouette lower than normal"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: cjwinter, locator: "Problem 9 'Crests not filled out': blanks too small or thread too deep"}
+
+- id: b.screw.slivers
+  process: [thread rolling]
+  mode: slivers and flakes in threads
+  synonyms: [flaking, sliver, thread flake]
+  feature_type: [thread, thread root]
+  mechanism: "Mismatched or misaligned dies and rough blanks peel thin metal flakes off the thread."
+  visual_descriptors: "small bright metal flakes or torn flakes on the threads"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: cjwinter, locator: "Problem 1 'Slivers/Flakes in threads': oversized or mismatched rolls, non-parallel centrelines, rough blank"}
+
+- id: b.screw.thread_form
+  process: [thread rolling]
+  mode: poor thread form or wrong pitch
+  synonyms: [drunken thread, pitch error, poor form]
+  feature_type: [thread]
+  mechanism: "Rolls out of timing, work bending or wrong die setting distort the thread profile or pitch."
+  visual_descriptors: "small pitch or profile errors not resolvable in a free-pose photo"
+  render_class: geometric
+  detectability: other_imaging
+  shape: geometric
+  dimension: period
+  check_with: {method: "optical comparator / thread gauge", measures: "pitch and thread profile", source: {key: cjwinter, locator: "Problem 2 'Incorrect pitch/lead': checked with a comparator"}}
+  source: {key: cjwinter, locator: "Problem 8 'Poor thread form': work bending, rolls out of timing"}
+
+- id: b.screw.decarburisation
+  process: [heat treatment]
+  mode: decarburisation
+  synonyms: [decarb, soft surface layer]
+  feature_type: [thread, whole part]
+  mechanism: "Oxygen in the furnace atmosphere removes carbon from the surface above Ac1, leaving a soft layer after hardening."
+  visual_descriptors: "no visible sign on the surface"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "microscopic or HV0.3 hardness decarburisation test on a thread section", measures: "depth of complete decarburisation / hardness difference", source: {key: fastenerfixing_decarb, locator: "Measurement under EN ISO 898-1: microscopic and hardness methods"}}
+  source: {key: fastenerfixing_decarb, locator: "Cause: surface carbon reacts with oxygen in the furnace atmosphere above Ac1"}
+
+- id: b.screw.quench_crack
+  process: [heat treatment]
+  mode: quench crack
+  synonyms: [heat treatment crack, quench crack]
+  feature_type: [head, neck, thread root]
+  mechanism: "Too severe quenching or sharp sections concentrate thermal stress and crack hardened parts."
+  visual_descriptors: "very fine, tight crack lines usually not resolved by a normal camera"
+  render_class: local_surface
+  detectability: other_imaging
+  shape: line
+  check_with: {method: "eddy current or other automated crack inspection with part rotation", measures: "crack indications", source: {key: brahimi_md, locator: "Inspection: eddy current, vision and ultrasonic resonant methods; parts rotated to see full periphery"}}
+  source: {key: astm_f788, locator: "Crack listed among surface discontinuity types (to be checked)"}
+
+- id: b.screw.handling_nicks
+  process: [bulk handling, vibratory bowl feeding]
+  mode: thread nicks and dings from handling
+  synonyms: [nicked thread, damaged thread, dinged tip]
+  feature_type: [thread, thread crest, tip, head]
+  mechanism: "Screws knocking together in bins, conveyors and the vibratory bowl dent thread crests and the tip."
+  visual_descriptors: "flattened or bright dented spots on thread crests or the tip"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: automate_fastener, locator: "Bulk process steps can lead to thread damage; inspect while turning the part (to be checked)"}
+
+# ---------------- toothbrush: injection moulding, tufting, brush handling
+- id: b.brush.short_shot
+  process: [injection moulding]
+  mode: short shot
+  synonyms: [incomplete fill, short moulding]
+  feature_type: [brush head, handle]
+  mechanism: "Narrow gates, low pressure, trapped air or low melt/mould temperature stop resin filling the cavity."
+  visual_descriptors: "missing material at the end of the head or rounded, incomplete edges"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: fictiv_im, locator: "Defect 6 'Short shots' and causes"}
+
+- id: b.brush.flash
+  process: [injection moulding]
+  mode: flash
+  synonyms: [burr, fin, parting line flash]
+  feature_type: [parting line, brush head, handle]
+  mechanism: "Worn mould, low clamp force or parting-line mismatch lets melt escape into a thin fin."
+  visual_descriptors: "thin translucent fin along the outline of the head or handle"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: fictiv_im, locator: "Defect 9 'Flash' and causes"}
+
+- id: b.brush.sink_mark
+  process: [injection moulding]
+  mode: sink mark
+  synonyms: [sink, depression]
+  feature_type: [handle, brush head]
+  mechanism: "Thick sections cool slowly and pull the skin inward."
+  visual_descriptors: "shallow dull depression on the handle or back of head"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: fictiv_im, locator: "Defect 2 'Sink marks'"}
+
+- id: b.brush.weld_line
+  process: [injection moulding]
+  mode: weld line
+  synonyms: [knit line, flow line]
+  feature_type: [brush head, handle]
+  mechanism: "Flow fronts meet around holes or cores without fully fusing."
+  visual_descriptors: "thin line or colour streak on the moulding, often near holes"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: fictiv_im, locator: "Defect 5 'Weld lines (knit lines)'"}
+
+- id: b.brush.burn_discolour
+  process: [injection moulding]
+  mode: burn marks or discolouration
+  synonyms: [burn, black streak, contamination, colour streak]
+  feature_type: [handle, brush head]
+  mechanism: "Overheating, poor venting, residue of previous material or degraded colourant discolours the moulding."
+  visual_descriptors: "brown or black streaks, spots or off-colour areas"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: fictiv_im, locator: "Defect 10 'Discoloration (burn marks)'"}
+
+- id: b.brush.warp
+  process: [injection moulding]
+  mode: warping
+  synonyms: [warpage, bow, twist]
+  feature_type: [handle, brush head]
+  mechanism: "Uneven shrinkage on cooling in semi-crystalline polypropylene bends the head or handle."
+  visual_descriptors: "head or handle outline curved or twisted"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: fictiv_im, locator: "Defect 7 'Warping': semi-crystalline materials more prone"}
+
+- id: b.brush.missing_tuft
+  process: [tufting]
+  mode: missing or partial tuft
+  synonyms: [missing tuft, empty tuft hole, thin tuft]
+  feature_type: [bristle field, tuft holes]
+  mechanism: "Filament picker or anchor-wire feed misses a hole, or too few filaments are picked, leaving an empty or thin tuft."
+  visual_descriptors: "gap in the regular grid of tufts, empty hole or a tuft with fewer filaments"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: uspto_5740579, locator: "Background: each tuft conventionally anchored by a flat anchor wire in the tuft hole (to be checked)"}
+
+- id: b.brush.tuft_retention
+  process: [tufting]
+  mode: weak tuft anchoring
+  synonyms: [loose tuft, tuft pull-out]
+  feature_type: [bristle field, tuft holes]
+  mechanism: "Anchor wire driven too shallow or holes oversized give low tuft pull-out force."
+  visual_descriptors: "not visible"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "tuft pull-out test", measures: "tuft removal force, not less than 15 N (2005 edition)", source: {key: iso20126, locator: "Tuft retention requirement and test method 5.4 (to be checked)"}}
+  source: {key: iso20126, locator: "Tuft retention requirement (to be checked)"}
+
+- id: b.brush.uneven_trim
+  process: [tufting]
+  mode: uneven trim height
+  synonyms: [uneven tufts, trim profile error, long filaments]
+  feature_type: [bristle field]
+  mechanism: "Worn trimming knives or tufts not held level during trimming leave tufts or filaments at different heights."
+  visual_descriptors: "in top view, stray long filaments or tufts out of focus or bent over"
+  render_class: geometric
+  detectability: other_imaging
+  shape: geometric
+  dimension: length
+  check_with: {method: "side-view profile inspection of the trimmed field", measures: "tuft height profile", source: {key: uspto_5683145, locator: "Brush finishing: bristle ends trimmed with perfectly flat ends as prerequisite for rounding (to be checked)"}}
+  source: {key: uspto_5683145, locator: "Profiling of toothbrush tufts by trimming (to be checked)"}
+
+- id: b.brush.poor_end_rounding
+  process: [tufting]
+  mode: sharp or poorly rounded filament ends
+  synonyms: [sharp bristles, poor end-rounding, jagged ends]
+  feature_type: [bristle field]
+  mechanism: "Trimming leaves sharp jagged ends that end-rounding does not fully grind round."
+  visual_descriptors: "not resolvable without magnification"
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "microscopic examination of filament tips against reference shapes", measures: "percent of filaments with acceptable end-rounding", source: {key: uspto_8161792, locator: "Assessment through microscopy comparing filaments to known shapes (to be checked)"}}
+  source: {key: uspto_5927819, locator: "Background: trimming leaves many bristle ends sharp and jagged (to be checked)"}
+
+# ---------------- transistor: lead forming, component insertion, lead cutting, component handling
+- id: b.trans.body_crack
+  process: [lead forming]
+  mode: package crack or chip from lead forming
+  synonyms: [cracked body, chipped package, seal damage, delamination]
+  feature_type: [component body]
+  mechanism: "Bending leads at the body or without clamping transfers stress into the moulded package and cracks it."
+  visual_descriptors: "crack line or missing corner on the black epoxy body near the lead exits"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: onsemi_and90332, locator: "THT lead bending: damage such as plating strip-off, cracked package or delamination; fractured devices not to be used (to be checked)"}
+
+- id: b.trans.lead_damage
+  process: [lead forming]
+  mode: nicked leads or plating strip-off
+  synonyms: [lead nick, scraped tin, lead deformation]
+  feature_type: [leads]
+  mechanism: "Abrasive or sharp forming tools nick the leads and scrape off the tin plating."
+  visual_descriptors: "bright copper or dark spots and notches on the tinned leads"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: onsemi_and90332, locator: "Use non-abrasive tools; plating strip-off listed as forming damage (to be checked)"}
+
+- id: b.trans.bend_too_close
+  process: [lead forming]
+  mode: bend too close to body or wrong lead spread
+  synonyms: [bend at body, wrong pitch, mis-formed leads]
+  feature_type: [leads, component body]
+  mechanism: "Forming tool set wrongly bends leads at the package edge or spreads them to the wrong pitch."
+  visual_descriptors: "leads bent right at the body or spaced unevenly / not matching the board holes"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: position
+  source: {key: st_tn1225, locator: "Mounting instructions: minimum distance between body and bend 2.5 mm; lead between bend and package free of tensile stress (to be checked)"}
+
+- id: b.trans.reversed
+  process: [component insertion]
+  mode: reversed orientation
+  synonyms: [wrong orientation, reversed polarity, rotated 180 degrees]
+  feature_type: [component body, leads]
+  mechanism: "Part fed or placed the wrong way round so the flat face and pin order do not match the board marking."
+  visual_descriptors: "flat face of the TO-92 body facing the opposite way from the reference"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  source: {key: allpcb_ipc, locator: "Component placement checklist: polarized components must match silkscreen and documentation (to be checked)"}
+
+- id: b.trans.tilt
+  process: [component insertion]
+  mode: tilted or offset component
+  synonyms: [tilt, leaning part, raised part, off-centre]
+  feature_type: [component body, leads]
+  mechanism: "Uneven insertion force or mis-formed leads leave the body leaning or off its position."
+  visual_descriptors: "body rotated or shifted from centre, leads of unequal visible length"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: angle
+  source: {key: allpcb_ipc, locator: "Excessive tilt or standoff indicates placement errors from feeder issues or board warpage (to be checked)"}
+
+- id: b.trans.missing
+  process: [component insertion]
+  mode: missing component or missing lead
+  synonyms: [missing part, lead not inserted, extra part]
+  feature_type: [component body, leads]
+  mechanism: "Feeder or insertion head misses the part, or a lead misses its hole and folds."
+  visual_descriptors: "empty position, or one lead absent or folded under the body"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: allpcb_ipc, locator: "Missing components attributed to equipment or operator errors during placement (to be checked)"}
+
+- id: b.trans.lead_length
+  process: [lead cutting]
+  mode: lead cut to wrong length
+  synonyms: [long leads, short leads, protrusion out of spec]
+  feature_type: [leads]
+  mechanism: "Cutter set wrongly or part not seated leaves leads too long or too short."
+  visual_descriptors: "lead ends extending further or shorter than standard, unequal lengths"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: length
+  source: {key: ipc_a610j_toc, locator: "Table of contents: through-hole lead protrusion criteria (to be checked)"}
+
+- id: b.trans.cut_shock
+  process: [lead cutting]
+  mode: cutting damage (burr, fractured joint)
+  synonyms: [lead burr, fractured solder, cut shock]
+  feature_type: [leads, pin]
+  mechanism: "Cutting after soldering shocks the joint and leaves burrs or a deformed lead end."
+  visual_descriptors: "flattened or burred lead tips; joint cracks usually not visible from above"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: cr4_leadcut, locator: "Trimming leads after soldering can disturb and fracture the joint; trim before insertion (to be checked)"}
+
+- id: b.trans.bent_leads
+  process: [component handling]
+  mode: bent leads from handling
+  synonyms: [bent lead, kinked lead, re-bent lead]
+  feature_type: [leads]
+  mechanism: "Tubes, trays and conveyors knock the thin leads, and re-straightening adds bend cycles."
+  visual_descriptors: "lead out of line or kinked compared with the others"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: angle
+  source: {key: onsemi_and90332, locator: "Multiple bend cycles should be avoided (to be checked)"}
+
+- id: b.trans.esd
+  process: [component handling]
+  mode: electrostatic discharge damage
+  synonyms: [ESD, latent damage, gate oxide damage]
+  feature_type: [component body]
+  mechanism: "Discharge from ungrounded handling equipment or people damages the die without external marks."
+  visual_descriptors: "no visible change"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "electrical functional / parametric test", measures: "leakage, gain and breakdown against datasheet", source: {key: esda_s2020, locator: "ESD can cause immediate damage or latent defects that fail later (to be checked)"}}
+  source: {key: esda_s2020, locator: "ANSI/ESD S20.20 programme for handling ESD-susceptible parts (to be checked)"}
+
+# ---------------- zipper: tape weaving, element moulding, chain assembly, zipper handling
+- id: b.zip.broken_end
+  process: [tape weaving]
+  mode: broken or missing end
+  synonyms: [missing end, broken warp, thin place]
+  feature_type: [fabric tape]
+  mechanism: "A warp yarn breaks and is not mended, leaving a gap along the tape."
+  visual_descriptors: "thin line or gap running along the length of the tape"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: inflibnet_fabric, locator: "Section 3.1 'Warp imperfections': broken ends not mended lead to missing ends"}
+
+- id: b.zip.broken_pick
+  process: [tape weaving]
+  mode: broken pick
+  synonyms: [weft break, missing pick]
+  feature_type: [fabric tape]
+  mechanism: "High weft tension, knots or poor winding break the weft so part of it is missing across the tape."
+  visual_descriptors: "thin line across the tape width"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  source: {key: inflibnet_fabric, locator: "Section 3.2 'Weft imperfections': broken pick and causes"}
+
+- id: b.zip.float
+  process: [tape weaving]
+  mode: float
+  synonyms: [float stitch, mis-interlacing]
+  feature_type: [fabric tape]
+  mechanism: "Un-mended broken ends or faulty stop motions let yarns pass over others without interlacing."
+  visual_descriptors: "small patch of loose yarns lying over the weave"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  source: {key: inflibnet_fabric, locator: "Section 3.4 common defects: float stitches, ends and picks fail to interlace"}
+
+- id: b.zip.stain
+  process: [tape weaving, zipper handling]
+  mode: oil or dirt stain
+  synonyms: [oil stain, grease mark, soil]
+  feature_type: [fabric tape, teeth]
+  mechanism: "Loom lubricant, grease or dirt from handling and reels marks the tape."
+  visual_descriptors: "dark or shiny blotch on the tape"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: inflibnet_fabric, locator: "Section 3.3 'Miscellaneous damages': stains from lubricants, oil, grease, rust, dirt; poor handling and oiling"}
+
+- id: b.zip.selvedge
+  process: [tape weaving]
+  mode: selvedge defect
+  synonyms: [curled edge, torn selvedge, slack edge, uneven edge]
+  feature_type: [fabric tape, edge]
+  mechanism: "Weft tension variation or damaged temples curl, cut or slacken the tape edge."
+  visual_descriptors: "wavy, curled, frayed or torn outer edge of the tape"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: inflibnet_fabric, locator: "Section 3.4: selvedge defects curled, cut/torn, pulled-in, slack, tight, uneven and their causes"}
+
+- id: b.zip.hole
+  process: [tape weaving, zipper handling]
+  mode: hole in tape
+  synonyms: [pin hole, cut, tear]
+  feature_type: [fabric tape]
+  mechanism: "Cut weft, sharp reed or snagging during handling opens a hole."
+  visual_descriptors: "small opening showing background through the tape"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  source: {key: inflibnet_fabric, locator: "Section 3.4: holes from cut weft, hang picks and removing slough-off"}
+
+- id: b.zip.shade_variation
+  process: [tape weaving]
+  mode: shade variation or bars
+  synonyms: [weft bar, shade bar, off-shade tape]
+  feature_type: [fabric tape]
+  mechanism: "Yarn of different count, lustre or dye lot in the weft gives bands of different shade after dyeing."
+  visual_descriptors: "cross bands or one tape a different shade from the other"
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  source: {key: inflibnet_fabric, locator: "Colour/shade variation: weft bars from variance in yarn count, twist, colour or lustre"}
+
+- id: b.zip.element_short
+  process: [element moulding]
+  mode: incomplete or malformed element
+  synonyms: [short shot element, deformed tooth, undersized element]
+  feature_type: [teeth]
+  mechanism: "Short shot or cold material in the element mould leaves a tooth incompletely formed."
+  visual_descriptors: "one tooth smaller, rounded or misshapen in the row"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: fictiv_im, locator: "Defect 6 'Short shots': incomplete parts where resin does not fill the cavity"}
+
+- id: b.zip.element_flash
+  process: [element moulding]
+  mode: flash on elements
+  synonyms: [burr on tooth, fin]
+  feature_type: [teeth]
+  mechanism: "Worn or poorly closed element mould lets material escape at the parting line."
+  visual_descriptors: "thin fins joining or protruding from teeth"
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  source: {key: fictiv_im, locator: "Defect 9 'Flash': parting-line mismatch, worn cavities, low clamping"}
+
+- id: b.zip.missing_element
+  process: [element moulding, zipper handling]
+  mode: missing element
+  synonyms: [missing tooth, gap in chain, pulled-off tooth]
+  feature_type: [teeth]
+  mechanism: "An element fails to form or attach, or is pulled off the tape in handling."
+  visual_descriptors: "gap in the regular row of teeth"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  source: {key: astm_d2061, locator: "Test methods include element pull-off strength (to be checked)"}
+
+- id: b.zip.misaligned_engagement
+  process: [chain assembly]
+  mode: misaligned or unengaged elements (split chain)
+  synonyms: [split chain, open chain, misaligned teeth, unmeshed]
+  feature_type: [teeth]
+  mechanism: "Stringers fed at wrong pitch or offset in the closing machine leave elements not interlocked."
+  visual_descriptors: "teeth not meshing, chain opening or a step in the tooth row"
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  source: {key: ifixit_coil, locator: "Coil zipper diagnosis: tape sides misaligned cause the chain to split (to be checked)"}
+
+- id: b.zip.chain_twist
+  process: [chain assembly, zipper handling]
+  mode: humped, twisted or wavy chain
+  synonyms: [snaking, not straight, not flat, humped chain]
+  feature_type: [teeth, fabric tape]
+  mechanism: "Unequal stringer tension or opposite twist in the two sides makes the chain wavy or humped."
+  visual_descriptors: "tooth row curving across the image, tapes puckered"
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  source: {key: coats_faq, locator: "Footwear FAQ: S or Z twist in coil teeth can make the chain look humped; equal sewing tension (to be checked)"}
+
+- id: b.zip.crosswise_strength
+  process: [chain assembly, element moulding]
+  mode: low chain crosswise strength
+  synonyms: [weak chain, chain pull-apart]
+  feature_type: [teeth, fabric tape]
+  mechanism: "Weak element attachment or poor engagement lets the chain pull apart under lateral load."
+  visual_descriptors: "not visible"
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "chain crosswise strength and element pull-off test", measures: "breaking force", source: {key: astm_d2061, locator: "Strength of chains and elements, element pull-off (to be checked)"}}
+  source: {key: astm_d2061, locator: "Scope: strengths of zippers and zipper parts (to be checked)"}

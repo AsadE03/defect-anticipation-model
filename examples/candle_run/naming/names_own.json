@@ -1,0 +1,39 @@
+{
+ "d.candle.missing_wick": [
+  {"name": "missing wick", "look": "The cream wax top of one candle is plain and unbroken, with no white wick strand lying from the centre and no hole at the middle."},
+  {"name": "empty wick hole", "look": "A small dark round hole, about 2 to 3 mm across, sits at the centre of the cream wax top with no white wick strand coming out of it."}
+ ],
+ "d.candle.wick_off_centre": [
+  {"name": "off-centre wick", "look": "The small wick hole and its white wick strand sit clearly away from the middle of the round wax top, roughly a third to halfway out towards the metal rim."}
+ ],
+ "d.candle.sinkhole_at_wick": [
+  {"name": "sinkhole at wick", "look": "A shadowed round dip, about 5 to 10 mm across, sinks into the cream wax around the central wick hole, darker than the flat top around it."},
+  {"name": "hole beside wick", "look": "A small dark open hole or crater, a few millimetres wide, sits in the wax right next to the wick at the centre of the top."}
+ ],
+ "d.candle.heat_deformed_top": [
+  {"name": "slumped wax top", "look": "Part of the cream wax top sags or bulges unevenly instead of lying flat, with soft rounded ridges and a wavy edge against the metal rim."},
+  {"name": "glossy wet patch", "look": "A shiny, wet-looking patch of wax several millimetres to a centimetre wide stands out against the matte cream top."},
+  {"name": "pressed-in mark", "look": "A shallow impressed shape, such as a curved line or a round dent from another cup or the tray, is pushed into the soft wax top."}
+ ],
+ "d.candle.wick_leaning": [
+  {"name": "wick sticking up", "look": "The white wick strand stands up at an angle from the centre hole, casting a short thin shadow across the cream wax top, instead of lying neatly in line."},
+  {"name": "bent wick", "look": "The white wick strand lying on the wax top is kinked or curled to one side, pointing towards the rim at an odd angle instead of straight."}
+ ],
+ "d.candle.surface_scratch": [
+  {"name": "scratch", "look": "A thin straight or curved line, a few millimetres to a centimetre long, cut into the smooth cream wax top, slightly darker or brighter than the wax."},
+  {"name": "scuff mark", "look": "A dull, rubbed patch on the wax top, a few millimetres across, less smooth and slightly whiter than the surrounding cream wax."}
+ ],
+ "d.candle.dye_speck": [
+  {"name": "colour speck", "look": "One or a few tiny dots, under a millimetre to a couple of millimetres, of darker or more saturated colour embedded in the cream wax top."}
+ ],
+ "d.candle.surface_crack": [
+  {"name": "crack", "look": "A thin dark hairline running across the cream wax top, often from the wick hole out towards the metal rim, a few millimetres to most of the diameter long."}
+ ],
+ "d.candle.loose_wick_sustainer": [
+  {"name": "loose wick", "look": "Not visible from above: the wick and wax top look normal in this top view, so a loose wick or unseated sustainer cannot be seen by this camera."}
+ ],
+ "d.candle.wick_length_wrong": [
+  {"name": "short wick stub", "look": "Only a tiny white stub or dot of wick shows at the centre hole, much shorter than the usual wick strand lying across the wax top."},
+  {"name": "overlong wick", "look": "The white wick strand is clearly longer than normal, running from the centre hole most of the way to the metal rim or beyond it."}
+ ]
+}

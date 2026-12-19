@@ -1,0 +1,244 @@
+- id: fam.coat.picking_sticking
+  process: [film coating, sugar pan coating]
+  mode: picking and sticking
+  synonyms: [coating pick-off, sticking]
+  feature_type: [surface]
+  mechanism: An over-wet bed from high spray rate, low drying air or low pan speed lets units stick together and tear coating off as they part.
+  visual_descriptors: small torn patches where coating is pulled away showing core, or extra coating flakes stuck on the face
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [film-coated tablets, sugar-coated tablets]
+  source: {key: colorcon_ts, locator: "12. Picking & Sticking: description and process causes"}
+- id: fam.coat.logo_bridging
+  process: [film coating]
+  mode: logo bridging
+  synonyms: [bridging, break-line bridging]
+  feature_type: [marking]
+  mechanism: Drying stress in a poorly plasticised or low-adhesion film pulls it away from the corners of the engraving so it spans across the logo or score.
+  visual_descriptors: film stretched over the engraved logo or break line, making it shallow, blurred or unreadable
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [embossed film-coated tablets, scored tablets]
+  source: {key: colorcon_ts, locator: "3. Logo Bridging"}
+- id: fam.coat.logo_infilling
+  process: [film coating, sugar pan coating]
+  mode: logo infilling
+  synonyms: [spray drying, logo filling, infilling]
+  feature_type: [marking, surface]
+  mechanism: Droplets dry before reaching the bed (high solids, high atomisation, hot air, guns far away) or foam sets in the engraving, filling it with dry coating.
+  visual_descriptors: engraved logo or break line filled level with rough dry coating, illegible; rough uneven surface
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [embossed film-coated tablets]
+  source: {key: colorcon_ts, locator: "5. Spray Drying (Logo Filling)"}
+- id: fam.coat.orange_peel
+  process: [film coating]
+  mode: orange peel roughness
+  synonyms: [roughness, orange peel]
+  feature_type: [surface]
+  mechanism: High viscosity or solids and low atomisation pressure stop droplets spreading before they dry.
+  visual_descriptors: whole surface dimpled and matte like orange skin instead of smooth and glossy
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [film-coated tablets, coated caplets]
+  source: {key: colorcon_ts, locator: "11. Orange Peel Roughness"}
+- id: fam.coat.edge_erosion
+  process: [film coating, sugar pan coating]
+  mode: edge erosion and chipping
+  synonyms: [edge chipping, edge wear, breakage in pan]
+  feature_type: [edge]
+  mechanism: Tumbling in the pan wears soft or friable cores with sharp edges before enough coating builds up, worse with high pan speed and low spray rate.
+  visual_descriptors: worn, rough or chipped rim with core showing through the coating along the edge; broken units in severe cases
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [film-coated tablets, sugar-coated tablets]
+  source: {key: colorcon_ts, locator: "4. Edge Erosion and 2. Breakage"}
+- id: fam.coat.surface_erosion
+  process: [film coating, sugar pan coating]
+  mode: surface erosion
+  synonyms: [face erosion, core erosion]
+  feature_type: [surface]
+  mechanism: Hygroscopic or friable cores are worn and wetted on the faces during the run when film strength or spray rate is too low.
+  visual_descriptors: worn, rough, uneven patches on the faces where the core shows texture through the coating
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [film-coated tablets]
+  source: {key: colorcon_ts, locator: "6. Surface Erosion"}
+- id: fam.coat.twinning
+  process: [film coating, sugar pan coating]
+  mode: twinning
+  synonyms: [doublets, stuck-together units]
+  feature_type: [arrangement]
+  mechanism: Flat faces meet while the coating is still tacky from high spray rate, low pan speed or poor drying, and the units dry stuck together.
+  visual_descriptors: two or more units joined face to face as one piece
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [film-coated caplets, sugar-coated tablets]
+  source: {key: colorcon_ts, locator: "8. Twinning"}
+- id: fam.coat.cracking
+  process: [film coating, sugar pan coating]
+  mode: coating cracking and splitting
+  synonyms: [film cracking, splitting, crazing]
+  feature_type: [surface, edge]
+  mechanism: Internal stress in a poorly plasticised film, core expansion with heat or moisture, and different thermal expansion of core and coat exceed the coating's strength.
+  visual_descriptors: crack across the crown or a split running around the edge of the coating
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [film-coated tablets, sugar-coated tablets]
+  source: {key: rana2013, locator: "Cracking/Splitting: definition and reason"}
+- id: fam.coat.peeling
+  process: [film coating]
+  mode: peeling and flaking
+  synonyms: [peeling, flaking, delamination]
+  feature_type: [surface]
+  mechanism: Poor adhesion, low mechanical strength or an overheated core let the film lift off the substrate.
+  visual_descriptors: coating lifting and curling away in flakes, exposing the core beneath
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [film-coated tablets]
+  source: {key: colorcon_ts, locator: "1. Peeling"}
+- id: fam.coat.blistering
+  process: [film coating]
+  mode: blistering
+  synonyms: [blisters, bubbling]
+  feature_type: [surface]
+  mechanism: Gas trapped in or under the film by overheating during spraying or drying lifts the film locally.
+  visual_descriptors: small raised domes where the film is locally detached from the surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [film-coated tablets]
+  source: {key: rana2013, locator: "BLISTERING: definition and reason"}
+- id: fam.coat.cratering
+  process: [film coating]
+  mode: cratering
+  synonyms: [craters]
+  feature_type: [surface]
+  mechanism: Coating liquid penetrates a porous crown and locally disintegrates the core when drying is inefficient or application rate too high.
+  visual_descriptors: volcano-like craters in the coating exposing the core, often on the crown
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [film-coated tablets]
+  source: {key: rana2013, locator: "CRATERING: definition and reason"}
+- id: fam.coat.pitting
+  process: [film coating]
+  mode: pitting
+  synonyms: [pits]
+  feature_type: [surface]
+  mechanism: Core temperature above the melting point of a formulation ingredient during preheating or drying leaves pits in the core under the film.
+  visual_descriptors: small pits in the surface with the film itself unbroken
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [film-coated tablets]
+  source: {key: rana2013, locator: "PITTING: definition and reason"}
+- id: fam.coat.unit_colour_variation
+  process: [film coating, sugar pan coating]
+  mode: unit-to-unit colour variation
+  synonyms: [batch colour variation, uneven colouring]
+  feature_type: [surface]
+  mechanism: Low coat weight gain, uneven spray distribution, low pan speed or load and poor mixing give units different amounts of coloured coating.
+  visual_descriptors: units in one batch showing different shades of the same colour
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [film-coated tablets, sugar-coated tablets]
+  source: {key: colorcon_ts, locator: "7. Tablet-To-Tablet Color Variation"}
+- id: fam.coat.mottling
+  process: [film coating, sugar pan coating]
+  mode: mottling and marbling on a unit
+  synonyms: [mottling, marbling, colour streaks]
+  feature_type: [surface]
+  mechanism: Soluble dyes or plasticiser migrating while drying, poorly dispersed pigment, core bleed, or an unsmoothed subcoat show through as patches.
+  visual_descriptors: streaks, patches or marbled spots of uneven colour on the face of a single unit
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [film-coated tablets, sugar-coated tablets]
+  source: {key: colorcon_ts, locator: "9. Color Variation"}
+- id: fam.coat.blooming_blushing
+  process: [film coating, sugar pan coating]
+  mode: blooming, blushing and dull coat
+  synonyms: [blooming, blushing, haze, sweating]
+  feature_type: [surface]
+  mechanism: Low-molecular-weight plasticiser collects on the surface, or polymer precipitates at high coating temperature, or humidity spoils the sugar coat.
+  visual_descriptors: coating dull or hazy, whitish specks or a white bloom instead of gloss
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [film-coated tablets, sugar-coated tablets]
+  source: {key: rana2013, locator: "BLOOMING and BLUSHING: definitions and reasons"}
+- id: fam.coat.uneven_subcoat
+  process: [sugar pan coating]
+  mode: uneven subcoat
+  synonyms: [lumpy subcoat, poor smoothing]
+  feature_type: [surface, whole]
+  mechanism: Subcoating applied unevenly or dried badly leaves an irregular base so later layers adhere poorly and the shape is lumpy.
+  visual_descriptors: lumpy, irregular rounded shape and uneven surface under the colour coat
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [sugar-coated tablets, panned confectionery]
+  source: {key: canaan2024, locator: "Uneven subcoat"}
+- id: fam.coat.fat_bloom
+  process: [enrobing]
+  mode: fat bloom
+  synonyms: [chocolate bloom, white bloom]
+  feature_type: [surface]
+  mechanism: Poor tempering, fat migrating from the centre and warm or fluctuating storage recrystallise fat at the surface.
+  visual_descriptors: white-grey dull film or streaks over a coating that should be glossy and dark
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [enrobed chocolate bars, coated confectionery, filled chocolates]
+  source: {key: callebaut_bloom, locator: "Fat bloom: appearance and three main causes"}
+- id: fam.coat.tails_feet
+  process: [enrobing]
+  mode: tails and feet
+  synonyms: [tailing, skirts, footing]
+  feature_type: [edge, base]
+  mechanism: Excess coating dragged behind the piece at transfer or flowing down the sides before setting forms tails and a foot along the bottom.
+  visual_descriptors: thin coating tail trailing from one end, or a flat skirt of coating spreading around the base
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [enrobed bars, enrobed biscuits, coated confectionery]
+  source: {key: koch2011, locator: "Enrober purpose (free of tails); de-tailing rod at transfer to cooling belt"}
+- id: fam.coat.voids_bare
+  process: [enrobing]
+  mode: voids and bare spots in coating
+  synonyms: [holes, uncoated spots, pin holes]
+  feature_type: [surface]
+  mechanism: Incomplete coverage by curtain and bottom wave, or air in the coating, leaves holes where the centre shows.
+  visual_descriptors: small holes or bare patches where the light centre shows through the coating
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [enrobed bars, enrobed biscuits]
+  source: {key: koch2011, locator: "Enrober purpose: total coverage, free of voids or holes"}
+- id: fam.coat.coat_weight
+  process: [enrobing, film coating, sugar pan coating]
+  mode: coating thickness or weight out of range
+  synonyms: [low weight gain, coating weight variation]
+  feature_type: [whole]
+  mechanism: Spray, pan or curtain settings that drift change how much coating each unit receives.
+  visual_descriptors: no reliable visible sign; units look normal unless very thin
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "weigh units before and after coating; check coating thickness", measures: "coat weight gain and uniform thickness", source: {key: koch2011, locator: "Coating thickness consistent across the belt and over time for accurate weight control"}}
+  examples: [film-coated tablets, enrobed bars]
+  source: {key: colorcon_ts, locator: "7. Tablet-To-Tablet Color Variation (low film coat weight gain)"}

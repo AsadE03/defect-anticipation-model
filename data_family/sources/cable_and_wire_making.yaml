@@ -1,0 +1,30 @@
+ced_cable:
+  cite: "Geahchan, W., Power Cable Manufacturing, Course No. E05-019, Continuing Education and Development, Inc. (CED Engineering)"
+  locator: "4.2.1 Drawing, 4.2.2 Stranding (Conductor Lay), 4.2.4 Extrusion (Extruder Heads), 4.2.5 Cabling, 4.2.8 Jacketing, 5.3.1 Dimensional Control, 5.3.2 Surface Cleanliness and Defect Detection, 5.3.3 Spark Testing"
+  url: "https://www.cedengineering.com/userfiles/E05-019%20-%20Power%20Cable%20Manufacturing%20-%20US.pdf"
+  quality: textbook
+iec_60227_1:
+  cite: "IEC 60227-1:2024, Polyvinyl chloride insulated cables of rated voltages up to and including 450/750 V - Part 1: General requirements (preview, iTeh Standards)"
+  locator: "4 Marking (4.1.2 Continuity of marks, 4.2 Durability, 4.3 Legibility); 5 Core identification (5.2 colours, 5.3 numbers); TOC 6.1.3 Check on construction, 6.1.4 Electrical resistance, 6.2.3 and 6.5.3 Thickness, 6.3 Filler"
+  url: "https://cdn.standards.iteh.ai/samples/107534/dcd54a582d404508a7d63ec8beabad33/IEC-60227-1-2024.pdf"
+  quality: standard
+iec_62230:
+  cite: "IEC 62230:2006+AMD1:2013, Electric cables - Spark-test method"
+  locator: "Scope: spark test for detecting defects in cable insulation or sheath during production"
+  url: "https://webstore.iec.ch/publication/6614"
+  quality: standard
+ipc_whma_a620f:
+  cite: "IPC/WHMA-A-620F, Requirements and Acceptance for Cable and Wire Harness Assemblies, 2025 (table of contents)"
+  locator: "3.2 Strand Damage and End Cuts, 3.3 Conductor Deformation/Birdcaging, 3.5 Insulation Damage"
+  url: "https://www.electronics.org/TOC/IPC-WHMA-A-620F-TOC.pdf"
+  quality: standard
+furukawa_us10458064:
+  cite: "Furukawa Electric Co., Ltd., US 10458064 B2, Stranded conductor and method for manufacturing stranded conductor, 2019"
+  locator: "Description: lay length relative to conductor diameter; strand unevenness and outward protrusion of inner filaments thinning the insulating covering"
+  url: "https://patents.google.com/patent/US10458064B2/en"
+  quality: secondary
+harjuhahto_jicable2019:
+  cite: "Harjuhahto, J. et al., Topography scanning as a part of process monitoring in power cable insulation process, Jicable 2019 (arXiv:2602.06519)"
+  locator: "Abstract: cross-sectional and lengthwise geometry errors linked to melt homogeneity; surface defects detected online"
+  url: "https://www.arxiv.org/abs/2602.06519"
+  quality: peer_reviewed

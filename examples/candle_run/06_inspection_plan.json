@@ -1,0 +1,196 @@
+{
+ "product": "candle",
+ "imaging": "four candles seen from above on a dark background",
+ "imaging_tags": [
+  "top view",
+  "dark background"
+ ],
+ "lanes": {
+  "render": [
+   {
+    "id": "fam.cast.wax_frosting",
+    "mode": "frosting (surface crystal bloom)",
+    "parts": [
+     "surface"
+    ],
+    "shape": "area",
+    "source": "candlescience_soy"
+   },
+   {
+    "id": "d.candle.sinkhole_at_wick",
+    "mode": "sinkhole around the wick",
+    "parts": [
+     "candle top",
+     "wick"
+    ],
+    "shape": "spot",
+    "source": "candleshack_paraffin"
+   },
+   {
+    "id": "fam.hand.scuffing",
+    "mode": "scuffing and abrasion marks",
+    "parts": [
+     "surface"
+    ],
+    "shape": "area",
+    "source": "inv_scuffing_2000"
+   },
+   {
+    "id": "d.candle.heat_deformed_top",
+    "mode": "softened or misshapen wax from heat",
+    "parts": [
+     "candle top",
+     "wax surface"
+    ],
+    "shape": "area",
+    "source": "racklify_shipping"
+   },
+   {
+    "id": "fam.hand.static_contamination",
+    "mode": "dust and particle contamination",
+    "parts": [
+     "surface"
+    ],
+    "shape": "spot",
+    "source": "keyence_static"
+   },
+   {
+    "id": "fam.cast.wax_rough_surface",
+    "mode": "rough or mottled surface",
+    "parts": [
+     "surface"
+    ],
+    "shape": "area",
+    "source": "golden_wax_guide"
+   },
+   {
+    "id": "d.candle.surface_scratch",
+    "mode": "scratch or scuff on the wax top",
+    "parts": [
+     "candle top"
+    ],
+    "shape": "line",
+    "source": "racklify_shipping"
+   },
+   {
+    "id": "d.candle.dye_speck",
+    "mode": "undissolved dye speck in the wax",
+    "parts": [
+     "candle top"
+    ],
+    "shape": "spot",
+    "source": "wsp_dye_specks"
+   },
+   {
+    "id": "fam.hand.pack_puncture",
+    "mode": "punctured or torn packaging",
+    "parts": [
+     "surface"
+    ],
+    "shape": "spot",
+    "source": "jstd_033b"
+   },
+   {
+    "id": "d.candle.surface_crack",
+    "mode": "crack in the wax top",
+    "parts": [
+     "candle top"
+    ],
+    "shape": "line",
+    "source": "hansawax_ts"
+   }
+  ],
+  "measure": [
+   {
+    "id": "d.candle.missing_wick",
+    "mode": "missing wick",
+    "parts": [
+     "wick",
+     "wick hole"
+    ],
+    "shape": "structural",
+    "source": "tealight_line_indiamart",
+    "dimension": "count"
+   },
+   {
+    "id": "d.candle.wick_off_centre",
+    "mode": "wick off-centre",
+    "parts": [
+     "wick",
+     "candle top"
+    ],
+    "shape": "structural",
+    "source": "candlescience_soy_ts",
+    "dimension": "position"
+   },
+   {
+    "id": "d.candle.wick_leaning",
+    "mode": "wick bent or leaning",
+    "parts": [
+     "wick"
+    ],
+    "shape": "geometric",
+    "source": "terre_de_bougies_wick",
+    "dimension": "angle"
+   },
+   {
+    "id": "fam.cast.misrun",
+    "mode": "misrun / non-fill",
+    "parts": [
+     "edge",
+     "protrusion",
+     "whole"
+    ],
+    "shape": "geometric",
+    "source": "wiki_casting_defect",
+    "dimension": "outline"
+   }
+  ],
+  "other imaging": [
+   {
+    "id": "fam.cast.wax_wet_spots",
+    "mode": "pull-away / wet spots",
+    "parts": [
+     "surface"
+    ],
+    "shape": "area",
+    "source": "golden_wax_guide",
+    "method": "side view through the container wall",
+    "measures": "areas where wax has separated from the container",
+    "check_source": "candlescience_soy"
+   },
+   {
+    "id": "d.candle.wick_length_wrong",
+    "mode": "wick too short, buried or too long",
+    "parts": [
+     "wick"
+    ],
+    "shape": "geometric",
+    "source": "terre_de_bougies_wick",
+    "method": "side-view imaging or gauge measurement of wick height above the wax",
+    "measures": "free wick length above the wax top",
+    "check_source": "eurofins_candle_qc"
+   }
+  ],
+  "other test": [
+   {
+    "id": "d.candle.loose_wick_sustainer",
+    "mode": "wick loose in sustainer or sustainer not seated",
+    "parts": [
+     "wick"
+    ],
+    "shape": "none",
+    "source": "us6604940",
+    "method": "wick pull (tug) test and burn test",
+    "measures": "whether the wick stays fixed in its sustainer under a light pull and while burning",
+    "check_source": "astm_f2417"
+   }
+  ]
+ },
+ "counts": {
+  "render": 10,
+  "measure": 4,
+  "other imaging": 2,
+  "other test": 1
+ }
+}

@@ -1,0 +1,243 @@
+- id: fam.cable.eccentricity
+  process: [sheathing]
+  mode: eccentric or thin wall
+  synonyms: [poor concentricity, off-centre core, thin spot, minimum thickness failure]
+  feature_type: [insulation]
+  mechanism: Tip and die misalignment, unbalanced melt flow in the head or core movement puts the conductor or core off-centre so one side of the wall is thin.
+  visual_descriptors: not seen on the outside surface; on a cut end the core sits off-centre with one side of the covering thinner
+  render_class: not_visual
+  detectability: other_imaging
+  shape: none
+  check_with: {method: "end-on view of a cut section, laser or capacitance gauge online", measures: "minimum and mean wall thickness, eccentricity", source: {key: ced_cable, locator: "5.3.1 Dimensional Control (insulation thickness, eccentricity measured by laser gauges or micrometers)"}}
+  examples: [building wire, power cables, flexible cords]
+  source: {key: ced_cable, locator: "4.2.4 Extrusion - Extruder Heads (p. 25): misalignment between tip and die translates into eccentricity"}
+
+- id: fam.cable.pinholes
+  process: [sheathing]
+  mode: pinholes and insulation faults
+  synonyms: [spark fault, sheath breach, discontinuity]
+  feature_type: [insulation]
+  mechanism: Contamination, bubbles, thin sections or cracks leave a path through the extruded wall that breaks down under voltage.
+  visual_descriptors: usually invisible; at most a tiny pore or crack in the covering surface
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "in-line spark test", measures: "breakdown points along the length at test voltage", source: {key: iec_62230, locator: "Scope - spark-test method for insulation and sheath defects"}}
+  examples: [insulated wires, sheathed cables]
+  source: {key: ced_cable, locator: "4.2.8 Jacketing (p. 42-43): sparker detects pinhole, crack or thin section; 5.3.3 Spark Testing"}
+
+- id: fam.cable.rough_surface
+  process: [sheathing]
+  mode: rough or matte sheath surface
+  synonyms: [melt fracture, sharkskin, orange peel, poor finish]
+  feature_type: [insulation]
+  mechanism: A head that is too cool, unstable melt flow, moisture in the compound or worn tooling roughen the extruded surface.
+  visual_descriptors: dull, grainy or wavy sheath surface instead of a smooth gloss along a stretch of cable
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [cable jackets, wire insulation]
+  source: {key: ced_cable, locator: "4.2.4 Extrusion - Extruder Heads (p. 25): head too cool causes surface roughness; 4.2.8 Jacketing lists rough surfaces"}
+
+- id: fam.cable.die_lines
+  process: [sheathing]
+  mode: die lines and scratches
+  synonyms: [extrusion lines, scoring, surface scratch]
+  feature_type: [insulation]
+  mechanism: Damaged or worn tip and die, or contact with line equipment after extrusion, scores the soft covering lengthwise.
+  visual_descriptors: thin straight lines or grooves running along the length of the sheath
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [cable jackets, insulated conductors]
+  source: {key: ced_cable, locator: "4.2.4 Extruder Heads (p. 25): damaged or worn tooling can introduce lines, scratches or matte areas; 4.2.8 Jacketing lists die lines"}
+
+- id: fam.cable.weld_lines
+  process: [sheathing]
+  mode: weld lines
+  synonyms: [knit lines, flow lines, spider lines]
+  feature_type: [insulation]
+  mechanism: Melt streams split around mandrel supports do not fully re-fuse when the head is too cool, leaving weak seams.
+  visual_descriptors: faint lengthwise seam or colour streak in the covering at fixed positions around the circumference
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [cable jackets, extruded insulation]
+  source: {key: ced_cable, locator: "4.2.4 Extruder Heads (p. 25): head too cool creates weld lines"}
+
+- id: fam.cable.contamination
+  process: [sheathing]
+  mode: burnt particles and contaminants
+  synonyms: [scorch, inclusions, black specks, gels]
+  feature_type: [insulation]
+  mechanism: Compound degraded in dead zones of the head breaks free as burnt particles, or foreign matter in the compound is extruded into the wall.
+  visual_descriptors: dark brown or black specks, embedded grains or small lumps in or on the covering
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [cable jackets, crosslinked insulation, wire insulation]
+  source: {key: ced_cable, locator: "4.2.4 Extruder Heads (p. 25): dead zones trap material that breaks free as burnt particles; 5.3.2 Surface Cleanliness and Defect Detection"}
+
+- id: fam.cable.bubbles
+  process: [sheathing]
+  mode: bubbles and voids
+  synonyms: [porosity, blisters, moisture voids]
+  feature_type: [insulation]
+  mechanism: Moisture or volatiles in the compound, or trapped air, expand in the melt and stay as cavities after cooling.
+  visual_descriptors: raised round blisters or open pores on the sheath surface; internal voids show only on a cut section
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [cable jackets, wire insulation]
+  source: {key: ced_cable, locator: "5.3.2 Surface Cleanliness and Defect Detection (voids, bubbles); 4.2.8 Jacketing lists bubbles, moisture as a cause"}
+
+- id: fam.cable.discolouration
+  process: [sheathing]
+  mode: discolouration from overheating
+  synonyms: [burn marks, yellowing, colour streaks]
+  feature_type: [insulation]
+  mechanism: Head or melt temperature too high degrades the compound and shifts its colour.
+  visual_descriptors: patches or streaks of darker, yellowed or brown colour on the sheath
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [PVC jackets, coloured insulation]
+  source: {key: ced_cable, locator: "4.2.4 Extruder Heads (p. 25): if the head is too hot the polymer may degrade or develop discoloration"}
+
+- id: fam.cable.ovality
+  process: [sheathing, cabling and laying-up]
+  mode: diameter variation and ovality
+  synonyms: [out of round, diameter out of tolerance, necking, bulging]
+  feature_type: [whole, insulation]
+  mechanism: Unstable line speed or melt output, uneven lay-up of cores or uneven cooling makes the outer diameter vary or go oval.
+  visual_descriptors: cable width changing along its length, local bulges or flattened oval sections
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: width
+  examples: [multicore cables, sheathed cords]
+  source: {key: ced_cable, locator: "4.2.8 Jacketing (p. 42-43): poor alignment causes eccentric walls, ovality; slow cooling allows deformation or ovality"}
+
+- id: fam.cable.cracking
+  process: [sheathing]
+  mode: cracking and poor adhesion between layers
+  synonyms: [stress cracking, layer separation, poor bonding]
+  feature_type: [insulation]
+  mechanism: Uneven cooling of layers with different thermal behaviour, or poor interface quality, leaves internal stresses that crack or separate the covering.
+  visual_descriptors: fine cracks in the sheath surface, or loose sheath lifting from the layer beneath at a cut end
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [multilayer insulated cables, jacketed cables]
+  source: {key: ced_cable, locator: "4.2.4 Extruder Heads (multilayer): uneven cooling can lead to cracking or warping; 4.2.8 Jacketing lists poor adhesion"}
+
+- id: fam.cable.marking_defect
+  process: [sheathing]
+  mode: missing, illegible or non-durable marking
+  synonyms: [print skip, smeared legend, gap in marking]
+  feature_type: [marking, insulation]
+  mechanism: Ink, printer or embossing wheel faults during the sheathing line leave printed legends broken, faint, too far apart or easily rubbed off.
+  visual_descriptors: legend text faint, smeared, partly missing or with long gaps between repeats along the sheath
+  render_class: marking
+  detectability: visible_as_configured
+  shape: marking
+  examples: [building wire, flexible cords, sheathed cables]
+  source: {key: iec_60227_1, locator: "4.1.2 Continuity of marks (max 550 mm on sheath), 4.2 Durability, 4.3 Legibility"}
+
+- id: fam.cable.core_identification
+  process: [cabling and laying-up]
+  mode: wrong core colour or sequence
+  synonyms: [colour code error, core numbering error, swapped cores]
+  feature_type: [arrangement, insulation]
+  mechanism: Wrong bobbin loading or compound colour at laying-up puts cores of the wrong colour, number or position into the assembly.
+  visual_descriptors: on a cut or stripped end, core colours or printed numbers do not follow the required scheme or order
+  render_class: structural
+  detectability: other_imaging
+  shape: structural
+  dimension: position
+  check_with: {method: "end-on view of cut or stripped cable end", measures: "core colours, numbers and their order", source: {key: iec_60227_1, locator: "5.2 Core identification by colours; 5.3 Core identification by numbers"}}
+  examples: [multicore cables, control cables]
+  source: {key: iec_60227_1, locator: "5 Core identification (5.2.1 each core one colour; 5.3.1 numbered sequentially)"}
+
+- id: fam.cable.lay_length
+  process: [conductor stranding, cabling and laying-up]
+  mode: lay length or lay direction out of specification
+  synonyms: [wrong lay, pitch error, wrong twist direction]
+  feature_type: [fibre, arrangement]
+  mechanism: Wrong strander or cabler speed ratio, or cage direction, gives too long or too short a lay or the wrong hand of twist.
+  visual_descriptors: helix of strands or cores repeating at a different pitch, or spiralling the opposite way, from the specified construction
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: period
+  examples: [stranded conductors, multicore cables, overhead conductors]
+  source: {key: ced_cable, locator: "4.2.2 Stranding - Conductor Lay and Lay direction (p. 20): standards specify minimum and maximum lay length; 4.2.5 Cabling (p. 32): tension, lay length and alignment"}
+
+- id: fam.cable.protruding_strands
+  process: [conductor stranding]
+  mode: protruding or loose strands
+  synonyms: [birdcaging, high strand, popped strand, strand unevenness]
+  feature_type: [fibre]
+  mechanism: Unsuitable lay length or uneven strand tension lets inner wires push out of the outer layer or the layer open up.
+  visual_descriptors: individual wires bulging or looping out of the regular helix, local opened cage of strands
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [stranded copper conductors, flexible conductors]
+  source: {key: furukawa_us10458064, locator: "Description: long outer lay lets inner filaments protrude outward, partially thinning the insulating covering"}
+
+- id: fam.cable.broken_strands
+  process: [conductor stranding]
+  mode: broken or missing wires
+  synonyms: [strand break, missing wire, short wire count]
+  feature_type: [fibre]
+  mechanism: A wire breaking in drawing or stranding, or an exhausted bobbin, leaves a conductor with fewer wires or a broken end.
+  visual_descriptors: on a bare conductor a gap in the helix or a cut wire end; inside a finished cable hidden
+  render_class: structural
+  detectability: other_imaging
+  shape: structural
+  dimension: count
+  check_with: {method: "end-on count of wires on a cut conductor and resistance test", measures: "number of wires, conductor resistance", source: {key: iec_60227_1, locator: "6.1.3 Check on construction; 6.1.4 Electrical resistance (TOC headings)"}}
+  examples: [stranded conductors, flexible cords]
+  source: {key: ced_cable, locator: "4.2.1 Drawing (p. 18): wire breakage in multiwire machines; 4.2.2 Stranding"}
+
+- id: fam.cable.uneven_layup
+  process: [cabling and laying-up]
+  mode: uneven lay-up and filler faults
+  synonyms: [core displacement, missing filler, binder gap, lumpy core]
+  feature_type: [arrangement, insulation]
+  mechanism: Uneven tension or alignment at the cabler, or missing or misfed fillers and binders, leaves the assembled core out of round.
+  visual_descriptors: spiral ridges or flat spots showing through the sheath, out-of-round section on a cut end
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: outline
+  examples: [multicore power cables, control cables]
+  source: {key: ced_cable, locator: "4.2.5 Cabling (p. 32): uneven assembly can lead to defects, weak points; 3 overview: fillers and binding tapes maintain round shape"}
+
+- id: fam.cable.strand_damage
+  process: [conductor stranding, cabling and laying-up]
+  mode: nicked or flattened strands
+  synonyms: [strand damage, scraped conductor, crushed wire]
+  feature_type: [fibre]
+  mechanism: Worn guides, closing dies or excessive capstan pressure nick, scrape or flatten individual wires.
+  visual_descriptors: shiny flat facets, nicks or scrape marks on individual wires of the conductor
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [stranded conductors, bare copper wire]
+  source: {key: ipc_whma_a620f, locator: "3.2 Strand Damage and End Cuts (p. 3-1); Table 3-1 Allowable Strand Damage (p. 3-2)"}
+
+- id: fam.cable.geometry_drift
+  process: [sheathing]
+  mode: lengthwise geometry error from melt inhomogeneity
+  synonyms: [surging, thickness wave, diameter cycling]
+  feature_type: [insulation, whole]
+  mechanism: Poor melt homogeneity or output surging from the extruder gives periodic changes in wall thickness and diameter along the length.
+  visual_descriptors: regular slow waves in cable diameter along the length, sometimes visible as banding in surface gloss
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: period
+  examples: [power cable insulation, extruded jackets]
+  source: {key: harjuhahto_jicable2019, locator: "Abstract: cross-sectional and lengthwise geometry errors studied; melt homogeneity identified as a major factor"}

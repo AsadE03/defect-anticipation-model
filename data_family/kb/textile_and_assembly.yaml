@@ -1,0 +1,281 @@
+- id: fam.tex.missing_yarn
+  process: [weaving]
+  materials: [textile]
+  mode: missing end or pick
+  synonyms: [broken end, missing end, broken pick, mispick, weft break]
+  feature_type: [surface, fibre]
+  mechanism: A warp end breaks and is not mended, or a weft pick breaks or is not inserted, so a yarn is absent from part of the fabric.
+  visual_descriptors: thin straight gap or lighter line running along the warp or across the weft of the fabric
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [woven fabrics, woven tapes, webbing]
+  source: {key: muralidhar_woven, locator: "3.4 Missing ends (40-50% of all defects); Broken Pick or weft breaks"}
+
+- id: fam.tex.float
+  process: [weaving]
+  materials: [textile]
+  mode: float
+  synonyms: [warp skip, harness skip, float stitches]
+  feature_type: [surface, fibre]
+  mechanism: Unmended broken ends, long knot tails, broken heald wires or shed timing faults let yarns pass over interlacings they should bind.
+  visual_descriptors: patch where yarns lie loose on the surface unbound, breaking the regular weave texture
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: area
+  examples: [woven fabrics, woven tapes]
+  source: {key: astm_d3990, locator: "float: warp or filling yarn extends unbound over ends with which it should be interlaced; causes per Muralidhar 3.4 Floats, Harness Skip"}
+
+- id: fam.tex.hole
+  process: [weaving, knitting, sewing]
+  materials: [textile]
+  mode: holes and needle damage
+  synonyms: [crack, cut weft, needle cut, pinhole, hang pick]
+  feature_type: [surface]
+  mechanism: Yarn weak spots, excess tension, sharp reed or a blunt or oversized sewing needle break yarns and open an aperture.
+  visual_descriptors: small opening in the fabric, sometimes triangular, or a row of punctured holes along a stitch line
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [knitted garments, woven fabrics, sewn seams]
+  source: {key: natarajan_knitted, locator: "2.1 Cracks or Holes; also Babu 3.1 needle damage; ASTM D3990 hole"}
+
+- id: fam.tex.drop_stitch
+  process: [knitting]
+  materials: [textile]
+  mode: drop stitch
+  synonyms: [dropped stitch, runner, ladder, cloth fall-out]
+  feature_type: [surface]
+  mechanism: A defective needle or poor yarn feeding fails to form a loop, which can unravel along the wale.
+  visual_descriptors: missing loop or vertical ladder of unformed stitches in the knit
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [knitted fabrics, hosiery]
+  source: {key: natarajan_knitted, locator: "2.2 Drop Stitches; 2.3 Cloth Fall-out"}
+
+- id: fam.tex.needle_line
+  process: [knitting]
+  materials: [textile]
+  mode: vertical stripes and needle lines
+  synonyms: [needle line, wale streak]
+  feature_type: [surface]
+  mechanism: Bent or damaged needles, wrong stitch size or yarn too fine for the gauge distort one wale continuously.
+  visual_descriptors: continuous vertical line or gap along a wale running the length of the fabric
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [circular knitted fabrics, jersey]
+  source: {key: natarajan_knitted, locator: "2.5 Vertical Stripes"}
+
+- id: fam.tex.barre
+  process: [weaving, knitting]
+  materials: [textile]
+  mode: barre and bars
+  synonyms: [barriness, starting mark, pick bar, horizontal stripes]
+  feature_type: [surface]
+  mechanism: Yarn lots of different count or dye uptake, or changed pick spacing after a loom restart, give bands of different shade.
+  visual_descriptors: horizontal bands across the width that look lighter or darker than the neighbouring fabric
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [knitted fabrics, woven fabrics, dyed tapes]
+  source: {key: natarajan_knitted, locator: "2.7 Barriness; Muralidhar 3.4 Bar"}
+
+- id: fam.tex.spirality
+  process: [knitting]
+  materials: [textile]
+  mode: spirality and skew
+  synonyms: [wale skew, torque, bowing]
+  feature_type: [surface, whole]
+  mechanism: Twist liveliness of the yarn and fabric tightness rotate the loops so wales no longer run at right angles to courses.
+  visual_descriptors: wales or stripes running at a slant instead of perpendicular to the edge or course lines
+  render_class: geometric
+  detectability: visible_as_configured
+  shape: geometric
+  dimension: angle
+  examples: [single jersey fabrics, knitted garments]
+  source: {key: natarajan_knitted, locator: "2.10 Spirality; 2.11 Bowing"}
+
+- id: fam.tex.stain
+  process: [weaving, knitting, sewing]
+  materials: [textile]
+  mode: oil and dirt stains
+  synonyms: [oil spot, grease mark, soil stripe, box mark]
+  feature_type: [surface]
+  mechanism: Lubricant, rust or dirt from machine parts and handling transfers onto the yarn or fabric.
+  visual_descriptors: darker discoloured spot, patch or streak on the fabric surface
+  render_class: photometric
+  detectability: visible_as_configured
+  shape: area
+  examples: [woven fabrics, knitted fabrics, sewn articles, tapes]
+  source: {key: muralidhar_woven, locator: "3.4 Stains (lubricants, oil, rust, grease); Natarajan 2.11 Stains"}
+
+- id: fam.tex.foreign_fibre
+  process: [weaving, knitting]
+  materials: [textile]
+  mode: foreign matter woven or knitted in
+  synonyms: [gout, colour fly, contamination, slub]
+  feature_type: [surface, fibre]
+  mechanism: Lint, fly or foreign fibres from poor housekeeping are caught into the fabric during forming.
+  visual_descriptors: small tuft, clump or coloured fibre bundle embedded in the fabric surface
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: spot
+  examples: [woven fabrics, knitted fabrics]
+  source: {key: muralidhar_woven, locator: "3.4 Gout (foreign matter woven in); Natarajan 2.8 Colour Fly"}
+
+- id: fam.tex.selvedge
+  process: [weaving]
+  materials: [textile]
+  mode: defective selvedge
+  synonyms: [curled edge, pulled-in selvedge, slack edge, temple mark]
+  feature_type: [edge]
+  mechanism: Tension or shrinkage imbalance between edge and body, damaged rollers or temples distort or cut the fabric edge.
+  visual_descriptors: wavy, curled, cut, frayed or tight edge of the fabric or tape, or marks along it
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: edge
+  examples: [woven fabrics, narrow tapes, ribbons]
+  source: {key: muralidhar_woven, locator: "3.4 Defective selvedge; Temple Mark"}
+
+- id: fam.tex.skipped_stitch
+  process: [sewing]
+  mode: skipped and broken stitches
+  synonyms: [skip stitch, missed stitch, broken stitch, open seam, thread breakage]
+  feature_type: [joint]
+  mechanism: The hook fails to pick up the needle-thread loop, or thread breaks from needle heat, tight tension or sharp feeds.
+  visual_descriptors: gap in the line of stitches, a longer stitch, or loose cut thread ends along the seam
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [sewn garments, bags, tape attachment seams]
+  source: {key: babu_apparel, locator: "3.3 Skipped stitches; 3.5 Broken stitches; thread breakage per Coats 'Thread Breakage'"}
+
+- id: fam.tex.seam_pucker
+  process: [sewing]
+  mode: seam pucker
+  synonyms: [puckering, gathered seam]
+  feature_type: [joint, surface]
+  mechanism: Tight thread tension, uneven ply feeding or thread and fabric shrinking differently gather the fabric along the seam.
+  visual_descriptors: wavy ripples or gathers in the fabric along a stitched seam
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [sewn garments, zipper tapes sewn into products, labels]
+  source: {key: babu_apparel, locator: "3.7 Seam pucker"}
+
+- id: fam.tex.seam_grin
+  process: [sewing]
+  mode: seam grin and slippage
+  synonyms: [seam opening, yarn slippage, gaping seam]
+  feature_type: [joint]
+  mechanism: Loose tension, long stitches or slippery yarns let the seam open so stitches or gaps show across it, worse under strain.
+  visual_descriptors: visible stitch threads or a gap across the seam line on the face of the fabric
+  render_class: local_surface
+  detectability: visible_as_configured
+  shape: line
+  examples: [sewn garments, upholstery, woven tape seams]
+  source: {key: babu_apparel, locator: "3.6 Seam grin; 3.1 Seam slippage"}
+
+- id: fam.tex.fastener_element
+  process: [slide fastener chain assembly]
+  materials: [metal, polymer]
+  mode: bent, broken or missing fastener elements
+  synonyms: [missing teeth, damaged scoops, misaligned elements, jammed slider]
+  feature_type: [protrusion, arrangement]
+  mechanism: Element forming or attachment faults on the tape leave teeth bent, broken, missing or out of pitch, so the slider jams or the chain splits.
+  visual_descriptors: gap in the row of teeth, a tooth bent or cracked out of line, uneven spacing between teeth
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [slide fasteners, zippers on garments, bags and covers]
+  source: {key: mil_dtl_81543c, locator: "Table II Defects, item h: any part of the slide fastener bent, broken or slider movement interfered with (Major)"}
+
+- id: fam.tex.fastener_strength
+  process: [slide fastener chain assembly]
+  mode: low chain, stop or slider strength
+  synonyms: [crosswise strength failure, stop pull-off, slider pull-off, weak slider lock]
+  feature_type: [protrusion, joint]
+  mechanism: Poorly clamped elements, stops or slider parts hold less load than specified and separate under pull.
+  visual_descriptors: no visible sign on an intact fastener
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "tensile tests of chain, stops, slider pull and lock", measures: "crosswise strength, stop holding strength, pull-off force", source: {key: astm_d2061, locator: "Sections 9-16, 17-24, 72-81, 92-100"}}
+  examples: [slide fasteners, separating zippers]
+  source: {key: ykk_testing, locator: "Zipper tests: chain crosswise strength, top and bottom stop holding, slider lock, slider tab pull-off"}
+
+- id: fam.tex.missing_tufts
+  process: [tufting]
+  mode: missing or short tufts
+  synonyms: [missing pile, skipped tuft, empty tuft hole, uneven trim]
+  feature_type: [fibre, opening]
+  mechanism: A misfeed of yarn or filament during tufting leaves a tuft position empty or short until repaired and sheared.
+  visual_descriptors: empty hole or gap in the regular tuft pattern, or a tuft shorter than its neighbours
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: count
+  examples: [tufted carpets, brushes, toothbrushes]
+  source: {key: britannica_floorcovering, locator: "Missing pile is the most common fault; stitched in by a tufting gun, then sheared level"}
+
+- id: fam.tex.tuft_retention
+  process: [tufting]
+  mode: low tuft retention
+  synonyms: [loose tufts, tuft pull-out, weak anchoring]
+  feature_type: [fibre, opening]
+  mechanism: Weak anchoring of the tuft in its hole lets it pull out under a force below the required minimum.
+  visual_descriptors: no visible sign until a tuft comes out
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "tuft pull-out test", measures: "tuft removal force (not less than 15 N)", source: {key: iso_20126, locator: "4.3 Tuft retention; 5.4 Tuft retention test"}}
+  examples: [toothbrushes, brushes, tufted carpets]
+  source: {key: iso_20126, locator: "4.3 Tuft retention"}
+
+- id: fam.tex.crimp_position
+  process: [crimping]
+  materials: [metal]
+  mode: crimp position and form faults
+  synonyms: [insulation in crimp, no conductor brush, missing bellmouth, long cutoff tab, strands outside barrel]
+  feature_type: [joint]
+  mechanism: Wrong strip length, wire insertion depth or die setup places insulation under the conductor crimp, too little wire through the barrel or a malformed barrel.
+  visual_descriptors: insulation under the conductor barrel, wire ends not protruding past the barrel, missing or oversized flare, stray strands outside the barrel
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  examples: [crimped terminals, contacts, ferrules, lugs]
+  source: {key: ipc_whma_a620f, locator: "5.1 Stamped and Formed - Open Barrel: 5.1.2 Insulation Clearance, 5.1.3 Conductor Crimp, 5.1.4 Crimp Bellmouth, 5.1.5 Conductor Brush, 5.1.6 Carrier Cutoff Tab"}
+
+- id: fam.tex.crimp_height
+  process: [crimping]
+  materials: [metal]
+  mode: crimp height or pull force out of specification
+  synonyms: [under-crimp, over-crimp, weak crimp]
+  feature_type: [joint]
+  mechanism: Wrong die setting or worn tooling compresses the barrel too little or too much, giving a loose or cut joint.
+  visual_descriptors: no reliable sign from above; barrel may look normal
+  render_class: not_visual
+  detectability: not_visual
+  shape: none
+  check_with: {method: "crimp height measurement and pull test", measures: "crimp height, tensile pull-out force", source: {key: ipc_whma_a620f, locator: "19.4.1.1 Crimp Height; 19.4.1.2 Pull Force (Tensile)"}}
+  examples: [crimped terminals, ferrules, splices]
+  source: {key: ipc_whma_a620f, locator: "19.4 Mechanical Test - 19.4.1.1 Crimp Height, 19.4.1.2 Pull Force"}
+
+- id: fam.tex.loose_component
+  process: [mechanical joining, sewing]
+  mode: missing, loose or misplaced attached part
+  synonyms: [missing fastener, loose snap, misaligned button, poorly attached trim]
+  feature_type: [arrangement, joint]
+  mechanism: Feeding, marking or setting errors at joining leave a part absent, out of position, or held with too little force.
+  visual_descriptors: attached part absent, off its mark, crooked, or visibly loose from the base material
+  render_class: structural
+  detectability: visible_as_configured
+  shape: structural
+  dimension: position
+  examples: [snaps, rivets, buttons, labels, inserted parts]
+  source: {key: babu_apparel, locator: "Assembly defects and quality standards: snaps or fasteners missing, loose or misaligned; components wrongly positioned"}

@@ -1,0 +1,27 @@
+{
+ "fam.cast.wax_frosting": [
+  {"name": "white bloom", "look": "Whitish, chalky patches or a fine crystalline film on the cream wax top, paler and more powdery than the smooth wax around it."}
+ ],
+ "fam.cast.wax_wet_spots": [
+  {"name": "wax pulled from rim", "look": "Mostly not visible from above; at most a thin dark gap appears between the wax edge and the metal rim where the wax has shrunk away from the cup."}
+ ],
+ "fam.hand.scuffing": [
+  {"name": "scuff mark", "look": "A dull whitish rubbed patch on the cream wax top, often near the rim where candles touch, a few millimetres across."},
+  {"name": "fine scratches", "look": "A cluster of short, thin parallel scratch lines on the wax top, each a few millimetres long."},
+  {"name": "dented rim", "look": "The thin silver metal cup rim is pushed in or flattened at one point, breaking the round outline of the candle."}
+ ],
+ "fam.hand.static_contamination": [
+  {"name": "dust speck", "look": "Small dark or grey dots, under a millimetre to a couple of millimetres, sitting on the surface of the cream wax top."},
+  {"name": "fibre", "look": "A thin dark or light hair-like thread, a few millimetres to a centimetre long, lying on the wax top."}
+ ],
+ "fam.cast.wax_rough_surface": [
+  {"name": "mottled top", "look": "The cream wax top shows uneven blotchy light and dark areas instead of an even smooth tone."},
+  {"name": "pitted top", "look": "Many tiny pits or pinholes, under a millimetre each, scattered over the wax top, giving it a bumpy texture."}
+ ],
+ "fam.cast.misrun": [
+  {"name": "underfilled cup", "look": "The wax sits low in the metal cup with a visible band of bare silver cup wall inside the rim, or part of the top is missing so the cup base shows through."}
+ ],
+ "fam.hand.pack_puncture": [
+  {"name": "gouge in wax", "look": "Not seen as packaging here since the candles are imaged unwrapped; at most a sharp object leaves a small deep gouge or puncture hole in the wax top."}
+ ]
+}

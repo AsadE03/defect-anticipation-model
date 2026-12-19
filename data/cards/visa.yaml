@@ -1,0 +1,201 @@
+# Metadata cards for the twelve VisA products, written as a maker would describe them before production: material,
+# parts, process route, handling and the camera set-up. Like the MVTec AD cards they contain no defect words
+# (checked by `anticipate validate`). Parts are named so that the ontology (data/ontology.yaml) can map them.
+
+candle:
+  product: tealight-style candles with a central wick, four to a tray
+  material: paraffin wax with a cotton wick
+  materials: [paraffin wax]
+  imaging_tags: [top view, dark background]
+  surface_finish: smooth poured wax top
+  features: [candle top, wick, candle rim]
+  handling: cooled in trays of four and packed
+  imaging: four candles seen from above on a dark background
+  process_route:
+    - {op: wax melted, coloured and poured into cups, process: candle moulding, equipment: wax melter and pouring line}
+    - {op: wick with sustainer inserted at the centre, process: wick insertion, equipment: wicking machine}
+    - {op: candles cooled and packed in trays, process: candle handling, equipment: cooling tunnel and tray packer}
+  layout_kind: radial
+
+capsules:
+  product: oval soft gelatin capsules with an oily fill, green and translucent
+  material: gelatin shell with plasticiser, oil fill
+  materials: [gelatin]
+  imaging_tags: [top view, diffuse light]
+  surface_finish: glossy translucent shell
+  features: [capsule shell, sealing edge, pieces in contact]
+  handling: dried in trays, then bulk handled and bottled
+  imaging: many capsules scattered on a grey background, seen from above
+  process_route:
+    - {op: gelatin ribbons cast and capsules formed, filled and sealed between rotary dies, process: soft gelatin encapsulation, equipment: rotary die encapsulation machine}
+    - {op: capsules tumble dried then tray dried, process: softgel drying, equipment: tumble dryer and drying tunnel}
+    - {op: capsules inspected in bulk and bottled, process: capsule handling, equipment: sorting table and counter}
+
+cashew:
+  product: whole cashew kernel, roasted and peeled
+  material: cashew kernel
+  materials: [cashew kernel]
+  imaging_tags: [top view, dark background]
+  surface_finish: natural kernel surface, ivory colour
+  features: [kernel surface, kernel outline, pieces in contact]
+  handling: graded and packed in bulk
+  imaging: single kernel seen from above on a dark textured background
+  process_route:
+    - {op: raw nuts steamed or roasted to loosen the shell, process: cashew roasting, equipment: steam cooker or drum roaster}
+    - {op: shells cut open and kernels taken out, process: cashew shelling, equipment: shelling machine}
+    - {op: kernels dried, process: drying, equipment: kernel dryer}
+    - {op: inner skin removed, process: cashew peeling, equipment: peeling machine}
+    - {op: kernels stored before grading, process: storage of nuts, equipment: warehouse}
+    - {op: kernels graded and packed, process: packaging of food, equipment: grading table and packer}
+
+chewinggum:
+  product: rectangular coated chewing gum piece
+  material: chewing gum base with a hard sugar or polyol coating
+  materials: [chewing gum base, sugar or polyol coating]
+  imaging_tags: [top view, dark background]
+  surface_finish: smooth white coating
+  features: [gum surface, gum edge, corner, pieces in contact]
+  handling: bulk handled after coating and packed
+  imaging: single piece seen from above on a dark textured background
+  process_route:
+    - {op: gum base, sweeteners and flavours mixed, process: gum mixing, equipment: sigma blade mixer}
+    - {op: gum extruded into a sheet, process: gum extrusion, equipment: extruder}
+    - {op: sheet rolled thin and scored into pieces, process: gum sheeting and cutting, equipment: sheeting rollers and scoring knives}
+    - {op: pieces coated with syrup layers in a rotating pan, process: sugar coating, equipment: coating pan}
+    - {op: pieces packed, process: packaging of food, equipment: packing line}
+
+fryum:
+  product: wheel-shaped fried snack piece with spokes
+  material: potato and starch dough
+  materials: [potato and starch dough]
+  imaging_tags: [top view]
+  surface_finish: matt, slightly textured
+  features: [fryum surface, spokes, fryum outline, pieces in contact]
+  handling: bulk handled after frying and packed
+  imaging: single piece seen from above on a green background
+  process_route:
+    - {op: starch, potato and water mixed into a dough, process: dough mixing, equipment: mixer}
+    - {op: dough extruded through a wheel-shaped die, process: dough extrusion, equipment: snack extruder}
+    - {op: extrudate cut into thin pieces, process: cutting of dough, equipment: rotary cutter}
+    - {op: pellets dried, process: pellet drying, equipment: belt dryer}
+    - {op: pellets fried to expand them, process: frying, equipment: continuous fryer}
+    - {op: pieces packed, process: packaging of food, equipment: packing line}
+
+pipe_fryum:
+  product: short tube-shaped fried snack piece
+  material: potato and starch dough
+  materials: [potato and starch dough]
+  imaging_tags: [top view, dark background]
+  surface_finish: matt, slightly textured
+  features: [fryum surface, fryum outline, tube opening, pieces in contact]
+  handling: bulk handled after frying and packed
+  imaging: single piece seen from the side on a dark background
+  process_route:
+    - {op: starch, potato and water mixed into a dough, process: dough mixing, equipment: mixer}
+    - {op: dough extruded through a tube die, process: dough extrusion, equipment: snack extruder}
+    - {op: extrudate cut into short lengths, process: cutting of dough, equipment: rotary cutter}
+    - {op: pellets dried, process: pellet drying, equipment: belt dryer}
+    - {op: pellets fried to expand them, process: frying, equipment: continuous fryer}
+    - {op: pieces packed, process: packaging of food, equipment: packing line}
+
+macaroni1:
+  product: elbow macaroni pieces, four to an image
+  material: durum wheat semolina pasta, coloured
+  materials: [semolina pasta]
+  imaging_tags: [top view]
+  surface_finish: smooth dried pasta surface
+  features: [pasta surface, pasta outline, tube opening, pieces in contact]
+  handling: bulk handled after drying and packed
+  imaging: four pieces seen from above on a green background
+  process_route:
+    - {op: semolina and water mixed into a dough, process: dough mixing, equipment: vacuum mixer}
+    - {op: dough extruded through an elbow die, process: pasta extrusion, equipment: pasta press}
+    - {op: extrudate cut to length at the die, process: cutting of dough, equipment: rotary knife}
+    - {op: pasta dried in stages, process: drying of pasta, equipment: pre-dryer and final dryer}
+    - {op: pasta packed, process: packaging of food, equipment: packing line}
+
+macaroni2:
+  product: elbow macaroni pieces, four to an image
+  material: durum wheat semolina pasta, natural colour
+  materials: [semolina pasta]
+  imaging_tags: [top view]
+  surface_finish: rough dried pasta surface
+  features: [pasta surface, pasta outline, tube opening, pieces in contact]
+  handling: bulk handled after drying and packed
+  imaging: four pieces seen from above on a green textured background
+  process_route:
+    - {op: semolina and water mixed into a dough, process: dough mixing, equipment: vacuum mixer}
+    - {op: dough extruded through an elbow die, process: pasta extrusion, equipment: pasta press}
+    - {op: extrudate cut to length at the die, process: cutting of dough, equipment: rotary knife}
+    - {op: pasta dried in stages, process: drying of pasta, equipment: pre-dryer and final dryer}
+    - {op: pasta packed, process: packaging of food, equipment: packing line}
+
+pcb1:
+  product: ultrasonic distance sensor module, component side
+  material: FR-4 board with solder mask, surface mount and through-hole components
+  materials: [fr4 laminate, electronic components, solder]
+  imaging_tags: [top view, dark background]
+  surface_finish: blue solder mask, silkscreen
+  features: [board surface, component body, ultrasonic transducer, pin header, crystal oscillator, solder joint, component placement]
+  handling: handled in trays after assembly
+  imaging: whole module seen from above on a grey background
+  process_route:
+    - {op: board fabricated with solder mask and silkscreen, process: bare board fabrication, equipment: board supplier}
+    - {op: solder paste printed on the pads, process: solder paste printing, equipment: stencil printer}
+    - {op: surface mount parts placed, process: surface mount placement, equipment: pick and place machine}
+    - {op: board reflowed, process: reflow soldering, equipment: reflow oven}
+    - {op: transducers, header and crystal inserted, process: component insertion, equipment: manual insertion}
+    - {op: through-hole parts soldered, process: through-hole soldering, equipment: selective or hand soldering}
+    - {op: modules handled and packed, process: component handling, equipment: trays}
+
+pcb2:
+  product: ultrasonic distance sensor module, reverse side with the driver circuits
+  material: FR-4 board with solder mask, surface mount and through-hole components
+  materials: [fr4 laminate, electronic components, solder]
+  imaging_tags: [top view, dark background]
+  surface_finish: blue solder mask, silkscreen
+  features: [board surface, component body, IC package, pin header, solder joint, component placement]
+  handling: handled in trays after assembly
+  imaging: whole module seen from above on a grey background
+  process_route:
+    - {op: board fabricated with solder mask and silkscreen, process: bare board fabrication, equipment: board supplier}
+    - {op: solder paste printed on the pads, process: solder paste printing, equipment: stencil printer}
+    - {op: integrated circuits and passives placed, process: surface mount placement, equipment: pick and place machine}
+    - {op: board reflowed, process: reflow soldering, equipment: reflow oven}
+    - {op: header inserted, process: component insertion, equipment: manual insertion}
+    - {op: through-hole parts soldered, process: through-hole soldering, equipment: selective or hand soldering}
+    - {op: modules handled and packed, process: component handling, equipment: trays}
+
+pcb3:
+  product: infrared obstacle sensor module
+  material: FR-4 board with solder mask, surface mount and through-hole components
+  materials: [fr4 laminate, electronic components, solder]
+  imaging_tags: [top view]
+  surface_finish: blue solder mask, silkscreen
+  features: [board surface, component body, IC package, potentiometer, LED, pin header, solder joint, component placement]
+  handling: handled in trays after assembly
+  imaging: whole module seen from above on a green background
+  process_route:
+    - {op: board fabricated with solder mask and silkscreen, process: bare board fabrication, equipment: board supplier}
+    - {op: solder paste printed on the pads, process: solder paste printing, equipment: stencil printer}
+    - {op: integrated circuit, potentiometer and passives placed, process: surface mount placement, equipment: pick and place machine}
+    - {op: board reflowed, process: reflow soldering, equipment: reflow oven}
+    - {op: infrared LEDs and header inserted, process: component insertion, equipment: manual insertion}
+    - {op: through-hole parts soldered, process: through-hole soldering, equipment: selective or hand soldering}
+    - {op: modules handled and packed, process: component handling, equipment: trays}
+
+pcb4:
+  product: lithium battery charger module with a USB connector
+  material: FR-4 board with solder mask, surface mount components
+  materials: [fr4 laminate, electronic components, solder]
+  imaging_tags: [top view, dark background]
+  surface_finish: blue solder mask, silkscreen
+  features: [board surface, component body, IC package, micro USB connector, LED, solder joint, component placement]
+  handling: handled in trays after assembly
+  imaging: whole module seen from above on a dark background
+  process_route:
+    - {op: board fabricated with solder mask and silkscreen, process: bare board fabrication, equipment: board supplier}
+    - {op: solder paste printed on the pads, process: solder paste printing, equipment: stencil printer}
+    - {op: charger integrated circuit, connector, LEDs and passives placed, process: surface mount placement, equipment: pick and place machine}
+    - {op: board reflowed, process: reflow soldering, equipment: reflow oven}
+    - {op: modules handled and packed, process: component handling, equipment: trays}
